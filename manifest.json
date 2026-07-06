@@ -53,7 +53,7 @@
     "title": "Sum Square Difference",
     "url": "https://projecteuler.net/problem=6",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -63,7 +63,7 @@
     "title": "10 001st Prime",
     "url": "https://projecteuler.net/problem=7",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -73,7 +73,7 @@
     "title": "Largest Product in a Series",
     "url": "https://projecteuler.net/problem=8",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -83,7 +83,7 @@
     "title": "Special Pythagorean Triplet",
     "url": "https://projecteuler.net/problem=9",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -93,7 +93,7 @@
     "title": "Summation of Primes",
     "url": "https://projecteuler.net/problem=10",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -103,7 +103,7 @@
     "title": "Largest Product in a Grid",
     "url": "https://projecteuler.net/problem=11",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -113,7 +113,7 @@
     "title": "Highly Divisible Triangular Number",
     "url": "https://projecteuler.net/problem=12",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -123,7 +123,7 @@
     "title": "Large Sum",
     "url": "https://projecteuler.net/problem=13",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -133,7 +133,7 @@
     "title": "Longest Collatz Sequence",
     "url": "https://projecteuler.net/problem=14",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -143,7 +143,7 @@
     "title": "Lattice Paths",
     "url": "https://projecteuler.net/problem=15",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -153,7 +153,7 @@
     "title": "Power Digit Sum",
     "url": "https://projecteuler.net/problem=16",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -163,7 +163,7 @@
     "title": "Number Letter Counts",
     "url": "https://projecteuler.net/problem=17",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -173,7 +173,7 @@
     "title": "Maximum Path Sum I",
     "url": "https://projecteuler.net/problem=18",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -183,7 +183,7 @@
     "title": "Counting Sundays",
     "url": "https://projecteuler.net/problem=19",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -193,7 +193,7 @@
     "title": "Factorial Digit Sum",
     "url": "https://projecteuler.net/problem=20",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -203,7 +203,7 @@
     "title": "Amicable Numbers",
     "url": "https://projecteuler.net/problem=21",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -213,7 +213,7 @@
     "title": "Names Scores",
     "url": "https://projecteuler.net/problem=22",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -223,7 +223,7 @@
     "title": "Non-Abundant Sums",
     "url": "https://projecteuler.net/problem=23",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -233,7 +233,7 @@
     "title": "Lexicographic Permutations",
     "url": "https://projecteuler.net/problem=24",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -243,7 +243,7 @@
     "title": "$1000$-digit Fibonacci Number",
     "url": "https://projecteuler.net/problem=25",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
