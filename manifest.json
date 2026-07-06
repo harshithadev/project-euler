@@ -853,7 +853,7 @@
     "title": "Cuboid Route",
     "url": "https://projecteuler.net/problem=86",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -863,7 +863,7 @@
     "title": "Prime Power Triples",
     "url": "https://projecteuler.net/problem=87",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -873,7 +873,7 @@
     "title": "Product-sum Numbers",
     "url": "https://projecteuler.net/problem=88",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -883,7 +883,7 @@
     "title": "Roman Numerals",
     "url": "https://projecteuler.net/problem=89",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
