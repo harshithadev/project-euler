@@ -253,7 +253,7 @@
     "title": "Reciprocal Cycles",
     "url": "https://projecteuler.net/problem=26",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -263,7 +263,7 @@
     "title": "Quadratic Primes",
     "url": "https://projecteuler.net/problem=27",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -273,7 +273,7 @@
     "title": "Number Spiral Diagonals",
     "url": "https://projecteuler.net/problem=28",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -283,7 +283,7 @@
     "title": "Distinct Powers",
     "url": "https://projecteuler.net/problem=29",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -293,7 +293,7 @@
     "title": "Digit Fifth Powers",
     "url": "https://projecteuler.net/problem=30",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -303,7 +303,7 @@
     "title": "Coin Sums",
     "url": "https://projecteuler.net/problem=31",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -313,7 +313,7 @@
     "title": "Pandigital Products",
     "url": "https://projecteuler.net/problem=32",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -323,7 +323,7 @@
     "title": "Digit Cancelling Fractions",
     "url": "https://projecteuler.net/problem=33",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -333,7 +333,7 @@
     "title": "Digit Factorials",
     "url": "https://projecteuler.net/problem=34",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -343,7 +343,7 @@
     "title": "Circular Primes",
     "url": "https://projecteuler.net/problem=35",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -353,7 +353,7 @@
     "title": "Double-base Palindromes",
     "url": "https://projecteuler.net/problem=36",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -363,7 +363,7 @@
     "title": "Truncatable Primes",
     "url": "https://projecteuler.net/problem=37",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -373,7 +373,7 @@
     "title": "Pandigital Multiples",
     "url": "https://projecteuler.net/problem=38",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -383,7 +383,7 @@
     "title": "Integer Right Triangles",
     "url": "https://projecteuler.net/problem=39",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -393,7 +393,7 @@
     "title": "Champernowne's Constant",
     "url": "https://projecteuler.net/problem=40",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -403,7 +403,7 @@
     "title": "Pandigital Prime",
     "url": "https://projecteuler.net/problem=41",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -413,7 +413,7 @@
     "title": "Coded Triangle Numbers",
     "url": "https://projecteuler.net/problem=42",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -423,7 +423,7 @@
     "title": "Sub-string Divisibility",
     "url": "https://projecteuler.net/problem=43",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -433,7 +433,7 @@
     "title": "Pentagon Numbers",
     "url": "https://projecteuler.net/problem=44",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -443,7 +443,7 @@
     "title": "Triangular, Pentagonal, and Hexagonal",
     "url": "https://projecteuler.net/problem=45",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
