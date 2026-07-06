@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python scripts/build_site.py)",
+      "Bash(curl -s -A \"Mozilla/5.0\" \"https://projecteuler.net/minimal=13\" -o /tmp/pe_min13.txt)",
+      "Read(//tmp/**)",
+      "Bash(grep -oE '[0-9]{50}' /tmp/pe_min13.txt)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
