@@ -653,7 +653,7 @@
     "title": "Diophantine Equation",
     "url": "https://projecteuler.net/problem=66",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -663,7 +663,7 @@
     "title": "Maximum Path Sum II",
     "url": "https://projecteuler.net/problem=67",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -673,7 +673,7 @@
     "title": "Magic 5-gon Ring",
     "url": "https://projecteuler.net/problem=68",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -683,7 +683,7 @@
     "title": "Totient Maximum",
     "url": "https://projecteuler.net/problem=69",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -693,7 +693,7 @@
     "title": "Totient Permutation",
     "url": "https://projecteuler.net/problem=70",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -703,7 +703,7 @@
     "title": "Ordered Fractions",
     "url": "https://projecteuler.net/problem=71",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -713,7 +713,7 @@
     "title": "Counting Fractions",
     "url": "https://projecteuler.net/problem=72",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -723,7 +723,7 @@
     "title": "Counting Fractions in a Range",
     "url": "https://projecteuler.net/problem=73",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -733,7 +733,7 @@
     "title": "Digit Factorial Chains",
     "url": "https://projecteuler.net/problem=74",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -743,7 +743,7 @@
     "title": "Singular Integer Right Triangles",
     "url": "https://projecteuler.net/problem=75",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -753,7 +753,7 @@
     "title": "Counting Summations",
     "url": "https://projecteuler.net/problem=76",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -763,7 +763,7 @@
     "title": "Prime Summations",
     "url": "https://projecteuler.net/problem=77",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -773,7 +773,7 @@
     "title": "Coin Partitions",
     "url": "https://projecteuler.net/problem=78",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -783,7 +783,7 @@
     "title": "Passcode Derivation",
     "url": "https://projecteuler.net/problem=79",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -793,7 +793,7 @@
     "title": "Square Root Digital Expansion",
     "url": "https://projecteuler.net/problem=80",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -803,7 +803,7 @@
     "title": "Path Sum: Two Ways",
     "url": "https://projecteuler.net/problem=81",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -813,7 +813,7 @@
     "title": "Path Sum: Three Ways",
     "url": "https://projecteuler.net/problem=82",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -823,7 +823,7 @@
     "title": "Path Sum: Four Ways",
     "url": "https://projecteuler.net/problem=83",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -833,7 +833,7 @@
     "title": "Monopoly Odds",
     "url": "https://projecteuler.net/problem=84",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -843,7 +843,7 @@
     "title": "Counting Rectangles",
     "url": "https://projecteuler.net/problem=85",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
