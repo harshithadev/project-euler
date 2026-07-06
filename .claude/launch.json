@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pe-site",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": ["website/api/server.py"],
+      "port": 5050
+    }
+  ]
+}
