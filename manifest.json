@@ -453,7 +453,7 @@
     "title": "Goldbach's Other Conjecture",
     "url": "https://projecteuler.net/problem=46",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -463,7 +463,7 @@
     "title": "Distinct Primes Factors",
     "url": "https://projecteuler.net/problem=47",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -473,7 +473,7 @@
     "title": "Self Powers",
     "url": "https://projecteuler.net/problem=48",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -483,7 +483,7 @@
     "title": "Prime Permutations",
     "url": "https://projecteuler.net/problem=49",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -493,7 +493,7 @@
     "title": "Consecutive Prime Sum",
     "url": "https://projecteuler.net/problem=50",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -503,7 +503,7 @@
     "title": "Prime Digit Replacements",
     "url": "https://projecteuler.net/problem=51",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -513,7 +513,7 @@
     "title": "Permuted Multiples",
     "url": "https://projecteuler.net/problem=52",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -523,7 +523,7 @@
     "title": "Combinatoric Selections",
     "url": "https://projecteuler.net/problem=53",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -533,7 +533,7 @@
     "title": "Poker Hands",
     "url": "https://projecteuler.net/problem=54",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -543,7 +543,7 @@
     "title": "Lychrel Numbers",
     "url": "https://projecteuler.net/problem=55",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -553,7 +553,7 @@
     "title": "Powerful Digit Sum",
     "url": "https://projecteuler.net/problem=56",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -563,7 +563,7 @@
     "title": "Square Root Convergents",
     "url": "https://projecteuler.net/problem=57",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -573,7 +573,7 @@
     "title": "Spiral Primes",
     "url": "https://projecteuler.net/problem=58",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -583,7 +583,7 @@
     "title": "XOR Decryption",
     "url": "https://projecteuler.net/problem=59",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -593,7 +593,7 @@
     "title": "Prime Pair Sets",
     "url": "https://projecteuler.net/problem=60",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -603,7 +603,7 @@
     "title": "Cyclical Figurate Numbers",
     "url": "https://projecteuler.net/problem=61",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -613,7 +613,7 @@
     "title": "Cubic Permutations",
     "url": "https://projecteuler.net/problem=62",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -623,7 +623,7 @@
     "title": "Powerful Digit Counts",
     "url": "https://projecteuler.net/problem=63",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -633,7 +633,7 @@
     "title": "Odd Period Square Roots",
     "url": "https://projecteuler.net/problem=64",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -643,7 +643,7 @@
     "title": "Convergents of $e$",
     "url": "https://projecteuler.net/problem=65",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
