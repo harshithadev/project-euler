@@ -1743,7 +1743,7 @@
     "title": "Fractions and Sum of Powers of Two",
     "url": "https://projecteuler.net/problem=175",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1753,7 +1753,7 @@
     "title": "Common Cathetus Right-angled Triangles",
     "url": "https://projecteuler.net/problem=176",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1763,7 +1763,7 @@
     "title": "Integer Angled Quadrilaterals",
     "url": "https://projecteuler.net/problem=177",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1773,7 +1773,7 @@
     "title": "Step Numbers",
     "url": "https://projecteuler.net/problem=178",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1783,7 +1783,7 @@
     "title": "Consecutive Positive Divisors",
     "url": "https://projecteuler.net/problem=179",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
