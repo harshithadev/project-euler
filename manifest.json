@@ -1693,7 +1693,7 @@
     "title": "Pandigital Concatenating Products",
     "url": "https://projecteuler.net/problem=170",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1703,7 +1703,7 @@
     "title": "Square Sum of the Digital Squares",
     "url": "https://projecteuler.net/problem=171",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1713,7 +1713,7 @@
     "title": "Few Repeated Digits",
     "url": "https://projecteuler.net/problem=172",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1723,7 +1723,7 @@
     "title": "Hollow Square Laminae I",
     "url": "https://projecteuler.net/problem=173",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1733,7 +1733,7 @@
     "title": "Hollow Square Laminae II",
     "url": "https://projecteuler.net/problem=174",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
