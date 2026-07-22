@@ -2143,7 +2143,7 @@
     "title": "Crack-free Walls",
     "url": "https://projecteuler.net/problem=215",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2153,7 +2153,7 @@
     "title": "The Primality of $2n^2 - 1$",
     "url": "https://projecteuler.net/problem=216",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2163,7 +2163,7 @@
     "title": "Balanced Numbers",
     "url": "https://projecteuler.net/problem=217",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2173,7 +2173,7 @@
     "title": "Perfect Right-angled Triangles",
     "url": "https://projecteuler.net/problem=218",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2183,7 +2183,7 @@
     "title": "Skew-cost Coding",
     "url": "https://projecteuler.net/problem=219",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
