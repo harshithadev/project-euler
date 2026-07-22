@@ -2193,7 +2193,7 @@
     "title": "Heighway Dragon",
     "url": "https://projecteuler.net/problem=220",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2203,7 +2203,7 @@
     "title": "Alexandrian Integers",
     "url": "https://projecteuler.net/problem=221",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2213,7 +2213,7 @@
     "title": "Sphere Packing",
     "url": "https://projecteuler.net/problem=222",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2223,7 +2223,7 @@
     "title": "Almost Right-angled Triangles I",
     "url": "https://projecteuler.net/problem=223",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2233,7 +2233,7 @@
     "title": "Almost Right-angled Triangles II",
     "url": "https://projecteuler.net/problem=224",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
