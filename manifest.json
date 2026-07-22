@@ -2043,7 +2043,7 @@
     "title": "Dice Game",
     "url": "https://projecteuler.net/problem=205",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2053,7 +2053,7 @@
     "title": "Concealed Square",
     "url": "https://projecteuler.net/problem=206",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2063,7 +2063,7 @@
     "title": "Integer Partition Equations",
     "url": "https://projecteuler.net/problem=207",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2073,7 +2073,7 @@
     "title": "Robot Walks",
     "url": "https://projecteuler.net/problem=208",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2083,7 +2083,7 @@
     "title": "Circular Logic",
     "url": "https://projecteuler.net/problem=209",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
