@@ -1393,7 +1393,7 @@
     "title": "Modified Fibonacci Golden Nuggets",
     "url": "https://projecteuler.net/problem=140",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1403,7 +1403,7 @@
     "title": "Square Progressive Numbers",
     "url": "https://projecteuler.net/problem=141",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1413,7 +1413,7 @@
     "title": "Perfect Square Collection",
     "url": "https://projecteuler.net/problem=142",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1423,7 +1423,7 @@
     "title": "Torricelli Triangles",
     "url": "https://projecteuler.net/problem=143",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1433,7 +1433,7 @@
     "title": "Laser Beam Reflections",
     "url": "https://projecteuler.net/problem=144",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1443,7 +1443,7 @@
     "title": "Reversible Numbers",
     "url": "https://projecteuler.net/problem=145",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1453,7 +1453,7 @@
     "title": "Investigating a Prime Pattern",
     "url": "https://projecteuler.net/problem=146",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1463,7 +1463,7 @@
     "title": "Rectangles in Cross-hatched Grids",
     "url": "https://projecteuler.net/problem=147",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1473,7 +1473,7 @@
     "title": "Exploring Pascal's Triangle",
     "url": "https://projecteuler.net/problem=148",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1483,7 +1483,7 @@
     "title": "Maximum-sum Subsequence",
     "url": "https://projecteuler.net/problem=149",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
