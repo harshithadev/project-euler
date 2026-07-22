@@ -1843,7 +1843,7 @@
     "title": "Number Mind",
     "url": "https://projecteuler.net/problem=185",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1853,7 +1853,7 @@
     "title": "Connectedness of a Network",
     "url": "https://projecteuler.net/problem=186",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1863,7 +1863,7 @@
     "title": "Semiprimes",
     "url": "https://projecteuler.net/problem=187",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1873,7 +1873,7 @@
     "title": "Hyperexponentiation",
     "url": "https://projecteuler.net/problem=188",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1883,7 +1883,7 @@
     "title": "Tri-colouring a Triangular Grid",
     "url": "https://projecteuler.net/problem=189",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
