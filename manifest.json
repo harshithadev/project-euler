@@ -1793,7 +1793,7 @@
     "title": "Golden Triplets",
     "url": "https://projecteuler.net/problem=180",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1803,7 +1803,7 @@
     "title": "Grouping Two Different Coloured Objects",
     "url": "https://projecteuler.net/problem=181",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1813,7 +1813,7 @@
     "title": "RSA Encryption",
     "url": "https://projecteuler.net/problem=182",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1823,7 +1823,7 @@
     "title": "Maximum Product of Parts",
     "url": "https://projecteuler.net/problem=183",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1833,7 +1833,7 @@
     "title": "Triangles Containing the Origin",
     "url": "https://projecteuler.net/problem=184",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
