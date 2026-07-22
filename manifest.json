@@ -1993,7 +1993,7 @@
     "title": "Prime-proof Squbes",
     "url": "https://projecteuler.net/problem=200",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2003,7 +2003,7 @@
     "title": "Subsets with a Unique Sum",
     "url": "https://projecteuler.net/problem=201",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2013,7 +2013,7 @@
     "title": "Laserbeam",
     "url": "https://projecteuler.net/problem=202",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2023,7 +2023,7 @@
     "title": "Squarefree Binomial Coefficients",
     "url": "https://projecteuler.net/problem=203",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2033,7 +2033,7 @@
     "title": "Generalised Hamming Numbers",
     "url": "https://projecteuler.net/problem=204",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
