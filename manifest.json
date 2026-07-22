@@ -893,7 +893,7 @@
     "title": "Cube Digit Pairs",
     "url": "https://projecteuler.net/problem=90",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -903,7 +903,7 @@
     "title": "Right Triangles with Integer Coordinates",
     "url": "https://projecteuler.net/problem=91",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -913,7 +913,7 @@
     "title": "Square Digit Chains",
     "url": "https://projecteuler.net/problem=92",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -923,7 +923,7 @@
     "title": "Arithmetic Expressions",
     "url": "https://projecteuler.net/problem=93",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -933,7 +933,7 @@
     "title": "Almost Equilateral Triangles",
     "url": "https://projecteuler.net/problem=94",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -943,7 +943,7 @@
     "title": "Amicable Chains",
     "url": "https://projecteuler.net/problem=95",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -953,7 +953,7 @@
     "title": "Su Doku",
     "url": "https://projecteuler.net/problem=96",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -963,7 +963,7 @@
     "title": "Large Non-Mersenne Prime",
     "url": "https://projecteuler.net/problem=97",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -973,7 +973,7 @@
     "title": "Anagramic Squares",
     "url": "https://projecteuler.net/problem=98",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -983,7 +983,7 @@
     "title": "Largest Exponential",
     "url": "https://projecteuler.net/problem=99",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -993,7 +993,7 @@
     "title": "Arranged Probability",
     "url": "https://projecteuler.net/problem=100",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1003,7 +1003,7 @@
     "title": "Optimum Polynomial",
     "url": "https://projecteuler.net/problem=101",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1013,7 +1013,7 @@
     "title": "Triangle Containment",
     "url": "https://projecteuler.net/problem=102",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1023,7 +1023,7 @@
     "title": "Special Subset Sums: Optimum",
     "url": "https://projecteuler.net/problem=103",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1033,7 +1033,7 @@
     "title": "Pandigital Fibonacci Ends",
     "url": "https://projecteuler.net/problem=104",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1043,7 +1043,7 @@
     "title": "Special Subset Sums: Testing",
     "url": "https://projecteuler.net/problem=105",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1053,7 +1053,7 @@
     "title": "Special Subset Sums: Meta-testing",
     "url": "https://projecteuler.net/problem=106",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1063,7 +1063,7 @@
     "title": "Minimal Network",
     "url": "https://projecteuler.net/problem=107",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1073,7 +1073,7 @@
     "title": "Diophantine Reciprocals I",
     "url": "https://projecteuler.net/problem=108",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1083,7 +1083,7 @@
     "title": "Darts",
     "url": "https://projecteuler.net/problem=109",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1093,7 +1093,7 @@
     "title": "Diophantine Reciprocals II",
     "url": "https://projecteuler.net/problem=110",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1103,7 +1103,7 @@
     "title": "Primes with Runs",
     "url": "https://projecteuler.net/problem=111",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1113,7 +1113,7 @@
     "title": "Bouncy Numbers",
     "url": "https://projecteuler.net/problem=112",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1123,7 +1123,7 @@
     "title": "Non-bouncy Numbers",
     "url": "https://projecteuler.net/problem=113",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1133,7 +1133,7 @@
     "title": "Counting Block Combinations I",
     "url": "https://projecteuler.net/problem=114",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1143,7 +1143,7 @@
     "title": "Counting Block Combinations II",
     "url": "https://projecteuler.net/problem=115",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1153,7 +1153,7 @@
     "title": "Red, Green or Blue Tiles",
     "url": "https://projecteuler.net/problem=116",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1163,7 +1163,7 @@
     "title": "Red, Green, and Blue Tiles",
     "url": "https://projecteuler.net/problem=117",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1173,7 +1173,7 @@
     "title": "Pandigital Prime Sets",
     "url": "https://projecteuler.net/problem=118",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1183,7 +1183,7 @@
     "title": "Digit Power Sum",
     "url": "https://projecteuler.net/problem=119",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1193,7 +1193,7 @@
     "title": "Square Remainders",
     "url": "https://projecteuler.net/problem=120",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1203,7 +1203,7 @@
     "title": "Disc Game Prize Fund",
     "url": "https://projecteuler.net/problem=121",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1213,7 +1213,7 @@
     "title": "Efficient Exponentiation",
     "url": "https://projecteuler.net/problem=122",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1223,7 +1223,7 @@
     "title": "Prime Square Remainders",
     "url": "https://projecteuler.net/problem=123",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1233,7 +1233,7 @@
     "title": "Ordered Radicals",
     "url": "https://projecteuler.net/problem=124",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1243,7 +1243,7 @@
     "title": "Palindromic Sums",
     "url": "https://projecteuler.net/problem=125",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1253,7 +1253,7 @@
     "title": "Cuboid Layers",
     "url": "https://projecteuler.net/problem=126",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1263,7 +1263,7 @@
     "title": "abc-hits",
     "url": "https://projecteuler.net/problem=127",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1273,7 +1273,7 @@
     "title": "Hexagonal Tile Differences",
     "url": "https://projecteuler.net/problem=128",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1283,7 +1283,7 @@
     "title": "Repunit Divisibility",
     "url": "https://projecteuler.net/problem=129",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1293,7 +1293,7 @@
     "title": "Composites with Prime Repunit Property",
     "url": "https://projecteuler.net/problem=130",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1303,7 +1303,7 @@
     "title": "Prime Cube Partnership",
     "url": "https://projecteuler.net/problem=131",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1313,7 +1313,7 @@
     "title": "Large Repunit Factors",
     "url": "https://projecteuler.net/problem=132",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1323,7 +1323,7 @@
     "title": "Repunit Nonfactors",
     "url": "https://projecteuler.net/problem=133",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1333,7 +1333,7 @@
     "title": "Prime Pair Connection",
     "url": "https://projecteuler.net/problem=134",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1343,7 +1343,7 @@
     "title": "Same Differences",
     "url": "https://projecteuler.net/problem=135",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1353,7 +1353,7 @@
     "title": "Singleton Difference",
     "url": "https://projecteuler.net/problem=136",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1363,7 +1363,7 @@
     "title": "Fibonacci Golden Nuggets",
     "url": "https://projecteuler.net/problem=137",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1373,7 +1373,7 @@
     "title": "Special Isosceles Triangles",
     "url": "https://projecteuler.net/problem=138",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1383,7 +1383,7 @@
     "title": "Pythagorean Tiles",
     "url": "https://projecteuler.net/problem=139",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9948,5 +9948,25 @@
       "cpp": false
     },
     "date_fetched": "2026-07-05"
+  },
+  "996": {
+    "title": "Overtakes",
+    "url": "https://projecteuler.net/problem=996",
+    "solved": {
+      "python": false,
+      "java": false,
+      "cpp": false
+    },
+    "date_fetched": "2026-07-22"
+  },
+  "997": {
+    "title": "Dice Box",
+    "url": "https://projecteuler.net/problem=997",
+    "solved": {
+      "python": false,
+      "java": false,
+      "cpp": false
+    },
+    "date_fetched": "2026-07-22"
   }
 }
