@@ -1893,7 +1893,7 @@
     "title": "Maximising a Weighted Product",
     "url": "https://projecteuler.net/problem=190",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1903,7 +1903,7 @@
     "title": "Prize Strings",
     "url": "https://projecteuler.net/problem=191",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1913,7 +1913,7 @@
     "title": "Best Approximations",
     "url": "https://projecteuler.net/problem=192",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1923,7 +1923,7 @@
     "title": "Squarefree Numbers",
     "url": "https://projecteuler.net/problem=193",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1933,7 +1933,7 @@
     "title": "Coloured Configurations",
     "url": "https://projecteuler.net/problem=194",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
