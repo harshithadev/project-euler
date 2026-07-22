@@ -2243,7 +2243,7 @@
     "title": "Tribonacci Non-divisors",
     "url": "https://projecteuler.net/problem=225",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2253,7 +2253,7 @@
     "title": "A Scoop of Blancmange",
     "url": "https://projecteuler.net/problem=226",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2263,7 +2263,7 @@
     "title": "The Chase",
     "url": "https://projecteuler.net/problem=227",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2273,7 +2273,7 @@
     "title": "Minkowski Sums",
     "url": "https://projecteuler.net/problem=228",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2283,7 +2283,7 @@
     "title": "Four Representations Using Squares",
     "url": "https://projecteuler.net/problem=229",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
