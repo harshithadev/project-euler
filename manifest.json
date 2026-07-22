@@ -2093,7 +2093,7 @@
     "title": "Obtuse Angled Triangles",
     "url": "https://projecteuler.net/problem=210",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2103,7 +2103,7 @@
     "title": "Divisor Square Sum",
     "url": "https://projecteuler.net/problem=211",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2113,7 +2113,7 @@
     "title": "Combined Volume of Cuboids",
     "url": "https://projecteuler.net/problem=212",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2123,7 +2123,7 @@
     "title": "Flea Circus",
     "url": "https://projecteuler.net/problem=213",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2133,7 +2133,7 @@
     "title": "Totient Chains",
     "url": "https://projecteuler.net/problem=214",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
