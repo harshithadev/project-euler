@@ -1533,7 +1533,7 @@
     "title": "Exploring Pascal's Pyramid",
     "url": "https://projecteuler.net/problem=154",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1543,7 +1543,7 @@
     "title": "Counting Capacitor Circuits",
     "url": "https://projecteuler.net/problem=155",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1553,7 +1553,7 @@
     "title": "Counting Digits",
     "url": "https://projecteuler.net/problem=156",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1563,7 +1563,7 @@
     "title": "Base-10 Diophantine Reciprocal",
     "url": "https://projecteuler.net/problem=157",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1573,7 +1573,7 @@
     "title": "Lexicographical Neighbours",
     "url": "https://projecteuler.net/problem=158",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1583,7 +1583,7 @@
     "title": "Digital Root Sums of Factorisations",
     "url": "https://projecteuler.net/problem=159",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },

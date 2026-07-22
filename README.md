@@ -14,7 +14,7 @@ Optimized solutions to [Project Euler](https://projecteuler.net) problems, start
 ## Running locally
 ```
 python3 -m venv .venv
-.venv/bin/pip install requests beautifulsoup4 flask
+.venv/bin/pip install requests beautifulsoup4 flask numpy sympy
 .venv/bin/python website/api/server.py
 ```
 Then open http://127.0.0.1:5050/.
