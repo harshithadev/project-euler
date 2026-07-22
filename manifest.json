@@ -1593,7 +1593,7 @@
     "title": "Factorial Trailing Digits",
     "url": "https://projecteuler.net/problem=160",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1603,7 +1603,7 @@
     "title": "Triominoes",
     "url": "https://projecteuler.net/problem=161",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1613,7 +1613,7 @@
     "title": "Hexadecimal Numbers",
     "url": "https://projecteuler.net/problem=162",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1623,7 +1623,7 @@
     "title": "Cross-hatched Triangles",
     "url": "https://projecteuler.net/problem=163",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1633,7 +1633,7 @@
     "title": "Three Consecutive Digital Sum Limit",
     "url": "https://projecteuler.net/problem=164",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1643,7 +1643,7 @@
     "title": "Intersections",
     "url": "https://projecteuler.net/problem=165",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1653,7 +1653,7 @@
     "title": "Criss Cross",
     "url": "https://projecteuler.net/problem=166",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1663,7 +1663,7 @@
     "title": "Investigating Ulam Sequences",
     "url": "https://projecteuler.net/problem=167",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1673,7 +1673,7 @@
     "title": "Number Rotations",
     "url": "https://projecteuler.net/problem=168",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1683,7 +1683,7 @@
     "title": "Sums of Powers of Two",
     "url": "https://projecteuler.net/problem=169",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
