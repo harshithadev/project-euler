@@ -1943,7 +1943,7 @@
     "title": "$60$-degree Triangle Inscribed Circles",
     "url": "https://projecteuler.net/problem=195",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1953,7 +1953,7 @@
     "title": "Prime Triplets",
     "url": "https://projecteuler.net/problem=196",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1963,7 +1963,7 @@
     "title": "A Recursively Defined Sequence",
     "url": "https://projecteuler.net/problem=197",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1973,7 +1973,7 @@
     "title": "Ambiguous Numbers",
     "url": "https://projecteuler.net/problem=198",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -1983,7 +1983,7 @@
     "title": "Iterative Circle Packing",
     "url": "https://projecteuler.net/problem=199",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
