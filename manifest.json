@@ -2593,7 +2593,7 @@
     "title": "Stone Game",
     "url": "https://projecteuler.net/problem=260",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2603,7 +2603,7 @@
     "title": "Pivotal Square Sums",
     "url": "https://projecteuler.net/problem=261",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2613,7 +2613,7 @@
     "title": "Mountain Range",
     "url": "https://projecteuler.net/problem=262",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2623,7 +2623,7 @@
     "title": "An Engineers' Dream Come True",
     "url": "https://projecteuler.net/problem=263",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2633,7 +2633,7 @@
     "title": "Triangle Centres",
     "url": "https://projecteuler.net/problem=264",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
