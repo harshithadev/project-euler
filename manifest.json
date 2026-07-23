@@ -2743,7 +2743,7 @@
     "title": "Balanced Sculptures",
     "url": "https://projecteuler.net/problem=275",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2753,7 +2753,7 @@
     "title": "Primitive Triangles",
     "url": "https://projecteuler.net/problem=276",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2763,7 +2763,7 @@
     "title": "A Modified Collatz Sequence",
     "url": "https://projecteuler.net/problem=277",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2773,7 +2773,7 @@
     "title": "Linear Combinations of Semiprimes",
     "url": "https://projecteuler.net/problem=278",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2783,7 +2783,7 @@
     "title": "Triangles with Integral Sides and an Integral Angle",
     "url": "https://projecteuler.net/problem=279",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
