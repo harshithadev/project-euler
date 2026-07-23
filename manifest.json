@@ -2293,7 +2293,7 @@
     "title": "Fibonacci Words",
     "url": "https://projecteuler.net/problem=230",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2303,7 +2303,7 @@
     "title": "Prime Factorisation of Binomial Coefficients",
     "url": "https://projecteuler.net/problem=231",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2313,7 +2313,7 @@
     "title": "The Race",
     "url": "https://projecteuler.net/problem=232",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2323,7 +2323,7 @@
     "title": "Lattice Points on a Circle",
     "url": "https://projecteuler.net/problem=233",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2333,7 +2333,7 @@
     "title": "Semidivisible Numbers",
     "url": "https://projecteuler.net/problem=234",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
