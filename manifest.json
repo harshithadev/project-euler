@@ -2843,7 +2843,7 @@
     "title": "Pythagorean Odds",
     "url": "https://projecteuler.net/problem=285",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2853,7 +2853,7 @@
     "title": "Scoring Probabilities",
     "url": "https://projecteuler.net/problem=286",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2863,7 +2863,7 @@
     "title": "Quadtree Encoding (a Simple Compression Algorithm)",
     "url": "https://projecteuler.net/problem=287",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2873,7 +2873,7 @@
     "title": "An Enormous Factorial",
     "url": "https://projecteuler.net/problem=288",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2883,7 +2883,7 @@
     "title": "Eulerian Cycles",
     "url": "https://projecteuler.net/problem=289",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
