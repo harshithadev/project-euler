@@ -2643,7 +2643,7 @@
     "title": "Binary Circles",
     "url": "https://projecteuler.net/problem=265",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2653,7 +2653,7 @@
     "title": "Pseudo Square Root",
     "url": "https://projecteuler.net/problem=266",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2663,7 +2663,7 @@
     "title": "Billionaire",
     "url": "https://projecteuler.net/problem=267",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2673,7 +2673,7 @@
     "title": "At Least Four Distinct Prime Factors Less Than 100",
     "url": "https://projecteuler.net/problem=268",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2683,7 +2683,7 @@
     "title": "Polynomials with at Least One Integer Root",
     "url": "https://projecteuler.net/problem=269",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
