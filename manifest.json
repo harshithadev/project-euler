@@ -2693,7 +2693,7 @@
     "title": "Cutting Squares",
     "url": "https://projecteuler.net/problem=270",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2703,7 +2703,7 @@
     "title": "Modular Cubes, Part 1",
     "url": "https://projecteuler.net/problem=271",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2713,7 +2713,7 @@
     "title": "Modular Cubes, Part 2",
     "url": "https://projecteuler.net/problem=272",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2723,7 +2723,7 @@
     "title": "Sum of Squares",
     "url": "https://projecteuler.net/problem=273",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2733,7 +2733,7 @@
     "title": "Divisibility Multipliers",
     "url": "https://projecteuler.net/problem=274",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
