@@ -2543,7 +2543,7 @@
     "title": "Rounded Square Roots",
     "url": "https://projecteuler.net/problem=255",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2553,7 +2553,7 @@
     "title": "Tatami-Free Rooms",
     "url": "https://projecteuler.net/problem=256",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2563,7 +2563,7 @@
     "title": "Angular Bisectors",
     "url": "https://projecteuler.net/problem=257",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2573,7 +2573,7 @@
     "title": "A Lagged Fibonacci Sequence",
     "url": "https://projecteuler.net/problem=258",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2583,7 +2583,7 @@
     "title": "Reachable Numbers",
     "url": "https://projecteuler.net/problem=259",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
