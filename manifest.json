@@ -2893,7 +2893,7 @@
     "title": "Digital Signature",
     "url": "https://projecteuler.net/problem=290",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2903,7 +2903,7 @@
     "title": "Panaitopol Primes",
     "url": "https://projecteuler.net/problem=291",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2913,7 +2913,7 @@
     "title": "Pythagorean Polygons",
     "url": "https://projecteuler.net/problem=292",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2923,7 +2923,7 @@
     "title": "Pseudo-Fortunate Numbers",
     "url": "https://projecteuler.net/problem=293",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2933,7 +2933,7 @@
     "title": "Sum of Digits - Experience #23",
     "url": "https://projecteuler.net/problem=294",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
