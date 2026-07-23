@@ -2343,7 +2343,7 @@
     "title": "An Arithmetic Geometric Sequence",
     "url": "https://projecteuler.net/problem=235",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2353,7 +2353,7 @@
     "title": "Luxury Hampers",
     "url": "https://projecteuler.net/problem=236",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2363,7 +2363,7 @@
     "title": "Tours on a $4 \\times N$ Playing Board",
     "url": "https://projecteuler.net/problem=237",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2373,7 +2373,7 @@
     "title": "Infinite String Tour",
     "url": "https://projecteuler.net/problem=238",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2383,7 +2383,7 @@
     "title": "Twenty-two Foolish Primes",
     "url": "https://projecteuler.net/problem=239",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
