@@ -2393,7 +2393,7 @@
     "title": "Top Dice",
     "url": "https://projecteuler.net/problem=240",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2403,7 +2403,7 @@
     "title": "Perfection Quotients",
     "url": "https://projecteuler.net/problem=241",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2413,7 +2413,7 @@
     "title": "Odd Triplets",
     "url": "https://projecteuler.net/problem=242",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2423,7 +2423,7 @@
     "title": "Resilience",
     "url": "https://projecteuler.net/problem=243",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2433,7 +2433,7 @@
     "title": "Sliders",
     "url": "https://projecteuler.net/problem=244",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
