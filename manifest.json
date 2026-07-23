@@ -2793,7 +2793,7 @@
     "title": "Ant and Seeds",
     "url": "https://projecteuler.net/problem=280",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2803,7 +2803,7 @@
     "title": "Pizza Toppings",
     "url": "https://projecteuler.net/problem=281",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2813,7 +2813,7 @@
     "title": "The Ackermann Function",
     "url": "https://projecteuler.net/problem=282",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2823,7 +2823,7 @@
     "title": "Integer Sided Triangles with Integral Area/perimeter Ratio",
     "url": "https://projecteuler.net/problem=283",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2833,7 +2833,7 @@
     "title": "Steady Squares",
     "url": "https://projecteuler.net/problem=284",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
