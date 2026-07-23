@@ -2443,7 +2443,7 @@
     "title": "Coresilience",
     "url": "https://projecteuler.net/problem=245",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2453,7 +2453,7 @@
     "title": "Tangents to an Ellipse",
     "url": "https://projecteuler.net/problem=246",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2463,7 +2463,7 @@
     "title": "Squares Under a Hyperbola",
     "url": "https://projecteuler.net/problem=247",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2473,7 +2473,7 @@
     "title": "Euler's Totient Function Equals 13!",
     "url": "https://projecteuler.net/problem=248",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2483,7 +2483,7 @@
     "title": "Prime Subset Sums",
     "url": "https://projecteuler.net/problem=249",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
