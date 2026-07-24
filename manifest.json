@@ -3293,7 +3293,7 @@
     "title": "Euler's Number",
     "url": "https://projecteuler.net/problem=330",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3303,7 +3303,7 @@
     "title": "Cross Flips",
     "url": "https://projecteuler.net/problem=331",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3313,7 +3313,7 @@
     "title": "Spherical Triangles",
     "url": "https://projecteuler.net/problem=332",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3323,7 +3323,7 @@
     "title": "Special Partitions",
     "url": "https://projecteuler.net/problem=333",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3333,7 +3333,7 @@
     "title": "Spilling the Beans",
     "url": "https://projecteuler.net/problem=334",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
