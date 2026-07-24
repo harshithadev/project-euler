@@ -4943,7 +4943,7 @@
     "title": "Writing $n$ as the Product of $k$ Distinct Positive Integers",
     "url": "https://projecteuler.net/problem=495",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4953,7 +4953,7 @@
     "title": "Incenter and Circumcenter of Triangle",
     "url": "https://projecteuler.net/problem=496",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4963,7 +4963,7 @@
     "title": "Drunken Tower of Hanoi",
     "url": "https://projecteuler.net/problem=497",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4973,7 +4973,7 @@
     "title": "Remainder of Polynomial Division",
     "url": "https://projecteuler.net/problem=498",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4983,7 +4983,7 @@
     "title": "St. Petersburg Lottery",
     "url": "https://projecteuler.net/problem=499",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
