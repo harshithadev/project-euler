@@ -3193,7 +3193,7 @@
     "title": "Factorials Divisible by a Huge Integer",
     "url": "https://projecteuler.net/problem=320",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3203,7 +3203,7 @@
     "title": "Swapping Counters",
     "url": "https://projecteuler.net/problem=321",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3213,7 +3213,7 @@
     "title": "Binomial Coefficients Divisible by 10",
     "url": "https://projecteuler.net/problem=322",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3223,7 +3223,7 @@
     "title": "Bitwise-OR Operations on Random Integers",
     "url": "https://projecteuler.net/problem=323",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3233,7 +3233,7 @@
     "title": "Building a Tower",
     "url": "https://projecteuler.net/problem=324",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
