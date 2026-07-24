@@ -4993,7 +4993,7 @@
     "title": "Problem 500!!!",
     "url": "https://projecteuler.net/problem=500",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5003,7 +5003,7 @@
     "title": "Eight Divisors",
     "url": "https://projecteuler.net/problem=501",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5013,7 +5013,7 @@
     "title": "Counting Castles",
     "url": "https://projecteuler.net/problem=502",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5023,7 +5023,7 @@
     "title": "Compromise or Persist",
     "url": "https://projecteuler.net/problem=503",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5033,7 +5033,7 @@
     "title": "Square on the Inside",
     "url": "https://projecteuler.net/problem=504",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
