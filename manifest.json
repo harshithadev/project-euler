@@ -3993,7 +3993,7 @@
     "title": "Fibonacci Tree Game",
     "url": "https://projecteuler.net/problem=400",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4003,7 +4003,7 @@
     "title": "Sum of Squares of Divisors",
     "url": "https://projecteuler.net/problem=401",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4013,7 +4013,7 @@
     "title": "Integer-valued Polynomials",
     "url": "https://projecteuler.net/problem=402",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4023,7 +4023,7 @@
     "title": "Lattice Points Enclosed by Parabola and Line",
     "url": "https://projecteuler.net/problem=403",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4033,7 +4033,7 @@
     "title": "Crisscross Ellipses",
     "url": "https://projecteuler.net/problem=404",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
