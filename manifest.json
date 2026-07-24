@@ -5543,7 +5543,7 @@
     "title": "McCarthy 91 Function",
     "url": "https://projecteuler.net/problem=555",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5553,7 +5553,7 @@
     "title": "Squarefree Gaussian Integers",
     "url": "https://projecteuler.net/problem=556",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5563,7 +5563,7 @@
     "title": "Cutting Triangles",
     "url": "https://projecteuler.net/problem=557",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5573,7 +5573,7 @@
     "title": "Irrational Base",
     "url": "https://projecteuler.net/problem=558",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5583,7 +5583,7 @@
     "title": "Permuted Matrices",
     "url": "https://projecteuler.net/problem=559",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
