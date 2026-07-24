@@ -3793,7 +3793,7 @@
     "title": "Amazing Mazes!",
     "url": "https://projecteuler.net/problem=380",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3803,7 +3803,7 @@
     "title": "$(\\text{prime}-k)$ Factorial",
     "url": "https://projecteuler.net/problem=381",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3813,7 +3813,7 @@
     "title": "Generating Polygons",
     "url": "https://projecteuler.net/problem=382",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3823,7 +3823,7 @@
     "title": "Divisibility Comparison Between Factorials",
     "url": "https://projecteuler.net/problem=383",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3833,7 +3833,7 @@
     "title": "Rudin-Shapiro Sequence",
     "url": "https://projecteuler.net/problem=384",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
