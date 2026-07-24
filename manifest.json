@@ -5293,7 +5293,7 @@
     "title": "GCD of Divisors",
     "url": "https://projecteuler.net/problem=530",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5303,7 +5303,7 @@
     "title": "Chinese Leftovers",
     "url": "https://projecteuler.net/problem=531",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5313,7 +5313,7 @@
     "title": "Nanobots on Geodesics",
     "url": "https://projecteuler.net/problem=532",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5323,7 +5323,7 @@
     "title": "Minimum Values of the Carmichael Function",
     "url": "https://projecteuler.net/problem=533",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5333,7 +5333,7 @@
     "title": "Weak Queens",
     "url": "https://projecteuler.net/problem=534",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
