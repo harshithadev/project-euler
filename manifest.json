@@ -5243,7 +5243,7 @@
     "title": "Rolling Ellipse",
     "url": "https://projecteuler.net/problem=525",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5253,7 +5253,7 @@
     "title": "Largest Prime Factors of Consecutive Numbers",
     "url": "https://projecteuler.net/problem=526",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5263,7 +5263,7 @@
     "title": "Randomized Binary Search",
     "url": "https://projecteuler.net/problem=527",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5273,7 +5273,7 @@
     "title": "Constrained Sums",
     "url": "https://projecteuler.net/problem=528",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5283,7 +5283,7 @@
     "title": "$10$-substrings",
     "url": "https://projecteuler.net/problem=529",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
