@@ -4343,7 +4343,7 @@
     "title": "Polynomials of Fibonacci Numbers",
     "url": "https://projecteuler.net/problem=435",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4353,7 +4353,7 @@
     "title": "Unfair Wager",
     "url": "https://projecteuler.net/problem=436",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4363,7 +4363,7 @@
     "title": "Fibonacci Primitive Roots",
     "url": "https://projecteuler.net/problem=437",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4373,7 +4373,7 @@
     "title": "Integer Part of Polynomial Equation's Solutions",
     "url": "https://projecteuler.net/problem=438",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4383,7 +4383,7 @@
     "title": "Sum of Sum of Divisors",
     "url": "https://projecteuler.net/problem=439",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
