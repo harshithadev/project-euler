@@ -5093,7 +5093,7 @@
     "title": "Tangent Circles",
     "url": "https://projecteuler.net/problem=510",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5103,7 +5103,7 @@
     "title": "Sequences with Nice Divisibility Properties",
     "url": "https://projecteuler.net/problem=511",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5113,7 +5113,7 @@
     "title": "Sums of Totients of Powers",
     "url": "https://projecteuler.net/problem=512",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5123,7 +5123,7 @@
     "title": "Integral Median",
     "url": "https://projecteuler.net/problem=513",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5133,7 +5133,7 @@
     "title": "Geoboard Shapes",
     "url": "https://projecteuler.net/problem=514",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
