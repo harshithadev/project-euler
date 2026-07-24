@@ -4593,7 +4593,7 @@
     "title": "An Ant on the Move",
     "url": "https://projecteuler.net/problem=460",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4603,7 +4603,7 @@
     "title": "Almost Pi",
     "url": "https://projecteuler.net/problem=461",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4613,7 +4613,7 @@
     "title": "Permutation of 3-smooth Numbers",
     "url": "https://projecteuler.net/problem=462",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4623,7 +4623,7 @@
     "title": "A Weird Recurrence Relation",
     "url": "https://projecteuler.net/problem=463",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4633,7 +4633,7 @@
     "title": "M\u00f6bius Function and Intervals",
     "url": "https://projecteuler.net/problem=464",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
