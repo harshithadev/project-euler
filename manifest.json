@@ -4843,7 +4843,7 @@
     "title": "Maximum Number of Divisors",
     "url": "https://projecteuler.net/problem=485",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4853,7 +4853,7 @@
     "title": "Palindrome-containing Strings",
     "url": "https://projecteuler.net/problem=486",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4863,7 +4863,7 @@
     "title": "Sums of Power Sums",
     "url": "https://projecteuler.net/problem=487",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4873,7 +4873,7 @@
     "title": "Unbalanced Nim",
     "url": "https://projecteuler.net/problem=488",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4883,7 +4883,7 @@
     "title": "Common Factors Between Two Sequences",
     "url": "https://projecteuler.net/problem=489",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
