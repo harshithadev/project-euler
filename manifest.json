@@ -3143,7 +3143,7 @@
     "title": "Digital Root Clocks",
     "url": "https://projecteuler.net/problem=315",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3153,7 +3153,7 @@
     "title": "Numbers in Decimal Expansions",
     "url": "https://projecteuler.net/problem=316",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3163,7 +3163,7 @@
     "title": "Firecracker",
     "url": "https://projecteuler.net/problem=317",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3173,7 +3173,7 @@
     "title": "2011 Nines",
     "url": "https://projecteuler.net/problem=318",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3183,7 +3183,7 @@
     "title": "Bounded Sequences",
     "url": "https://projecteuler.net/problem=319",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
