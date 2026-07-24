@@ -4793,7 +4793,7 @@
     "title": "The Last Question",
     "url": "https://projecteuler.net/problem=480",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4803,7 +4803,7 @@
     "title": "Chef Showdown",
     "url": "https://projecteuler.net/problem=481",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4813,7 +4813,7 @@
     "title": "The Incenter of a Triangle",
     "url": "https://projecteuler.net/problem=482",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4823,7 +4823,7 @@
     "title": "Repeated Permutation",
     "url": "https://projecteuler.net/problem=483",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4833,7 +4833,7 @@
     "title": "Arithmetic Derivative",
     "url": "https://projecteuler.net/problem=484",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
