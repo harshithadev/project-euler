@@ -5043,7 +5043,7 @@
     "title": "Bidirectional Recurrence",
     "url": "https://projecteuler.net/problem=505",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5053,7 +5053,7 @@
     "title": "Clock Sequence",
     "url": "https://projecteuler.net/problem=506",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5063,7 +5063,7 @@
     "title": "Shortest Lattice Vector",
     "url": "https://projecteuler.net/problem=507",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5073,7 +5073,7 @@
     "title": "Integers in Base $i-1$",
     "url": "https://projecteuler.net/problem=508",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5083,7 +5083,7 @@
     "title": "Divisor Nim",
     "url": "https://projecteuler.net/problem=509",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
