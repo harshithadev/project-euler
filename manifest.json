@@ -3343,7 +3343,7 @@
     "title": "Gathering the Beans",
     "url": "https://projecteuler.net/problem=335",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3353,7 +3353,7 @@
     "title": "Maximix Arrangements",
     "url": "https://projecteuler.net/problem=336",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3363,7 +3363,7 @@
     "title": "Totient Stairstep Sequences",
     "url": "https://projecteuler.net/problem=337",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3373,7 +3373,7 @@
     "title": "Cutting Rectangular Grid Paper",
     "url": "https://projecteuler.net/problem=338",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3383,7 +3383,7 @@
     "title": "Peredur Fab Efrawg",
     "url": "https://projecteuler.net/problem=339",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
