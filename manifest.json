@@ -3743,7 +3743,7 @@
     "title": "Minimum of Subsequences",
     "url": "https://projecteuler.net/problem=375",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3753,7 +3753,7 @@
     "title": "Nontransitive Sets of Dice",
     "url": "https://projecteuler.net/problem=376",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3763,7 +3763,7 @@
     "title": "Sum of Digits - Experience #13",
     "url": "https://projecteuler.net/problem=377",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3773,7 +3773,7 @@
     "title": "Triangle Triples",
     "url": "https://projecteuler.net/problem=378",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3783,7 +3783,7 @@
     "title": "Least Common Multiple Count",
     "url": "https://projecteuler.net/problem=379",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
