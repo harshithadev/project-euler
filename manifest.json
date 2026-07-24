@@ -3543,7 +3543,7 @@
     "title": "Maximal Coprime Subset",
     "url": "https://projecteuler.net/problem=355",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3553,7 +3553,7 @@
     "title": "Largest Roots of Cubic Polynomials",
     "url": "https://projecteuler.net/problem=356",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3563,7 +3563,7 @@
     "title": "Prime Generating Integers",
     "url": "https://projecteuler.net/problem=357",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3573,7 +3573,7 @@
     "title": "Cyclic Numbers",
     "url": "https://projecteuler.net/problem=358",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3583,7 +3583,7 @@
     "title": "Hilbert's New Hotel",
     "url": "https://projecteuler.net/problem=359",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
