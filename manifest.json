@@ -5693,7 +5693,7 @@
     "title": "Snowflakes",
     "url": "https://projecteuler.net/problem=570",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5703,7 +5703,7 @@
     "title": "Super Pandigital Numbers",
     "url": "https://projecteuler.net/problem=571",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5713,7 +5713,7 @@
     "title": "Idempotent Matrices",
     "url": "https://projecteuler.net/problem=572",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5723,7 +5723,7 @@
     "title": "Unfair Race",
     "url": "https://projecteuler.net/problem=573",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5733,7 +5733,7 @@
     "title": "Verifying Primes",
     "url": "https://projecteuler.net/problem=574",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
