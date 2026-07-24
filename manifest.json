@@ -4243,7 +4243,7 @@
     "title": "Prime Connection",
     "url": "https://projecteuler.net/problem=425",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4253,7 +4253,7 @@
     "title": "Box-Ball System",
     "url": "https://projecteuler.net/problem=426",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4263,7 +4263,7 @@
     "title": "$n$-sequences",
     "url": "https://projecteuler.net/problem=427",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4273,7 +4273,7 @@
     "title": "Necklace of Circles",
     "url": "https://projecteuler.net/problem=428",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4283,7 +4283,7 @@
     "title": "Sum of Squares of Unitary Divisors",
     "url": "https://projecteuler.net/problem=429",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4293,7 +4293,7 @@
     "title": "Range Flips",
     "url": "https://projecteuler.net/problem=430",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
