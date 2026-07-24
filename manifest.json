@@ -4643,7 +4643,7 @@
     "title": "Polar Polygons",
     "url": "https://projecteuler.net/problem=465",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4653,7 +4653,7 @@
     "title": "Distinct Terms in a Multiplication Table",
     "url": "https://projecteuler.net/problem=466",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4663,7 +4663,7 @@
     "title": "Superinteger",
     "url": "https://projecteuler.net/problem=467",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4673,7 +4673,7 @@
     "title": "Smooth Divisors of Binomial Coefficients",
     "url": "https://projecteuler.net/problem=468",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4683,7 +4683,7 @@
     "title": "Empty Chairs",
     "url": "https://projecteuler.net/problem=469",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
