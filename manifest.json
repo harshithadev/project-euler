@@ -4303,7 +4303,7 @@
     "title": "Square Space Silo",
     "url": "https://projecteuler.net/problem=431",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4313,7 +4313,7 @@
     "title": "Totient Sum",
     "url": "https://projecteuler.net/problem=432",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4323,7 +4323,7 @@
     "title": "Steps in Euclid's Algorithm",
     "url": "https://projecteuler.net/problem=433",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4333,7 +4333,7 @@
     "title": "Rigid Graphs",
     "url": "https://projecteuler.net/problem=434",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
