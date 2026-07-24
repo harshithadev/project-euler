@@ -5493,7 +5493,7 @@
     "title": "Divisor Game",
     "url": "https://projecteuler.net/problem=550",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5503,7 +5503,7 @@
     "title": "Sum of Digits Sequence",
     "url": "https://projecteuler.net/problem=551",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5513,7 +5513,7 @@
     "title": "Chinese Leftovers II",
     "url": "https://projecteuler.net/problem=552",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5523,7 +5523,7 @@
     "title": "Power Sets of Power Sets",
     "url": "https://projecteuler.net/problem=553",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5533,7 +5533,7 @@
     "title": "Centaurs on a Chess Board",
     "url": "https://projecteuler.net/problem=554",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
