@@ -3893,7 +3893,7 @@
     "title": "Triangles with Non Rational Sides and Integral Area",
     "url": "https://projecteuler.net/problem=390",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3903,7 +3903,7 @@
     "title": "Hopping Game",
     "url": "https://projecteuler.net/problem=391",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3913,7 +3913,7 @@
     "title": "Enmeshed Unit Circle",
     "url": "https://projecteuler.net/problem=392",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3923,7 +3923,7 @@
     "title": "Migrating Ants",
     "url": "https://projecteuler.net/problem=393",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3933,7 +3933,7 @@
     "title": "Eating Pie",
     "url": "https://projecteuler.net/problem=394",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
