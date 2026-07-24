@@ -5443,7 +5443,7 @@
     "title": "Faulhaber's Formulas",
     "url": "https://projecteuler.net/problem=545",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5453,7 +5453,7 @@
     "title": "The Floor's Revenge",
     "url": "https://projecteuler.net/problem=546",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5463,7 +5463,7 @@
     "title": "Distance of Random Points Within Hollow Square Laminae",
     "url": "https://projecteuler.net/problem=547",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5473,7 +5473,7 @@
     "title": "Gozinta Chains",
     "url": "https://projecteuler.net/problem=548",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5483,7 +5483,7 @@
     "title": "Divisibility of Factorials",
     "url": "https://projecteuler.net/problem=549",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
