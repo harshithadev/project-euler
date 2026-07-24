@@ -4193,7 +4193,7 @@
     "title": "$2 \\times 2$ Positive Integer Matrix",
     "url": "https://projecteuler.net/problem=420",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4203,7 +4203,7 @@
     "title": "Prime Factors of $n^{15}+1$",
     "url": "https://projecteuler.net/problem=421",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4213,7 +4213,7 @@
     "title": "Sequence of Points on a Hyperbola",
     "url": "https://projecteuler.net/problem=422",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4223,7 +4223,7 @@
     "title": "Consecutive Die Throws",
     "url": "https://projecteuler.net/problem=423",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4233,7 +4233,7 @@
     "title": "Kakuro",
     "url": "https://projecteuler.net/problem=424",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
