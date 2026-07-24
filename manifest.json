@@ -2943,7 +2943,7 @@
     "title": "Lenticular Holes",
     "url": "https://projecteuler.net/problem=295",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2953,7 +2953,7 @@
     "title": "Angular Bisector and Tangent",
     "url": "https://projecteuler.net/problem=296",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2963,7 +2963,7 @@
     "title": "Zeckendorf Representation",
     "url": "https://projecteuler.net/problem=297",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2973,7 +2973,7 @@
     "title": "Selective Amnesia",
     "url": "https://projecteuler.net/problem=298",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -2983,7 +2983,7 @@
     "title": "Three Similar Triangles",
     "url": "https://projecteuler.net/problem=299",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
