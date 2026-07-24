@@ -3443,7 +3443,7 @@
     "title": "Matrix Sum",
     "url": "https://projecteuler.net/problem=345",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3453,7 +3453,7 @@
     "title": "Strong Repunits",
     "url": "https://projecteuler.net/problem=346",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3463,7 +3463,7 @@
     "title": "Largest Integer Divisible by Two Primes",
     "url": "https://projecteuler.net/problem=347",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3473,7 +3473,7 @@
     "title": "Sum of a Square and a Cube",
     "url": "https://projecteuler.net/problem=348",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3483,7 +3483,7 @@
     "title": "Langton's Ant",
     "url": "https://projecteuler.net/problem=349",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
