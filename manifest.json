@@ -3643,7 +3643,7 @@
     "title": "A Huge Binomial Coefficient",
     "url": "https://projecteuler.net/problem=365",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3653,7 +3653,7 @@
     "title": "Stone Game III",
     "url": "https://projecteuler.net/problem=366",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3663,7 +3663,7 @@
     "title": "Bozo Sort",
     "url": "https://projecteuler.net/problem=367",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3673,7 +3673,7 @@
     "title": "A Kempner-like Series",
     "url": "https://projecteuler.net/problem=368",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3683,7 +3683,7 @@
     "title": "Badugi",
     "url": "https://projecteuler.net/problem=369",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
