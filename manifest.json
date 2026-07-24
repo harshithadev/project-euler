@@ -4443,7 +4443,7 @@
     "title": "Retractions A",
     "url": "https://projecteuler.net/problem=445",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4453,7 +4453,7 @@
     "title": "Retractions B",
     "url": "https://projecteuler.net/problem=446",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4463,7 +4463,7 @@
     "title": "Retractions C",
     "url": "https://projecteuler.net/problem=447",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4473,7 +4473,7 @@
     "title": "Average Least Common Multiple",
     "url": "https://projecteuler.net/problem=448",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4483,7 +4483,7 @@
     "title": "Chocolate Covered Candy",
     "url": "https://projecteuler.net/problem=449",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
