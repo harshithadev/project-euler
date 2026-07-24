@@ -3393,7 +3393,7 @@
     "title": "Crazy Function",
     "url": "https://projecteuler.net/problem=340",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3403,7 +3403,7 @@
     "title": "Golomb's Self-describing Sequence",
     "url": "https://projecteuler.net/problem=341",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3413,7 +3413,7 @@
     "title": "The Totient of a Square Is a Cube",
     "url": "https://projecteuler.net/problem=342",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3423,7 +3423,7 @@
     "title": "Fractional Sequences",
     "url": "https://projecteuler.net/problem=343",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3433,7 +3433,7 @@
     "title": "Silver Dollar Game",
     "url": "https://projecteuler.net/problem=344",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
