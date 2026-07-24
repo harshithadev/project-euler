@@ -3093,7 +3093,7 @@
     "title": "Nim Square",
     "url": "https://projecteuler.net/problem=310",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3103,7 +3103,7 @@
     "title": "Biclinic Integral Quadrilaterals",
     "url": "https://projecteuler.net/problem=311",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3113,7 +3113,7 @@
     "title": "Cyclic Paths on Sierpi\u0144ski Graphs",
     "url": "https://projecteuler.net/problem=312",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3123,7 +3123,7 @@
     "title": "Sliding Game",
     "url": "https://projecteuler.net/problem=313",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3133,7 +3133,7 @@
     "title": "The Mouse on the Moon",
     "url": "https://projecteuler.net/problem=314",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
