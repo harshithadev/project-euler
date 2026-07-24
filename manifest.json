@@ -4693,7 +4693,7 @@
     "title": "Super Ramvok",
     "url": "https://projecteuler.net/problem=470",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4703,7 +4703,7 @@
     "title": "Triangle Inscribed in Ellipse",
     "url": "https://projecteuler.net/problem=471",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4713,7 +4713,7 @@
     "title": "Comfortable Distance II",
     "url": "https://projecteuler.net/problem=472",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4723,7 +4723,7 @@
     "title": "Phigital Number Base",
     "url": "https://projecteuler.net/problem=473",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4733,7 +4733,7 @@
     "title": "Last Digits of Divisors",
     "url": "https://projecteuler.net/problem=474",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
