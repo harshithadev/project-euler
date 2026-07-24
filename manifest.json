@@ -3843,7 +3843,7 @@
     "title": "Ellipses Inside Triangles",
     "url": "https://projecteuler.net/problem=385",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3853,7 +3853,7 @@
     "title": "Maximum Length of an Antichain",
     "url": "https://projecteuler.net/problem=386",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3863,7 +3863,7 @@
     "title": "Harshad Numbers",
     "url": "https://projecteuler.net/problem=387",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3873,7 +3873,7 @@
     "title": "Distinct Lines",
     "url": "https://projecteuler.net/problem=388",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3883,7 +3883,7 @@
     "title": "Platonic Dice",
     "url": "https://projecteuler.net/problem=389",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
