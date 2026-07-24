@@ -7,41 +7,44 @@ Count prime values of 2n^2-1 for 1 < n <= 50,000,000.
 Answer: 5437849
 """
 import numpy as np
+from numba import njit
 
 
+@njit
 def prime_quadratic_count(limit: int) -> int:
     """Use the two modular roots of each discovered factor as sieve strides."""
     if limit < 2:
         return 0
 
-    sequence = np.arange(limit + 1, dtype=np.uint64)
-    np.square(sequence, out=sequence)
-    sequence *= 2
-    sequence -= 1
-    sequence[:2] = 0
-
-    composite = np.zeros(limit + 1, dtype=np.bool_)
-    prime_count = limit - 1
-
+    residuals = np.empty(limit + 1, dtype=np.int64)
+    residuals[0] = residuals[1] = 1
     for index in range(2, limit + 1):
-        prime = int(sequence[index])
-        if not 1 < prime <= 2 * limit:
+        residuals[index] = 2 * index * index - 1
+
+    prime_count = 0
+    for index in range(2, limit + 1):
+        original = 2 * index * index - 1
+        if residuals[index] == original:
+            prime_count += 1
+
+        prime = residuals[index]
+        if prime <= 1 or prime > index + limit:
             continue
 
-        starts = (index + prime, index + (2 * (prime - index)) % prime)
-        for start in starts:
-            if start <= index:
-                start += prime
+        for target in range(index + prime, limit + 1, prime):
+            value = residuals[target]
+            while value % prime == 0:
+                value //= prime
+            residuals[target] = value
 
-            values = sequence[start::prime]
-            flags = composite[start::prime]
-            prime_count -= int(np.count_nonzero(~flags))
-            flags[:] = True
-
-            divisible = values % prime == 0
-            while divisible.any():
-                values[divisible] //= prime
-                divisible = values % prime == 0
+        start = (-index) % prime
+        if start <= index:
+            start += ((index - start) // prime + 1) * prime
+        for target in range(start, limit + 1, prime):
+            value = residuals[target]
+            while value % prime == 0:
+                value //= prime
+            residuals[target] = value
 
     return prime_count
 
