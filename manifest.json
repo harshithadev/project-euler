@@ -3593,7 +3593,7 @@
     "title": "Scary Sphere",
     "url": "https://projecteuler.net/problem=360",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3603,7 +3603,7 @@
     "title": "Subsequence of Thue-Morse Sequence",
     "url": "https://projecteuler.net/problem=361",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3613,7 +3613,7 @@
     "title": "Squarefree Factors",
     "url": "https://projecteuler.net/problem=362",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3623,7 +3623,7 @@
     "title": "B\u00e9zier Curves",
     "url": "https://projecteuler.net/problem=363",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3633,7 +3633,7 @@
     "title": "Comfortable Distance",
     "url": "https://projecteuler.net/problem=364",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
