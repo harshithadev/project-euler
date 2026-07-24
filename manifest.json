@@ -4743,7 +4743,7 @@
     "title": "Music Festival",
     "url": "https://projecteuler.net/problem=475",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4753,7 +4753,7 @@
     "title": "Circle Packing II",
     "url": "https://projecteuler.net/problem=476",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4763,7 +4763,7 @@
     "title": "Number Sequence Game",
     "url": "https://projecteuler.net/problem=477",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4773,7 +4773,7 @@
     "title": "Mixtures",
     "url": "https://projecteuler.net/problem=478",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4783,7 +4783,7 @@
     "title": "Roots on the Rise",
     "url": "https://projecteuler.net/problem=479",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
