@@ -3243,7 +3243,7 @@
     "title": "Stone Game II",
     "url": "https://projecteuler.net/problem=325",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3253,7 +3253,7 @@
     "title": "Modulo Summations",
     "url": "https://projecteuler.net/problem=326",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3263,7 +3263,7 @@
     "title": "Rooms of Doom",
     "url": "https://projecteuler.net/problem=327",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3273,7 +3273,7 @@
     "title": "Lowest-cost Search",
     "url": "https://projecteuler.net/problem=328",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3283,7 +3283,7 @@
     "title": "Prime Frog",
     "url": "https://projecteuler.net/problem=329",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
