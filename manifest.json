@@ -5793,7 +5793,7 @@
     "title": "Squarefree Hilbert Numbers",
     "url": "https://projecteuler.net/problem=580",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5803,7 +5803,7 @@
     "title": "$47$-smooth Triangular Numbers",
     "url": "https://projecteuler.net/problem=581",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5813,7 +5813,7 @@
     "title": "Nearly Isosceles $120$ Degree Triangles",
     "url": "https://projecteuler.net/problem=582",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5823,7 +5823,7 @@
     "title": "Heron Envelopes",
     "url": "https://projecteuler.net/problem=583",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5833,7 +5833,7 @@
     "title": "Birthday Problem Revisited",
     "url": "https://projecteuler.net/problem=584",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
