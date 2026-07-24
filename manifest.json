@@ -4043,7 +4043,7 @@
     "title": "A Rectangular Tiling",
     "url": "https://projecteuler.net/problem=405",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4053,7 +4053,7 @@
     "title": "Guessing Game",
     "url": "https://projecteuler.net/problem=406",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4063,7 +4063,7 @@
     "title": "Idempotents",
     "url": "https://projecteuler.net/problem=407",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4073,7 +4073,7 @@
     "title": "Admissible Paths Through a Grid",
     "url": "https://projecteuler.net/problem=408",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4083,7 +4083,7 @@
     "title": "Nim Extreme",
     "url": "https://projecteuler.net/problem=409",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
