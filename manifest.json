@@ -2993,7 +2993,7 @@
     "title": "Protein Folding",
     "url": "https://projecteuler.net/problem=300",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3003,7 +3003,7 @@
     "title": "Nim",
     "url": "https://projecteuler.net/problem=301",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3013,7 +3013,7 @@
     "title": "Strong Achilles Numbers",
     "url": "https://projecteuler.net/problem=302",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3023,7 +3023,7 @@
     "title": "Multiples with Small Digits",
     "url": "https://projecteuler.net/problem=303",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3033,7 +3033,7 @@
     "title": "Primonacci",
     "url": "https://projecteuler.net/problem=304",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
