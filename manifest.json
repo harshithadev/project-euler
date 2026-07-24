@@ -5193,7 +5193,7 @@
     "title": "Simbers",
     "url": "https://projecteuler.net/problem=520",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5203,7 +5203,7 @@
     "title": "Smallest Prime Factor",
     "url": "https://projecteuler.net/problem=521",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5213,7 +5213,7 @@
     "title": "Hilbert's Blackout",
     "url": "https://projecteuler.net/problem=522",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5223,7 +5223,7 @@
     "title": "First Sort I",
     "url": "https://projecteuler.net/problem=523",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5233,7 +5233,7 @@
     "title": "First Sort II",
     "url": "https://projecteuler.net/problem=524",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
