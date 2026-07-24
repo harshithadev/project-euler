@@ -3693,7 +3693,7 @@
     "title": "Geometric Triangles",
     "url": "https://projecteuler.net/problem=370",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3703,7 +3703,7 @@
     "title": "Licence Plates",
     "url": "https://projecteuler.net/problem=371",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3713,7 +3713,7 @@
     "title": "Pencils of Rays",
     "url": "https://projecteuler.net/problem=372",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3723,7 +3723,7 @@
     "title": "Circumscribed Circles",
     "url": "https://projecteuler.net/problem=373",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3733,7 +3733,7 @@
     "title": "Maximum Integer Partition Product",
     "url": "https://projecteuler.net/problem=374",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
