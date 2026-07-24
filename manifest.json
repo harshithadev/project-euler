@@ -4093,7 +4093,7 @@
     "title": "Circle and Tangent Line",
     "url": "https://projecteuler.net/problem=410",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4103,7 +4103,7 @@
     "title": "Uphill Paths",
     "url": "https://projecteuler.net/problem=411",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4113,7 +4113,7 @@
     "title": "Gnomon Numbering",
     "url": "https://projecteuler.net/problem=412",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4123,7 +4123,7 @@
     "title": "One-child Numbers",
     "url": "https://projecteuler.net/problem=413",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4133,7 +4133,7 @@
     "title": "Kaprekar Constant",
     "url": "https://projecteuler.net/problem=414",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
