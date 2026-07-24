@@ -4543,7 +4543,7 @@
     "title": "Powers with Trailing Digits",
     "url": "https://projecteuler.net/problem=455",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4553,7 +4553,7 @@
     "title": "Triangles Containing the Origin II",
     "url": "https://projecteuler.net/problem=456",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4563,7 +4563,7 @@
     "title": "A Polynomial Modulo the Square of a Prime",
     "url": "https://projecteuler.net/problem=457",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4573,7 +4573,7 @@
     "title": "Permutations of Project",
     "url": "https://projecteuler.net/problem=458",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4583,7 +4583,7 @@
     "title": "Flipping Game",
     "url": "https://projecteuler.net/problem=459",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
