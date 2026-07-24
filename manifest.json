@@ -5143,7 +5143,7 @@
     "title": "Dissonant Numbers",
     "url": "https://projecteuler.net/problem=515",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5153,7 +5153,7 @@
     "title": "$5$-smooth Totients",
     "url": "https://projecteuler.net/problem=516",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5163,7 +5163,7 @@
     "title": "A Real Recursion",
     "url": "https://projecteuler.net/problem=517",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5173,7 +5173,7 @@
     "title": "Prime Triples and Geometric Sequences",
     "url": "https://projecteuler.net/problem=518",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5183,7 +5183,7 @@
     "title": "Tricoloured Coin Fountains",
     "url": "https://projecteuler.net/problem=519",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
