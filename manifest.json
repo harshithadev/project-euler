@@ -3043,7 +3043,7 @@
     "title": "Reflexive Position",
     "url": "https://projecteuler.net/problem=305",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3053,7 +3053,7 @@
     "title": "Paper-strip Game",
     "url": "https://projecteuler.net/problem=306",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3063,7 +3063,7 @@
     "title": "Chip Defects",
     "url": "https://projecteuler.net/problem=307",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3073,7 +3073,7 @@
     "title": "An Amazing Prime-generating Automaton",
     "url": "https://projecteuler.net/problem=308",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -3083,7 +3083,7 @@
     "title": "Integer Ladders",
     "url": "https://projecteuler.net/problem=309",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
