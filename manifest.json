@@ -4493,7 +4493,7 @@
     "title": "Hypocycloid and Lattice Points",
     "url": "https://projecteuler.net/problem=450",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4503,7 +4503,7 @@
     "title": "Modular Inverses",
     "url": "https://projecteuler.net/problem=451",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4513,7 +4513,7 @@
     "title": "Long Products",
     "url": "https://projecteuler.net/problem=452",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4523,7 +4523,7 @@
     "title": "Lattice Quadrilaterals",
     "url": "https://projecteuler.net/problem=453",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4533,7 +4533,7 @@
     "title": "Diophantine Reciprocals III",
     "url": "https://projecteuler.net/problem=454",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
