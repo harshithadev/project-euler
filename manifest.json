@@ -5743,7 +5743,7 @@
     "title": "Wandering Robots",
     "url": "https://projecteuler.net/problem=575",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5753,7 +5753,7 @@
     "title": "Irrational Jumps",
     "url": "https://projecteuler.net/problem=576",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5763,7 +5763,7 @@
     "title": "Counting Hexagons",
     "url": "https://projecteuler.net/problem=577",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5773,7 +5773,7 @@
     "title": "Integers with Decreasing Prime Powers",
     "url": "https://projecteuler.net/problem=578",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5783,7 +5783,7 @@
     "title": "Lattice Points in Lattice Cubes",
     "url": "https://projecteuler.net/problem=579",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
