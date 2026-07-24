@@ -4893,7 +4893,7 @@
     "title": "Jumping Frog",
     "url": "https://projecteuler.net/problem=490",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4903,7 +4903,7 @@
     "title": "Double Pandigital Number Divisible by $11$",
     "url": "https://projecteuler.net/problem=491",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4913,7 +4913,7 @@
     "title": "Exploding Sequence",
     "url": "https://projecteuler.net/problem=492",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4923,7 +4923,7 @@
     "title": "Under the Rainbow",
     "url": "https://projecteuler.net/problem=493",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -4933,7 +4933,7 @@
     "title": "Collatz Prefix Families",
     "url": "https://projecteuler.net/problem=494",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
