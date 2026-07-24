@@ -5643,7 +5643,7 @@
     "title": "Divisibility of Sum of Divisors",
     "url": "https://projecteuler.net/problem=565",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5653,7 +5653,7 @@
     "title": "Cake Icing Puzzle",
     "url": "https://projecteuler.net/problem=566",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5663,7 +5663,7 @@
     "title": "Reciprocal Games I",
     "url": "https://projecteuler.net/problem=567",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5673,7 +5673,7 @@
     "title": "Reciprocal Games II",
     "url": "https://projecteuler.net/problem=568",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -5683,7 +5683,7 @@
     "title": "Prime Mountain Range",
     "url": "https://projecteuler.net/problem=569",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
