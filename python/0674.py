@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""
+r"""
 Project Euler Problem 674: Solving $\mathcal{I}$-equations
 https://projecteuler.net/problem=674
 

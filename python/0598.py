@@ -8,7 +8,7 @@ Answer: 543194779059
 
 from __future__ import annotations
 
-"""Project Euler 598: Split Divisibilities
+r"""Project Euler 598: Split Divisibilities
 
 We need C(100!) where C(n) counts pairs (a,b) with a*b=n, a<=b and
 both a and b have the same number of divisors.

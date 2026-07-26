@@ -68,7 +68,7 @@ def factorize(n: int, primes: list[int]) -> list[tuple[int, int]]:
 
 
 def t_of_n(n: int, primes: list[int]) -> int:
-    """Compute t(n) exactly from the closed form.
+    r"""Compute t(n) exactly from the closed form.
 
     If n = \prod p_i^{e_i}, then:
       t(n) = \sum_{p^e || n} (n/p^e) * ( (p-1)p^{e-1} - 1 )

@@ -8,7 +8,7 @@ Answer: 29894398
 
 from __future__ import annotations
 
-"""Project Euler 854: Pisano Periods 2
+r"""Project Euler 854: Pisano Periods 2
 
 We need P(N) = \prod_{p=1..N} M(p) (mod MOD), where M(p) is the largest n with
 Pisano period pi(n)=p, or 1 if no such n exists.

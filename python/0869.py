@@ -13,7 +13,7 @@ Created on Fri Mar  8 15:48:01 2024
 
 @author: IP176077
 """
-"""
+r"""
 Project Euler Problem 869
 
 2 = 10

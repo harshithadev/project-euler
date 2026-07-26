@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""
+r"""
 Project Euler Problem 609: $\pi$ Sequences
 https://projecteuler.net/problem=609
 

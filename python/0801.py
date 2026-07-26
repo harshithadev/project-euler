@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""
+r"""
 Project Euler Problem 801: $x^y \equiv y^x$
 https://projecteuler.net/problem=801
 

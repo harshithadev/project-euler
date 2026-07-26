@@ -14,7 +14,7 @@ Created on Tue Jun 29 20:39:22 2021
 @author: igorvanloo
 """
 
-"""
+r"""
 Project Euler Problem 659
 
 Consider the sequence  $n^2+3$ with $n \ge 1$.

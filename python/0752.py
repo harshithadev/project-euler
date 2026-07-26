@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""
+r"""
 Project Euler Problem 752: Powers of $1+\sqrt 7$
 https://projecteuler.net/problem=752
 

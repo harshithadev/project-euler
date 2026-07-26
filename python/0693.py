@@ -102,7 +102,7 @@ def _step_active_set(active: List[int], mod: int) -> List[int]:
 
 
 def g(x: int, big_threshold: int = 100_000) -> int:
-    """
+    r"""
     Compute g(x) (maximum chain length over y<x).
 
     Key idea:

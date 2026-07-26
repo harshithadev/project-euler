@@ -6,7 +6,7 @@ https://projecteuler.net/problem=942
 Answer: 557539756
 """
 
-"""Project Euler 942: Mersenne's Square Root
+r"""Project Euler 942: Mersenne's Square Root
 
 We need R(q): the minimal x > 0 such that x^2 \equiv q (mod p) where p = 2^q - 1.
 For the given q, p is a (Mersenne) prime.

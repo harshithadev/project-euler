@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""
+r"""
 Project Euler Problem 675: $2^{\omega(n)}$
 https://projecteuler.net/problem=675
 

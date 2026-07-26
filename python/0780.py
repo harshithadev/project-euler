@@ -8,7 +8,7 @@ Answer: 613979935
 
 from __future__ import annotations
 
-"""Project Euler 780 — fast computation of G(N) modulo 1_000_000_007.
+r"""Project Euler 780 — fast computation of G(N) modulo 1_000_000_007.
 
 This program is self-contained (pure Python) and single-core.
 

@@ -8,7 +8,7 @@ Answer: 205702861096933200
 
 from __future__ import annotations
 
-"""Project Euler 881: Divisor Graph Width
+r"""Project Euler 881: Divisor Graph Width
 
 We model the divisor graph in terms of the exponent vector of n.
 If n = \prod p_i^{e_i}, every divisor corresponds to a vector (f_i) with 0<=f_i<=e_i.
