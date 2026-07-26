@@ -8093,7 +8093,7 @@
     "title": "XOR-Primes",
     "url": "https://projecteuler.net/problem=810",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8103,7 +8103,7 @@
     "title": "Bitwise Recursion",
     "url": "https://projecteuler.net/problem=811",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8113,7 +8113,7 @@
     "title": "Dynamical Polynomials",
     "url": "https://projecteuler.net/problem=812",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8123,7 +8123,7 @@
     "title": "XOR-Powers",
     "url": "https://projecteuler.net/problem=813",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8133,7 +8133,7 @@
     "title": "Mezzo-forte",
     "url": "https://projecteuler.net/problem=814",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8143,7 +8143,7 @@
     "title": "Group by Value",
     "url": "https://projecteuler.net/problem=815",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8153,7 +8153,7 @@
     "title": "Shortest Distance Among Points",
     "url": "https://projecteuler.net/problem=816",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8163,7 +8163,7 @@
     "title": "Digits in Squares",
     "url": "https://projecteuler.net/problem=817",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8173,7 +8173,7 @@
     "title": "SET",
     "url": "https://projecteuler.net/problem=818",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8183,7 +8183,7 @@
     "title": "Iterative Sampling",
     "url": "https://projecteuler.net/problem=819",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8193,7 +8193,7 @@
     "title": "$N$thDigit of Reciprocals",
     "url": "https://projecteuler.net/problem=820",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8203,7 +8203,7 @@
     "title": "123-Separable",
     "url": "https://projecteuler.net/problem=821",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8213,7 +8213,7 @@
     "title": "Square the Smallest",
     "url": "https://projecteuler.net/problem=822",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8223,7 +8223,7 @@
     "title": "Factor Shuffle",
     "url": "https://projecteuler.net/problem=823",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8233,7 +8233,7 @@
     "title": "Chess Sliders",
     "url": "https://projecteuler.net/problem=824",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8243,7 +8243,7 @@
     "title": "Chasing Game",
     "url": "https://projecteuler.net/problem=825",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8253,7 +8253,7 @@
     "title": "Birds on a Wire",
     "url": "https://projecteuler.net/problem=826",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8263,7 +8263,7 @@
     "title": "Pythagorean Triple Occurrence",
     "url": "https://projecteuler.net/problem=827",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8273,7 +8273,7 @@
     "title": "Numbers Challenge",
     "url": "https://projecteuler.net/problem=828",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8283,7 +8283,7 @@
     "title": "Integral Fusion",
     "url": "https://projecteuler.net/problem=829",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8293,7 +8293,7 @@
     "title": "Binomials and Powers",
     "url": "https://projecteuler.net/problem=830",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8303,7 +8303,7 @@
     "title": "Triple Product",
     "url": "https://projecteuler.net/problem=831",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8313,7 +8313,7 @@
     "title": "Mex Sequence",
     "url": "https://projecteuler.net/problem=832",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8323,7 +8323,7 @@
     "title": "Square Triangle Products",
     "url": "https://projecteuler.net/problem=833",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8333,7 +8333,7 @@
     "title": "Add and Divide",
     "url": "https://projecteuler.net/problem=834",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8343,7 +8343,7 @@
     "title": "Supernatural Triangles",
     "url": "https://projecteuler.net/problem=835",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8353,7 +8353,7 @@
     "title": "A Bold Proposition",
     "url": "https://projecteuler.net/problem=836",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8363,7 +8363,7 @@
     "title": "Amidakuji",
     "url": "https://projecteuler.net/problem=837",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8373,7 +8373,7 @@
     "title": "Not Coprime",
     "url": "https://projecteuler.net/problem=838",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8383,7 +8383,7 @@
     "title": "Beans in Bowls",
     "url": "https://projecteuler.net/problem=839",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8393,7 +8393,7 @@
     "title": "Sum of Products",
     "url": "https://projecteuler.net/problem=840",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8403,7 +8403,7 @@
     "title": "Regular Star Polygons",
     "url": "https://projecteuler.net/problem=841",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8413,7 +8413,7 @@
     "title": "Irregular Star Polygons",
     "url": "https://projecteuler.net/problem=842",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8423,7 +8423,7 @@
     "title": "Periodic Circles",
     "url": "https://projecteuler.net/problem=843",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8433,7 +8433,7 @@
     "title": "$k$-Markov Numbers",
     "url": "https://projecteuler.net/problem=844",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8443,7 +8443,7 @@
     "title": "Prime Digit Sum",
     "url": "https://projecteuler.net/problem=845",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8453,7 +8453,7 @@
     "title": "Magic Bracelets",
     "url": "https://projecteuler.net/problem=846",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8463,7 +8463,7 @@
     "title": "Jack's Bean",
     "url": "https://projecteuler.net/problem=847",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8473,7 +8473,7 @@
     "title": "Guessing with Sets",
     "url": "https://projecteuler.net/problem=848",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8483,7 +8483,7 @@
     "title": "The Tournament",
     "url": "https://projecteuler.net/problem=849",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8493,7 +8493,7 @@
     "title": "Fractions of Powers",
     "url": "https://projecteuler.net/problem=850",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8503,7 +8503,7 @@
     "title": "SOP and POS",
     "url": "https://projecteuler.net/problem=851",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8513,7 +8513,7 @@
     "title": "Coins in a Box",
     "url": "https://projecteuler.net/problem=852",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8523,7 +8523,7 @@
     "title": "Pisano Periods 1",
     "url": "https://projecteuler.net/problem=853",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8533,7 +8533,7 @@
     "title": "Pisano Periods 2",
     "url": "https://projecteuler.net/problem=854",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8543,7 +8543,7 @@
     "title": "Delphi Paper",
     "url": "https://projecteuler.net/problem=855",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8553,7 +8553,7 @@
     "title": "Waiting for a Pair",
     "url": "https://projecteuler.net/problem=856",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8563,7 +8563,7 @@
     "title": "Beautiful Graphs",
     "url": "https://projecteuler.net/problem=857",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8573,7 +8573,7 @@
     "title": "LCM",
     "url": "https://projecteuler.net/problem=858",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8583,7 +8583,7 @@
     "title": "Cookie Game",
     "url": "https://projecteuler.net/problem=859",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8593,7 +8593,7 @@
     "title": "Gold and Silver Coin Game",
     "url": "https://projecteuler.net/problem=860",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8603,7 +8603,7 @@
     "title": "Products of Bi-Unitary Divisors",
     "url": "https://projecteuler.net/problem=861",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8613,7 +8613,7 @@
     "title": "Larger Digit Permutation",
     "url": "https://projecteuler.net/problem=862",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8623,7 +8623,7 @@
     "title": "Different Dice",
     "url": "https://projecteuler.net/problem=863",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8633,7 +8633,7 @@
     "title": "Square + 1 = Squarefree",
     "url": "https://projecteuler.net/problem=864",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8643,7 +8643,7 @@
     "title": "Triplicate Numbers",
     "url": "https://projecteuler.net/problem=865",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8653,7 +8653,7 @@
     "title": "Tidying Up B",
     "url": "https://projecteuler.net/problem=866",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8663,7 +8663,7 @@
     "title": "Tiling Dodecagon",
     "url": "https://projecteuler.net/problem=867",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8673,7 +8673,7 @@
     "title": "Belfry Maths",
     "url": "https://projecteuler.net/problem=868",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8683,7 +8683,7 @@
     "title": "Prime Guessing",
     "url": "https://projecteuler.net/problem=869",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8693,7 +8693,7 @@
     "title": "Stone Game IV",
     "url": "https://projecteuler.net/problem=870",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8703,7 +8703,7 @@
     "title": "Drifting Subsets",
     "url": "https://projecteuler.net/problem=871",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8713,7 +8713,7 @@
     "title": "Recursive Tree",
     "url": "https://projecteuler.net/problem=872",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8723,7 +8723,7 @@
     "title": "Words with Gaps",
     "url": "https://projecteuler.net/problem=873",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8733,7 +8733,7 @@
     "title": "Maximal Prime Score",
     "url": "https://projecteuler.net/problem=874",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8743,7 +8743,7 @@
     "title": "Quadruple Congruence",
     "url": "https://projecteuler.net/problem=875",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8753,7 +8753,7 @@
     "title": "Triplet Tricks",
     "url": "https://projecteuler.net/problem=876",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8763,7 +8763,7 @@
     "title": "XOR-Equation A",
     "url": "https://projecteuler.net/problem=877",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8773,7 +8773,7 @@
     "title": "XOR-Equation B",
     "url": "https://projecteuler.net/problem=878",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8783,7 +8783,7 @@
     "title": "Touch-screen Password",
     "url": "https://projecteuler.net/problem=879",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8793,7 +8793,7 @@
     "title": "Nested Radicals",
     "url": "https://projecteuler.net/problem=880",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8803,7 +8803,7 @@
     "title": "Divisor Graph Width",
     "url": "https://projecteuler.net/problem=881",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8813,7 +8813,7 @@
     "title": "Removing Bits",
     "url": "https://projecteuler.net/problem=882",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8823,7 +8823,7 @@
     "title": "Remarkable Triangles",
     "url": "https://projecteuler.net/problem=883",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8833,7 +8833,7 @@
     "title": "Removing Cubes",
     "url": "https://projecteuler.net/problem=884",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8843,7 +8843,7 @@
     "title": "Sorted Digits",
     "url": "https://projecteuler.net/problem=885",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8853,7 +8853,7 @@
     "title": "Coprime Permutations",
     "url": "https://projecteuler.net/problem=886",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8863,7 +8863,7 @@
     "title": "Bounded Binary Search",
     "url": "https://projecteuler.net/problem=887",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8873,7 +8873,7 @@
     "title": "1249 Nim",
     "url": "https://projecteuler.net/problem=888",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8883,7 +8883,7 @@
     "title": "Rational Blancmange",
     "url": "https://projecteuler.net/problem=889",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8893,7 +8893,7 @@
     "title": "Binary Partitions",
     "url": "https://projecteuler.net/problem=890",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8903,7 +8903,7 @@
     "title": "Ambiguous Clock",
     "url": "https://projecteuler.net/problem=891",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8913,7 +8913,7 @@
     "title": "Zebra Circles",
     "url": "https://projecteuler.net/problem=892",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8923,7 +8923,7 @@
     "title": "Matchsticks",
     "url": "https://projecteuler.net/problem=893",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8933,7 +8933,7 @@
     "title": "Spiral of Circles",
     "url": "https://projecteuler.net/problem=894",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8943,7 +8943,7 @@
     "title": "Gold & Silver Coin Game II",
     "url": "https://projecteuler.net/problem=895",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8953,7 +8953,7 @@
     "title": "Divisible Ranges",
     "url": "https://projecteuler.net/problem=896",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8963,7 +8963,7 @@
     "title": "Maximal $n$-gon in a region",
     "url": "https://projecteuler.net/problem=897",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8973,7 +8973,7 @@
     "title": "Claire Voyant",
     "url": "https://projecteuler.net/problem=898",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8983,7 +8983,7 @@
     "title": "DistribuNim I",
     "url": "https://projecteuler.net/problem=899",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -8993,7 +8993,7 @@
     "title": "DistribuNim II",
     "url": "https://projecteuler.net/problem=900",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9003,7 +9003,7 @@
     "title": "Well Drilling",
     "url": "https://projecteuler.net/problem=901",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9013,7 +9013,7 @@
     "title": "Permutation Powers",
     "url": "https://projecteuler.net/problem=902",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9023,7 +9023,7 @@
     "title": "Total Permutation Powers",
     "url": "https://projecteuler.net/problem=903",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9033,7 +9033,7 @@
     "title": "Pythagorean Angle",
     "url": "https://projecteuler.net/problem=904",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9043,7 +9043,7 @@
     "title": "Now I Know",
     "url": "https://projecteuler.net/problem=905",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9053,7 +9053,7 @@
     "title": "A Collective Decision",
     "url": "https://projecteuler.net/problem=906",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9063,7 +9063,7 @@
     "title": "Stacking Cups",
     "url": "https://projecteuler.net/problem=907",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9073,7 +9073,7 @@
     "title": "Clock Sequence II",
     "url": "https://projecteuler.net/problem=908",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
@@ -9083,7 +9083,7 @@
     "title": "L-expressions I",
     "url": "https://projecteuler.net/problem=909",
     "solved": {
-      "python": false,
+      "python": true,
       "java": false,
       "cpp": false
     },
