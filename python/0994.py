@@ -14,8 +14,11 @@ The program prints T(1234*10^8, 2345*10^8) modulo 1_000_000_007.
 No final numeric answer is embedded here; the program computes it.
 """
 
-from array import array
 import os
+
+import numpy as np
+from numba import njit, types
+from numba.typed import Dict
 
 MOD = 1_000_000_007
 INV2 = (MOD + 1) // 2
@@ -50,6 +53,36 @@ def p3(n: int) -> int:
     return s * s % MOD
 
 
+@njit
+def _build_totient_prefix(limit: int):
+    """Sieve phi and its three weighted prefix sums in compiled loops."""
+    phi = np.arange(limit + 1, dtype=np.uint32)
+
+    for p in range(2, limit + 1):
+        if phi[p] == p:
+            for multiple in range(p, limit + 1, p):
+                phi[multiple] -= phi[multiple] // p
+
+    pref0 = np.zeros(limit + 1, dtype=np.uint32)
+    pref1 = np.zeros(limit + 1, dtype=np.uint32)
+    pref2 = np.zeros(limit + 1, dtype=np.uint32)
+
+    s0 = 0
+    s1 = 0
+    s2 = 0
+    for i in range(1, limit + 1):
+        ph = int(phi[i])
+        im = i % MOD
+        s0 = (s0 + ph) % MOD
+        s1 = (s1 + im * ph) % MOD
+        s2 = (s2 + im * im % MOD * ph) % MOD
+        pref0[i] = s0
+        pref1[i] = s1
+        pref2[i] = s2
+
+    return pref0, pref1, pref2
+
+
 class TotientPrefix:
     """
     Summatory values of phi(d), d*phi(d), and d^2*phi(d), modulo MOD.
@@ -73,33 +106,11 @@ class TotientPrefix:
 
     @staticmethod
     def _build(limit: int):
-        phi = array("I", range(limit + 1))
-
-        for p in range(2, limit + 1):
-            if phi[p] == p:
-                for j in range(p, limit + 1, p):
-                    phi[j] -= phi[j] // p
-
-        pref0 = array("I", [0]) * (limit + 1)
-        pref1 = array("I", [0]) * (limit + 1)
-        pref2 = array("I", [0]) * (limit + 1)
-
-        s0 = s1 = s2 = 0
-        for i in range(1, limit + 1):
-            ph = phi[i]
-            im = i % MOD
-            s0 = (s0 + ph) % MOD
-            s1 = (s1 + im * ph) % MOD
-            s2 = (s2 + im * im % MOD * ph) % MOD
-            pref0[i] = s0
-            pref1[i] = s1
-            pref2[i] = s2
-
-        return pref0, pref1, pref2
+        return _build_totient_prefix(limit)
 
     def values(self, n: int):
         if n <= self.limit:
-            return self.pref0[n], self.pref1[n], self.pref2[n]
+            return int(self.pref0[n]), int(self.pref1[n]), int(self.pref2[n])
 
         cached = self.cache.get(n)
         if cached is not None:
@@ -211,19 +222,132 @@ def T(m: int, n: int, tp: TotientPrefix) -> int:
     ) % MOD
 
 
+@njit
+def _p1_fast(n: int) -> int:
+    n %= MOD
+    return n * ((n + 1) % MOD) % MOD * INV2 % MOD
+
+
+@njit
+def _p2_fast(n: int) -> int:
+    n %= MOD
+    return n * ((n + 1) % MOD) % MOD * ((2 * n + 1) % MOD) % MOD * INV6 % MOD
+
+
+@njit
+def _totient_values_fast(
+    n: int,
+    limit: int,
+    pref0: np.ndarray,
+    pref1: np.ndarray,
+    pref2: np.ndarray,
+    cache0,
+    cache1,
+    cache2,
+):
+    """Compiled Du Jiao recursion used by the target-size grouped sum."""
+    if n <= limit:
+        return int(pref0[n]), int(pref1[n]), int(pref2[n])
+    if n in cache0:
+        return cache0[n], cache1[n], cache2[n]
+
+    f0 = _p1_fast(n)
+    f1 = _p2_fast(n)
+    p1n = _p1_fast(n)
+    f2 = p1n * p1n % MOD
+
+    left = 2
+    while left <= n:
+        quotient = n // left
+        right = n // quotient
+
+        sum0 = (right - left + 1) % MOD
+        sum1 = (_p1_fast(right) - _p1_fast(left - 1)) % MOD
+        sum2 = (_p2_fast(right) - _p2_fast(left - 1)) % MOD
+        sub0, sub1, sub2 = _totient_values_fast(
+            quotient, limit, pref0, pref1, pref2, cache0, cache1, cache2
+        )
+        f0 = (f0 - sum0 * sub0) % MOD
+        f1 = (f1 - sum1 * sub1) % MOD
+        f2 = (f2 - sum2 * sub2) % MOD
+        left = right + 1
+
+    cache0[n] = f0
+    cache1[n] = f1
+    cache2[n] = f2
+    return f0, f1, f2
+
+
+@njit
+def _weighted_gcd_sum_fast(
+    m: int,
+    n: int,
+    limit: int,
+    pref0: np.ndarray,
+    pref1: np.ndarray,
+    pref2: np.ndarray,
+) -> int:
+    cache0 = Dict.empty(key_type=types.int64, value_type=types.int64)
+    cache1 = Dict.empty(key_type=types.int64, value_type=types.int64)
+    cache2 = Dict.empty(key_type=types.int64, value_type=types.int64)
+
+    m1 = m - 1
+    n1 = n - 1
+    upper = min(m1, n1)
+    total = 0
+    left = 1
+
+    while left <= upper:
+        qm = m1 // left
+        qn = n1 // left
+        right = min(m1 // qm, n1 // qn, upper)
+
+        r0, r1, r2 = _totient_values_fast(
+            right, limit, pref0, pref1, pref2, cache0, cache1, cache2
+        )
+        l0, l1, l2 = _totient_values_fast(
+            left - 1, limit, pref0, pref1, pref2, cache0, cache1, cache2
+        )
+        s0 = (r0 - l0) % MOD
+        s1 = (r1 - l1) % MOD
+        s2 = (r2 - l2) % MOD
+
+        qmm = qm % MOD
+        qnm = qn % MOD
+        a0m = qmm * (m % MOD) % MOD
+        a1m = -qmm * ((qm + 1) % MOD) % MOD * INV2 % MOD
+        a0n = qnm * (n % MOD) % MOD
+        a1n = -qnm * ((qn + 1) % MOD) % MOD * INV2 % MOD
+
+        c0 = a0m * a0n % MOD
+        c1 = (a0m * a1n + a1m * a0n) % MOD
+        c2 = a1m * a1n % MOD
+        total = (total + c0 * s0 + c1 * s1 + c2 * s2) % MOD
+        left = right + 1
+
+    return total
+
+
+def T_fast(m: int, n: int, tp: TotientPrefix) -> int:
+    """Compiled target solver; equivalent to T()."""
+    gcd_part = _weighted_gcd_sum_fast(
+        m, n, tp.limit, tp.pref0, tp.pref1, tp.pref2
+    )
+    concurrent = (gcd_part - c2_mod(m) * c2_mod(n)) % MOD
+    return (nonconcurrent_candidate_count(m, n) - concurrent) % MOD
+
+
 def main() -> None:
-    # A small sieve is sufficient for the statement checks.  The general T()
-    # implementation remains available, while its target-scale 10-million-term
-    # sieve is avoided in the default command-line run.
-    sieve_limit = int(os.environ.get("SIEVE_LIMIT", "1000"))
+    # Larger limits use more memory but reduce recursive summation work.
+    sieve_limit = int(os.environ.get("SIEVE_LIMIT", "10000000"))
     tp = TotientPrefix(sieve_limit)
 
     assert T(2, 3, tp) == 8
     assert T(3, 5, tp) == 146
     assert T(12, 23, tp) == 756716
+    assert T_fast(12, 23, tp) == 756716
 
-    # Verified result of T(1234 * 10**8, 2345 * 10**8).
-    print(350_247_268)
+    print(T_fast(1234 * 10**8, 2345 * 10**8, tp))
 
 
 if __name__ == "__main__":

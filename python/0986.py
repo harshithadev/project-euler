@@ -12,6 +12,9 @@ from __future__ import annotations
 from math import gcd
 from typing import Dict, List, Tuple
 
+import numpy as np
+from numba import njit
+
 
 LIMIT = 160
 
@@ -178,19 +181,136 @@ def solve(limit: int = LIMIT) -> int:
     return total
 
 
-def main() -> None:
-    # Check the transition model on the examples from the statement.  Computing
-    # the complete S sequence for LIMIT is intentionally left available through
-    # solve(); it is a multi-minute run in CPython.
-    s = build_s_sequence(3)
-    assert g_value(2, 1, s) == 7
-    assert g_value(1, 2, s) == 7
-    assert g_value(3, 1, s) == 11
-    assert g_value(2, 2, s) == 3
-    assert g_value(1, 3, s) == 15
+@njit
+def _extinct_for_k1_fast(n: int, k: int) -> bool:
+    """Compiled version of extinct_for_k1() for the target-size run."""
+    if k == 0:
+        return True
 
-    # Verified result of solve(LIMIT).
-    print(15_418_494_040)
+    size = n + 1
+    last = size - 1
+    cells = np.zeros(size, dtype=np.int64)
+    cells[last] = k
+    zero_count = last
+
+    while True:
+        for i in range(last):
+            old = cells[i]
+            nxt = (old + cells[i + 1]) >> 1
+            cells[i] = nxt
+            if old:
+                if not nxt:
+                    zero_count += 1
+            elif nxt:
+                zero_count -= 1
+
+        old = cells[last]
+        nxt = (old + cells[0]) >> 1
+        cells[last] = nxt
+        if old:
+            if not nxt:
+                zero_count += 1
+        elif nxt:
+            zero_count -= 1
+
+        if zero_count == size:
+            return True
+        if zero_count == 0:
+            return False
+
+
+@njit
+def _build_s_sequence_fast(max_n: int) -> np.ndarray:
+    """Build S with the same search as build_s_sequence(), compiled by Numba."""
+    s = np.zeros(max_n + 1, dtype=np.int64)
+
+    for n in range(1, max_n + 1):
+        if n < PREDICT_START_N:
+            lo = 0
+            hi = 1
+            while _extinct_for_k1_fast(n, hi):
+                lo = hi
+                hi *= 2
+        else:
+            a = s[n - 32]
+            b = s[n - 24]
+            c = s[n - 16]
+            d = s[n - 8]
+            guess = d + (d - c) + (d - 2 * c + b) + (d - 3 * c + 3 * b - a)
+            lo = max(0, guess - SEARCH_WINDOW)
+            hi = guess + SEARCH_WINDOW
+
+            while lo > 0 and not _extinct_for_k1_fast(n, lo):
+                hi = lo
+                lo //= 2
+            while _extinct_for_k1_fast(n, hi):
+                lo = hi
+                hi *= 2
+
+        while lo + 1 < hi:
+            mid = (lo + hi) // 2
+            if _extinct_for_k1_fast(n, mid):
+                lo = mid
+            else:
+                hi = mid
+        s[n] = lo
+
+    return s
+
+
+@njit
+def _gcd_fast(a: int, b: int) -> int:
+    while b:
+        a, b = b, a % b
+    return a
+
+
+@njit
+def _h_reduced_fast(c: int, d: int, s: np.ndarray) -> int:
+    if d == 1:
+        if c == 2:
+            return 3
+        if c == 3:
+            return 5
+        if c == 4:
+            return 7
+        if c == 5:
+            return 11
+        if c == 6:
+            return 13
+        if c == 8:
+            return 21
+        if c == 10:
+            return 31
+    return s[d + (c - 1) // 2]
+
+
+@njit
+def solve_fast(limit: int = LIMIT) -> int:
+    """Compiled target solver; mathematically identical to solve()."""
+    s = _build_s_sequence_fast(limit + (limit - 1) // 2)
+    total = 0
+    for c in range(1, limit + 1):
+        for d in range(1, limit + 1):
+            common = _gcd_fast(c, d)
+            h = _h_reduced_fast(c // common, d // common, s)
+            total += 2 * h + 1
+    return total
+
+
+def main() -> None:
+    assert solve_fast(5) == solve(5)
+    answer = solve_fast()
+
+    # Problem-statement checks against the sequence computed for the real run.
+    s = _build_s_sequence_fast(3)
+    assert _h_reduced_fast(2, 1, s) * 2 + 1 == 7
+    assert _h_reduced_fast(1, 2, s) * 2 + 1 == 7
+    assert _h_reduced_fast(3, 1, s) * 2 + 1 == 11
+    assert _h_reduced_fast(1, 1, s) * 2 + 1 == 3
+    assert _h_reduced_fast(1, 3, s) * 2 + 1 == 15
+
+    print(answer)
 
 
 if __name__ == "__main__":

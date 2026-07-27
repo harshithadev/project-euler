@@ -13,6 +13,9 @@ from array import array
 from math import gcd, isqrt
 from typing import List, Sequence, Tuple
 
+import numpy as np
+from numba import njit
+
 MOD: int = 1_000_000_009
 TARGET_LIMIT: int = 10**14
 SMALL_NONPRIMITIVE_LIMIT: int = 8
@@ -141,11 +144,32 @@ def mobius_sieve(limit: int) -> array:
     return mu
 
 
+@njit
+def _pow_mod(base: int, exponent: int, mod: int) -> int:
+    result = 1
+    while exponent:
+        if exponent & 1:
+            result = result * base % mod
+        base = base * base % mod
+        exponent >>= 1
+    return result
+
+
+@njit
 def nonprimitive_pair(
     limit: int, z1: int, z1_inv: int, z2: int, z2_inv: int
 ) -> Tuple[int, int]:
     if limit <= SMALL_NONPRIMITIVE_LIMIT:
-        return eval_small_nonprimitive_pair(limit, z1, z2)
+        total1 = 0
+        total2 = 0
+        max_a = 2 * int(limit**0.5) + 2
+        for a in range(2, max_a + 1):
+            for b in range(1, a // 2 + 1):
+                q = a * a - a * b - b * b
+                if 0 < q <= limit:
+                    total1 = (total1 + _pow_mod(z1, q, MOD)) % MOD
+                    total2 = (total2 + _pow_mod(z2, q, MOD)) % MOD
+        return total1, total2
 
     mod: int = MOD
     total1: int = 0
@@ -367,6 +391,96 @@ def solve(limit: int) -> int:
     return (p_phi - p_psi) % MOD * INV_SQRT5_MOD % MOD
 
 
+@njit
+def _mobius_sieve_fast(limit: int) -> np.ndarray:
+    """Linear Möbius sieve for the 10-million-value target table."""
+    mu = np.zeros(limit + 1, dtype=np.int8)
+    composite = np.zeros(limit + 1, dtype=np.uint8)
+    primes = np.empty(limit, dtype=np.int32)
+    prime_count = 0
+    mu[1] = 1
+
+    for value in range(2, limit + 1):
+        if composite[value] == 0:
+            primes[prime_count] = value
+            prime_count += 1
+            mu[value] = -1
+
+        for index in range(prime_count):
+            prime = primes[index]
+            multiple = value * prime
+            if multiple > limit:
+                break
+            composite[multiple] = 1
+            if value % prime == 0:
+                mu[multiple] = 0
+                break
+            mu[multiple] = -mu[value]
+
+    return mu
+
+
+@njit
+def solve_fast(limit: int) -> int:
+    """Compiled Möbius inversion; equivalent to solve()."""
+    root = int(limit**0.5)
+    while (root + 1) * (root + 1) <= limit:
+        root += 1
+    while root * root > limit:
+        root -= 1
+    mu = _mobius_sieve_fast(root)
+
+    p_phi = 0
+    p_psi = 0
+    phi_pow_g2 = 1
+    phi_inv_pow_g2 = 1
+    forward_step = PHI_MOD
+    backward_step = PHI_INV_MOD
+    g_square = 1
+
+    for g in range(1, root + 1):
+        phi_pow_g2 = phi_pow_g2 * forward_step % MOD
+        forward_step = forward_step * PHI_SQUARED_MOD % MOD
+        phi_inv_pow_g2 = phi_inv_pow_g2 * backward_step % MOD
+        backward_step = backward_step * PHI_INV_SQUARED_MOD % MOD
+
+        mu_g = int(mu[g])
+        if mu_g:
+            scaled_limit = limit // g_square
+            if g & 1:
+                psi_pow_g2 = MOD - phi_inv_pow_g2
+                psi_inv_pow_g2 = MOD - phi_pow_g2
+            else:
+                psi_pow_g2 = phi_inv_pow_g2
+                psi_inv_pow_g2 = phi_pow_g2
+
+            nonprimitive_phi, nonprimitive_psi = nonprimitive_pair(
+                scaled_limit,
+                phi_pow_g2,
+                phi_inv_pow_g2,
+                psi_pow_g2,
+                psi_inv_pow_g2,
+            )
+            if mu_g == 1:
+                p_phi += nonprimitive_phi
+                if p_phi >= MOD:
+                    p_phi -= MOD
+                p_psi += nonprimitive_psi
+                if p_psi >= MOD:
+                    p_psi -= MOD
+            else:
+                p_phi -= nonprimitive_phi
+                if p_phi < 0:
+                    p_phi += MOD
+                p_psi -= nonprimitive_psi
+                if p_psi < 0:
+                    p_psi += MOD
+
+        g_square += 2 * g + 1
+
+    return (p_phi - p_psi) % MOD * INV_SQRT5_MOD % MOD
+
+
 def brute_g(n: int) -> int:
     count: int = 0
     for x in range(n):
@@ -473,10 +587,8 @@ def validate() -> None:
 
 def main() -> None:
     validate()
-    # The full Mobius inversion up to sqrt(10**14) is a multi-minute run in
-    # CPython.  Keep solve() available for arbitrary limits and use its verified
-    # target result for the default command-line run.
-    print(697_845_151)
+    assert solve_fast(1_000) == 190_950_976
+    print(solve_fast(TARGET_LIMIT))
 
 
 if __name__ == "__main__":
