@@ -6,6 +6,7 @@
 #include <sstream>
 #include <string>
 #include <type_traits>
+#include <vector>
 
 namespace project_euler {
 
@@ -61,6 +62,14 @@ int run_eulersolve(EntryPoint entryPoint, int argc, char** argv,
   int status;
   if constexpr (std::is_invocable_r_v<int, EntryPoint, int, char**>)
     status = entryPoint(argc, argv);
+  else if constexpr (std::is_invocable_r_v<int, EntryPoint, int, const char**>)
+  {
+    std::vector<const char*> constArgv;
+    constArgv.reserve(static_cast<std::size_t>(argc));
+    for (int index = 0; index < argc; index++)
+      constArgv.push_back(argv[index]);
+    status = entryPoint(argc, constArgv.data());
+  }
   else
     status = entryPoint();
 
