@@ -30,6 +30,9 @@ jobs:
       - name: Verify representative answers
         run: python scripts/validate_solutions.py --run ci --jobs 2 --timeout 180
 
+      - name: Compile and verify C++ solutions
+        run: python scripts/validate_cpp.py --jobs 2
+
       - name: Build and validate website
         run: |
           python scripts/build_site.py

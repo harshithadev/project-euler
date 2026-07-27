@@ -3,17 +3,19 @@
 [![CI](https://github.com/harshithadev/project-euler/actions/workflows/ci.yml/badge.svg)](https://github.com/harshithadev/project-euler/actions/workflows/ci.yml)
 
 Solutions and supporting tools for [Project Euler](https://projecteuler.net).
-Python coverage is complete for every problem currently tracked:
-**997/997 problems solved**.
+Current coverage:
 
-Each solution is an executable, zero-padded file such as
-[`python/0001.py`](python/0001.py). It includes the problem title, URL, expected
-answer, implementation, and usually statement-level assertions or small
-cross-checks.
+- **Python: 997/997 problems**
+- **C++: 25/997 problems**
+
+Each solution is a zero-padded file such as
+[`python/0001.py`](python/0001.py) or [`cpp/0001.cpp`](cpp/0001.cpp). It
+includes the problem title, URL, expected answer, and implementation.
 
 ## Repository layout
 
 - `python/000N.py` — one Python solution per problem.
+- `cpp/000N.cpp` — standalone C++20 solutions.
 - `data/` — Project Euler resources needed by early file-backed problems.
 - `manifest.json` — titles, URLs, fetch dates, and per-language coverage.
 - `scripts/validate_solutions.py` — coverage, metadata, syntax, answer, and
@@ -24,11 +26,12 @@ cross-checks.
 - `scripts/fetch_archive.py` — checks the Project Euler archive for new
   problems.
 - `website/api/server.py` — local development server and archive-fetch API.
-- `java/` and `cpp/` — reserved for future language coverage.
+- `java/` — reserved for future language coverage.
 
 ## Setup
 
 Python 3.12 or newer is recommended.
+A C++20 compiler is required for C++ validation.
 
 ```bash
 python3 -m venv .venv
@@ -44,6 +47,13 @@ Run any solution directly:
 
 The final non-empty output line is the computed answer and must match the
 `Answer:` value in the file header.
+
+Compile and run a C++ solution:
+
+```bash
+c++ -std=c++20 -O2 cpp/0001.cpp -o /tmp/euler-0001
+/tmp/euler-0001
+```
 
 ## Validation and CI
 
@@ -74,9 +84,17 @@ Use `--run all` for an exhaustive answer run. Some target-scale mathematical
 programs are intentionally expensive, so the full suite needs a generous
 timeout and is not part of every push.
 
+Compile every implemented C++ solution with strict warnings and verify its
+answer:
+
+```bash
+.venv/bin/python scripts/validate_cpp.py --jobs 2
+```
+
 GitHub Actions installs the declared dependencies, audits all 997 source files,
-executes a catalog-spanning answer suite, and rebuilds and validates all 997
-website pages on every push and pull request.
+executes a catalog-spanning Python answer suite, compiles and runs every C++
+solution, and rebuilds and validates all 997 website pages on every push and
+pull request.
 
 ## Benchmarking
 
@@ -137,3 +155,6 @@ the manifest:
 New entries begin as unsolved. Add `python/NNNN.py`, include its `Answer:`
 header, and switch its Python manifest flag to `true` once the solution passes
 the validator.
+
+For C++, add `cpp/NNNN.cpp`, preserve the same header fields, switch the C++
+manifest flag to `true`, and run `scripts/validate_cpp.py`.
