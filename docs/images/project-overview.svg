@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720" role="img" aria-labelledby="title desc">
+  <title id="title">Project Euler repository overview</title>
+  <desc id="desc">A dark dashboard showing 997 Python, C++ and Java solutions, with validation and website tooling.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#11182b"/>
+      <stop offset="1" stop-color="#0c1322"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#77a3ff"/>
+      <stop offset="1" stop-color="#4f7df3"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b08cff"/>
+      <stop offset="1" stop-color="#7c4de8"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc96b"/>
+      <stop offset="1" stop-color="#e58b22"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="24" flood-color="#020617" flood-opacity=".5"/>
+    </filter>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#6b7a9b" opacity=".16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="720" rx="28" fill="url(#bg)"/>
+  <rect width="1440" height="720" rx="28" fill="url(#dots)"/>
+  <circle cx="1320" cy="84" r="260" fill="#4f7df3" opacity=".08"/>
+  <circle cx="1100" cy="710" r="310" fill="#8b5cf6" opacity=".07"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="78" y="82" fill="#7f8ba6" font-size="18" font-weight="700" letter-spacing="4">PROJECT EULER · COMPLETE CATALOG</text>
+    <text x="78" y="141" fill="#f6f8ff" font-size="46" font-weight="760">One problem set.</text>
+    <text x="78" y="195" fill="#f6f8ff" font-size="46" font-weight="760">Three language tracks.</text>
+    <text x="78" y="234" fill="#99a4bc" font-size="20">Problems 1–997 with strict, reproducible answer checks.</text>
+
+    <g filter="url(#shadow)">
+      <rect x="78" y="286" width="232" height="202" rx="20" fill="#151d31" stroke="#293653"/>
+      <rect x="98" y="306" width="52" height="52" rx="14" fill="url(#blue)"/>
+      <text x="124" y="341" fill="#fff" font-size="22" font-weight="800" text-anchor="middle">Py</text>
+      <text x="98" y="397" fill="#eef3ff" font-size="22" font-weight="700">Python</text>
+      <text x="98" y="445" fill="#77a3ff" font-size="34" font-weight="800">997 / 997</text>
+      <rect x="98" y="462" width="192" height="5" rx="2.5" fill="#27314a"/>
+      <rect x="98" y="462" width="192" height="5" rx="2.5" fill="#5b8cff"/>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="330" y="286" width="232" height="202" rx="20" fill="#151d31" stroke="#293653"/>
+      <rect x="350" y="306" width="52" height="52" rx="14" fill="url(#purple)"/>
+      <text x="376" y="341" fill="#fff" font-size="18" font-weight="800" text-anchor="middle">C++</text>
+      <text x="350" y="397" fill="#eef3ff" font-size="22" font-weight="700">C++20</text>
+      <text x="350" y="445" fill="#b08cff" font-size="34" font-weight="800">997 / 997</text>
+      <rect x="350" y="462" width="192" height="5" rx="2.5" fill="#27314a"/>
+      <rect x="350" y="462" width="192" height="5" rx="2.5" fill="#8b5cf6"/>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="582" y="286" width="232" height="202" rx="20" fill="#151d31" stroke="#293653"/>
+      <rect x="602" y="306" width="52" height="52" rx="14" fill="url(#amber)"/>
+      <text x="628" y="341" fill="#fff" font-size="22" font-weight="800" text-anchor="middle">J</text>
+      <text x="602" y="397" fill="#eef3ff" font-size="22" font-weight="700">Java 21</text>
+      <text x="602" y="445" fill="#ffc96b" font-size="34" font-weight="800">997 / 997</text>
+      <rect x="602" y="462" width="192" height="5" rx="2.5" fill="#27314a"/>
+      <rect x="602" y="462" width="192" height="5" rx="2.5" fill="#f59e0b"/>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="865" y="74" width="497" height="478" rx="24" fill="#0d1424" stroke="#2b3854"/>
+      <rect x="865" y="74" width="497" height="52" rx="24" fill="#172037"/>
+      <path d="M865 102h497v24H865z" fill="#172037"/>
+      <circle cx="894" cy="100" r="6" fill="#ff6b6b"/>
+      <circle cx="916" cy="100" r="6" fill="#ffd166"/>
+      <circle cx="938" cy="100" r="6" fill="#3ddc97"/>
+      <text x="977" y="106" fill="#8f9bb3" font-size="14">solution pipeline</text>
+
+      <text x="903" y="172" fill="#6f7d99" font-size="15" font-weight="700">CATALOG</text>
+      <rect x="903" y="190" width="421" height="62" rx="12" fill="#151e33" stroke="#293653"/>
+      <circle cx="930" cy="221" r="11" fill="#5b8cff"/>
+      <text x="956" y="217" fill="#ecf1ff" font-size="15" font-weight="650">manifest.json</text>
+      <text x="956" y="237" fill="#7f8ba6" font-size="13">997 titles · URLs · solved flags</text>
+
+      <path d="M1114 254v31" stroke="#445477" stroke-width="2"/>
+      <path d="m1107 278 7 9 7-9" fill="none" stroke="#445477" stroke-width="2"/>
+
+      <text x="903" y="320" fill="#6f7d99" font-size="15" font-weight="700">SOURCE</text>
+      <rect x="903" y="338" width="126" height="65" rx="12" fill="#151e33" stroke="#293653"/>
+      <rect x="1049" y="338" width="126" height="65" rx="12" fill="#151e33" stroke="#293653"/>
+      <rect x="1195" y="338" width="129" height="65" rx="12" fill="#151e33" stroke="#293653"/>
+      <text x="966" y="377" fill="#77a3ff" font-size="17" font-weight="700" text-anchor="middle">Python</text>
+      <text x="1112" y="377" fill="#b08cff" font-size="17" font-weight="700" text-anchor="middle">C++</text>
+      <text x="1259" y="377" fill="#ffc96b" font-size="17" font-weight="700" text-anchor="middle">Java</text>
+
+      <path d="M1114 406v31" stroke="#445477" stroke-width="2"/>
+      <path d="m1107 430 7 9 7-9" fill="none" stroke="#445477" stroke-width="2"/>
+
+      <rect x="903" y="456" width="198" height="58" rx="12" fill="#132b29" stroke="#245d4d"/>
+      <circle cx="930" cy="485" r="10" fill="#3ddc97"/>
+      <path d="m925 485 4 4 7-9" fill="none" stroke="#081813" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="952" y="491" fill="#a9f5d4" font-size="15" font-weight="700">answer validation</text>
+      <rect x="1120" y="456" width="204" height="58" rx="12" fill="#192546" stroke="#314a80"/>
+      <path d="M1149 476h25v18h-25z" fill="none" stroke="#77a3ff" stroke-width="2"/>
+      <path d="M1154 498h15" stroke="#77a3ff" stroke-width="2"/>
+      <text x="1187" y="491" fill="#bfd2ff" font-size="15" font-weight="700">solution browser</text>
+    </g>
+
+    <g>
+      <rect x="78" y="558" width="1284" height="92" rx="18" fill="#121a2c" stroke="#27334e"/>
+      <text x="112" y="596" fill="#3ddc97" font-size="27" font-weight="800">2,991</text>
+      <text x="112" y="622" fill="#8f9bb3" font-size="14">executable solutions</text>
+      <path d="M328 581v46" stroke="#2d3954"/>
+      <text x="369" y="596" fill="#eef3ff" font-size="18" font-weight="700">Strict compilers</text>
+      <text x="369" y="622" fill="#8f9bb3" font-size="14">C++20 · JDK 21 · exact output checks</text>
+      <path d="M761 581v46" stroke="#2d3954"/>
+      <text x="802" y="596" fill="#eef3ff" font-size="18" font-weight="700">Automated catalog</text>
+      <text x="802" y="622" fill="#8f9bb3" font-size="14">fetch · build · benchmark · validate</text>
+      <path d="M1114 581v46" stroke="#2d3954"/>
+      <text x="1155" y="596" fill="#eef3ff" font-size="18" font-weight="700">CI ready</text>
+      <text x="1155" y="622" fill="#8f9bb3" font-size="14">every push and PR</text>
+    </g>
+
+    <text x="720" y="692" fill="#697792" font-size="14" text-anchor="middle">A complete, browsable mathematical programming archive</text>
+  </g>
+</svg>
