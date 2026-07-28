@@ -6,7 +6,7 @@ Solutions and supporting tools for [Project Euler](https://projecteuler.net).
 Current coverage:
 
 - **Python: 997/997 problems**
-- **C++: 925/997 problems** (Problems 1–925)
+- **C++: 997/997 problems** (Problems 1–997)
 
 Each solution is a zero-padded file such as
 [`python/0001.py`](python/0001.py) or [`cpp/0001.cpp`](cpp/0001.cpp). It
