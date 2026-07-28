@@ -59,7 +59,7 @@ project discovers anything published later.
 - [Benchmarking](#benchmarking)
 - [Repository map](#repository-map)
 - [Adding future problems](#adding-future-problems)
-- [Credits and responsible use](#credits-and-responsible-use)
+- [Licensing, credits, and responsible use](#licensing-credits-and-responsible-use)
 
 ## How the repository works
 
@@ -178,6 +178,7 @@ syntax, and warning-free Python compilation:
 
 ```bash
 .venv/bin/python scripts/validate_solutions.py
+.venv/bin/python scripts/validate_provenance.py
 ```
 
 ### Python answer checks
@@ -250,6 +251,7 @@ The [`CI` workflow](.github/workflows/ci.yml) runs on pushes, pull requests,
 and manual dispatches. It:
 
 - checks all 997 manifest entries and Python source files;
+- validates adapted-solution attribution metadata;
 - runs a deterministic, catalog-spanning Python answer suite;
 - strictly compiles and answer-checks all 997 C++ solutions;
 - strictly compiles and answer-checks all 997 Java solutions;
@@ -330,6 +332,7 @@ project-euler/
 │   └── latest.json          # Committed Python benchmark baseline
 ├── scripts/
 │   ├── validate_solutions.py
+│   ├── validate_provenance.py
 │   ├── validate_cpp.py
 │   ├── validate_java.py
 │   ├── benchmark_solutions.py
@@ -339,6 +342,8 @@ project-euler/
 │   ├── api/server.py        # Local static server + archive-fetch endpoint
 │   └── dist/                # Generated locally; ignored by Git
 ├── .github/workflows/ci.yml
+├── CONTRIBUTING.md          # Contribution and attribution requirements
+├── THIRD_PARTY_NOTICES.md   # Audited provenance and upstream terms
 ├── manifest.json
 └── requirements.txt
 ```
@@ -380,7 +385,7 @@ Example:
 .venv/bin/python scripts/validate_solutions.py --check-site
 ```
 
-## Credits and responsible use
+## Licensing, credits, and responsible use
 
 - Problem titles, statements, and supplied resource files originate from
   [Project Euler](https://projecteuler.net/).
@@ -388,6 +393,13 @@ Example:
   links to [EulerSolve](https://eulersolve.org/) where applicable.
 - This repository is intended for learning, comparison, regression testing,
   and performance exploration.
+
+The collection has mixed provenance and does not currently declare a single
+repository-wide open-source license. See
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for the audited source
+families, reuse notes, and preservation requirements. Contributions should
+follow [`CONTRIBUTING.md`](CONTRIBUTING.md), especially when adapting an
+external algorithm or implementation.
 
 Project Euler problems are most rewarding when attempted independently. If you
 have an active Project Euler account, respect the site's rules and community

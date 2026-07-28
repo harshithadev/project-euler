@@ -32,6 +32,9 @@ jobs:
       - name: Validate coverage and syntax
         run: python scripts/validate_solutions.py
 
+      - name: Validate provenance metadata
+        run: python scripts/validate_provenance.py
+
       - name: Verify representative answers
         run: python scripts/validate_solutions.py --run ci --jobs 2 --timeout 180
 
