@@ -4,7 +4,7 @@
     "url": "https://projecteuler.net/problem=1",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -14,7 +14,7 @@
     "url": "https://projecteuler.net/problem=2",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -24,7 +24,7 @@
     "url": "https://projecteuler.net/problem=3",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -34,7 +34,7 @@
     "url": "https://projecteuler.net/problem=4",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -44,7 +44,7 @@
     "url": "https://projecteuler.net/problem=5",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -54,7 +54,7 @@
     "url": "https://projecteuler.net/problem=6",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -64,7 +64,7 @@
     "url": "https://projecteuler.net/problem=7",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -74,7 +74,7 @@
     "url": "https://projecteuler.net/problem=8",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -84,7 +84,7 @@
     "url": "https://projecteuler.net/problem=9",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -94,7 +94,7 @@
     "url": "https://projecteuler.net/problem=10",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -104,7 +104,7 @@
     "url": "https://projecteuler.net/problem=11",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -114,7 +114,7 @@
     "url": "https://projecteuler.net/problem=12",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -124,7 +124,7 @@
     "url": "https://projecteuler.net/problem=13",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -134,7 +134,7 @@
     "url": "https://projecteuler.net/problem=14",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -144,7 +144,7 @@
     "url": "https://projecteuler.net/problem=15",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -154,7 +154,7 @@
     "url": "https://projecteuler.net/problem=16",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -164,7 +164,7 @@
     "url": "https://projecteuler.net/problem=17",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -174,7 +174,7 @@
     "url": "https://projecteuler.net/problem=18",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -184,7 +184,7 @@
     "url": "https://projecteuler.net/problem=19",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -194,7 +194,7 @@
     "url": "https://projecteuler.net/problem=20",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -204,7 +204,7 @@
     "url": "https://projecteuler.net/problem=21",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -214,7 +214,7 @@
     "url": "https://projecteuler.net/problem=22",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -224,7 +224,7 @@
     "url": "https://projecteuler.net/problem=23",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -234,7 +234,7 @@
     "url": "https://projecteuler.net/problem=24",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -244,7 +244,7 @@
     "url": "https://projecteuler.net/problem=25",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -254,7 +254,7 @@
     "url": "https://projecteuler.net/problem=26",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -264,7 +264,7 @@
     "url": "https://projecteuler.net/problem=27",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -274,7 +274,7 @@
     "url": "https://projecteuler.net/problem=28",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -284,7 +284,7 @@
     "url": "https://projecteuler.net/problem=29",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -294,7 +294,7 @@
     "url": "https://projecteuler.net/problem=30",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -304,7 +304,7 @@
     "url": "https://projecteuler.net/problem=31",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -314,7 +314,7 @@
     "url": "https://projecteuler.net/problem=32",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -324,7 +324,7 @@
     "url": "https://projecteuler.net/problem=33",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -334,7 +334,7 @@
     "url": "https://projecteuler.net/problem=34",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -344,7 +344,7 @@
     "url": "https://projecteuler.net/problem=35",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -354,7 +354,7 @@
     "url": "https://projecteuler.net/problem=36",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -364,7 +364,7 @@
     "url": "https://projecteuler.net/problem=37",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -374,7 +374,7 @@
     "url": "https://projecteuler.net/problem=38",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -384,7 +384,7 @@
     "url": "https://projecteuler.net/problem=39",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -394,7 +394,7 @@
     "url": "https://projecteuler.net/problem=40",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -404,7 +404,7 @@
     "url": "https://projecteuler.net/problem=41",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -414,7 +414,7 @@
     "url": "https://projecteuler.net/problem=42",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -424,7 +424,7 @@
     "url": "https://projecteuler.net/problem=43",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -434,7 +434,7 @@
     "url": "https://projecteuler.net/problem=44",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -444,7 +444,7 @@
     "url": "https://projecteuler.net/problem=45",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -454,7 +454,7 @@
     "url": "https://projecteuler.net/problem=46",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -464,7 +464,7 @@
     "url": "https://projecteuler.net/problem=47",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -474,7 +474,7 @@
     "url": "https://projecteuler.net/problem=48",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -484,7 +484,7 @@
     "url": "https://projecteuler.net/problem=49",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -494,7 +494,7 @@
     "url": "https://projecteuler.net/problem=50",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -504,7 +504,7 @@
     "url": "https://projecteuler.net/problem=51",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -514,7 +514,7 @@
     "url": "https://projecteuler.net/problem=52",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -524,7 +524,7 @@
     "url": "https://projecteuler.net/problem=53",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -534,7 +534,7 @@
     "url": "https://projecteuler.net/problem=54",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -544,7 +544,7 @@
     "url": "https://projecteuler.net/problem=55",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -554,7 +554,7 @@
     "url": "https://projecteuler.net/problem=56",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -564,7 +564,7 @@
     "url": "https://projecteuler.net/problem=57",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -574,7 +574,7 @@
     "url": "https://projecteuler.net/problem=58",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -584,7 +584,7 @@
     "url": "https://projecteuler.net/problem=59",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -594,7 +594,7 @@
     "url": "https://projecteuler.net/problem=60",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -604,7 +604,7 @@
     "url": "https://projecteuler.net/problem=61",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -614,7 +614,7 @@
     "url": "https://projecteuler.net/problem=62",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -624,7 +624,7 @@
     "url": "https://projecteuler.net/problem=63",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -634,7 +634,7 @@
     "url": "https://projecteuler.net/problem=64",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -644,7 +644,7 @@
     "url": "https://projecteuler.net/problem=65",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -654,7 +654,7 @@
     "url": "https://projecteuler.net/problem=66",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -664,7 +664,7 @@
     "url": "https://projecteuler.net/problem=67",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -674,7 +674,7 @@
     "url": "https://projecteuler.net/problem=68",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -684,7 +684,7 @@
     "url": "https://projecteuler.net/problem=69",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -694,7 +694,7 @@
     "url": "https://projecteuler.net/problem=70",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -704,7 +704,7 @@
     "url": "https://projecteuler.net/problem=71",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -714,7 +714,7 @@
     "url": "https://projecteuler.net/problem=72",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -724,7 +724,7 @@
     "url": "https://projecteuler.net/problem=73",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -734,7 +734,7 @@
     "url": "https://projecteuler.net/problem=74",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -744,7 +744,7 @@
     "url": "https://projecteuler.net/problem=75",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -754,7 +754,7 @@
     "url": "https://projecteuler.net/problem=76",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -764,7 +764,7 @@
     "url": "https://projecteuler.net/problem=77",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -774,7 +774,7 @@
     "url": "https://projecteuler.net/problem=78",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -784,7 +784,7 @@
     "url": "https://projecteuler.net/problem=79",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -794,7 +794,7 @@
     "url": "https://projecteuler.net/problem=80",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -804,7 +804,7 @@
     "url": "https://projecteuler.net/problem=81",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -814,7 +814,7 @@
     "url": "https://projecteuler.net/problem=82",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -824,7 +824,7 @@
     "url": "https://projecteuler.net/problem=83",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -834,7 +834,7 @@
     "url": "https://projecteuler.net/problem=84",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -844,7 +844,7 @@
     "url": "https://projecteuler.net/problem=85",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -854,7 +854,7 @@
     "url": "https://projecteuler.net/problem=86",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -864,7 +864,7 @@
     "url": "https://projecteuler.net/problem=87",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -874,7 +874,7 @@
     "url": "https://projecteuler.net/problem=88",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -884,7 +884,7 @@
     "url": "https://projecteuler.net/problem=89",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -894,7 +894,7 @@
     "url": "https://projecteuler.net/problem=90",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -904,7 +904,7 @@
     "url": "https://projecteuler.net/problem=91",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -914,7 +914,7 @@
     "url": "https://projecteuler.net/problem=92",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -924,7 +924,7 @@
     "url": "https://projecteuler.net/problem=93",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -934,7 +934,7 @@
     "url": "https://projecteuler.net/problem=94",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -944,7 +944,7 @@
     "url": "https://projecteuler.net/problem=95",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -954,7 +954,7 @@
     "url": "https://projecteuler.net/problem=96",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -964,7 +964,7 @@
     "url": "https://projecteuler.net/problem=97",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -974,7 +974,7 @@
     "url": "https://projecteuler.net/problem=98",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -984,7 +984,7 @@
     "url": "https://projecteuler.net/problem=99",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -994,7 +994,7 @@
     "url": "https://projecteuler.net/problem=100",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1004,7 +1004,7 @@
     "url": "https://projecteuler.net/problem=101",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1014,7 +1014,7 @@
     "url": "https://projecteuler.net/problem=102",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1024,7 +1024,7 @@
     "url": "https://projecteuler.net/problem=103",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1034,7 +1034,7 @@
     "url": "https://projecteuler.net/problem=104",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1044,7 +1044,7 @@
     "url": "https://projecteuler.net/problem=105",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1054,7 +1054,7 @@
     "url": "https://projecteuler.net/problem=106",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1064,7 +1064,7 @@
     "url": "https://projecteuler.net/problem=107",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1074,7 +1074,7 @@
     "url": "https://projecteuler.net/problem=108",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1084,7 +1084,7 @@
     "url": "https://projecteuler.net/problem=109",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1094,7 +1094,7 @@
     "url": "https://projecteuler.net/problem=110",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1104,7 +1104,7 @@
     "url": "https://projecteuler.net/problem=111",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1114,7 +1114,7 @@
     "url": "https://projecteuler.net/problem=112",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1124,7 +1124,7 @@
     "url": "https://projecteuler.net/problem=113",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1134,7 +1134,7 @@
     "url": "https://projecteuler.net/problem=114",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1144,7 +1144,7 @@
     "url": "https://projecteuler.net/problem=115",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1154,7 +1154,7 @@
     "url": "https://projecteuler.net/problem=116",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1164,7 +1164,7 @@
     "url": "https://projecteuler.net/problem=117",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1174,7 +1174,7 @@
     "url": "https://projecteuler.net/problem=118",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1184,7 +1184,7 @@
     "url": "https://projecteuler.net/problem=119",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1194,7 +1194,7 @@
     "url": "https://projecteuler.net/problem=120",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1204,7 +1204,7 @@
     "url": "https://projecteuler.net/problem=121",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1214,7 +1214,7 @@
     "url": "https://projecteuler.net/problem=122",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1224,7 +1224,7 @@
     "url": "https://projecteuler.net/problem=123",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1234,7 +1234,7 @@
     "url": "https://projecteuler.net/problem=124",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1244,7 +1244,7 @@
     "url": "https://projecteuler.net/problem=125",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1254,7 +1254,7 @@
     "url": "https://projecteuler.net/problem=126",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1264,7 +1264,7 @@
     "url": "https://projecteuler.net/problem=127",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1274,7 +1274,7 @@
     "url": "https://projecteuler.net/problem=128",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1284,7 +1284,7 @@
     "url": "https://projecteuler.net/problem=129",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1294,7 +1294,7 @@
     "url": "https://projecteuler.net/problem=130",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1304,7 +1304,7 @@
     "url": "https://projecteuler.net/problem=131",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1314,7 +1314,7 @@
     "url": "https://projecteuler.net/problem=132",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1324,7 +1324,7 @@
     "url": "https://projecteuler.net/problem=133",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1334,7 +1334,7 @@
     "url": "https://projecteuler.net/problem=134",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1344,7 +1344,7 @@
     "url": "https://projecteuler.net/problem=135",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1354,7 +1354,7 @@
     "url": "https://projecteuler.net/problem=136",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1364,7 +1364,7 @@
     "url": "https://projecteuler.net/problem=137",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1374,7 +1374,7 @@
     "url": "https://projecteuler.net/problem=138",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1384,7 +1384,7 @@
     "url": "https://projecteuler.net/problem=139",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1394,7 +1394,7 @@
     "url": "https://projecteuler.net/problem=140",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1404,7 +1404,7 @@
     "url": "https://projecteuler.net/problem=141",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1414,7 +1414,7 @@
     "url": "https://projecteuler.net/problem=142",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1424,7 +1424,7 @@
     "url": "https://projecteuler.net/problem=143",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1434,7 +1434,7 @@
     "url": "https://projecteuler.net/problem=144",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1444,7 +1444,7 @@
     "url": "https://projecteuler.net/problem=145",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1454,7 +1454,7 @@
     "url": "https://projecteuler.net/problem=146",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1464,7 +1464,7 @@
     "url": "https://projecteuler.net/problem=147",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1474,7 +1474,7 @@
     "url": "https://projecteuler.net/problem=148",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1484,7 +1484,7 @@
     "url": "https://projecteuler.net/problem=149",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1494,7 +1494,7 @@
     "url": "https://projecteuler.net/problem=150",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1504,7 +1504,7 @@
     "url": "https://projecteuler.net/problem=151",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1514,7 +1514,7 @@
     "url": "https://projecteuler.net/problem=152",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1524,7 +1524,7 @@
     "url": "https://projecteuler.net/problem=153",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1534,7 +1534,7 @@
     "url": "https://projecteuler.net/problem=154",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1544,7 +1544,7 @@
     "url": "https://projecteuler.net/problem=155",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1554,7 +1554,7 @@
     "url": "https://projecteuler.net/problem=156",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1564,7 +1564,7 @@
     "url": "https://projecteuler.net/problem=157",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1574,7 +1574,7 @@
     "url": "https://projecteuler.net/problem=158",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1584,7 +1584,7 @@
     "url": "https://projecteuler.net/problem=159",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1594,7 +1594,7 @@
     "url": "https://projecteuler.net/problem=160",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1604,7 +1604,7 @@
     "url": "https://projecteuler.net/problem=161",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1614,7 +1614,7 @@
     "url": "https://projecteuler.net/problem=162",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1624,7 +1624,7 @@
     "url": "https://projecteuler.net/problem=163",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1634,7 +1634,7 @@
     "url": "https://projecteuler.net/problem=164",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1644,7 +1644,7 @@
     "url": "https://projecteuler.net/problem=165",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1654,7 +1654,7 @@
     "url": "https://projecteuler.net/problem=166",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1664,7 +1664,7 @@
     "url": "https://projecteuler.net/problem=167",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1674,7 +1674,7 @@
     "url": "https://projecteuler.net/problem=168",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1684,7 +1684,7 @@
     "url": "https://projecteuler.net/problem=169",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1694,7 +1694,7 @@
     "url": "https://projecteuler.net/problem=170",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1704,7 +1704,7 @@
     "url": "https://projecteuler.net/problem=171",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1714,7 +1714,7 @@
     "url": "https://projecteuler.net/problem=172",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1724,7 +1724,7 @@
     "url": "https://projecteuler.net/problem=173",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1734,7 +1734,7 @@
     "url": "https://projecteuler.net/problem=174",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1744,7 +1744,7 @@
     "url": "https://projecteuler.net/problem=175",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1754,7 +1754,7 @@
     "url": "https://projecteuler.net/problem=176",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1764,7 +1764,7 @@
     "url": "https://projecteuler.net/problem=177",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1774,7 +1774,7 @@
     "url": "https://projecteuler.net/problem=178",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1784,7 +1784,7 @@
     "url": "https://projecteuler.net/problem=179",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1794,7 +1794,7 @@
     "url": "https://projecteuler.net/problem=180",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1804,7 +1804,7 @@
     "url": "https://projecteuler.net/problem=181",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1814,7 +1814,7 @@
     "url": "https://projecteuler.net/problem=182",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1824,7 +1824,7 @@
     "url": "https://projecteuler.net/problem=183",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1834,7 +1834,7 @@
     "url": "https://projecteuler.net/problem=184",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1844,7 +1844,7 @@
     "url": "https://projecteuler.net/problem=185",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1854,7 +1854,7 @@
     "url": "https://projecteuler.net/problem=186",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1864,7 +1864,7 @@
     "url": "https://projecteuler.net/problem=187",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1874,7 +1874,7 @@
     "url": "https://projecteuler.net/problem=188",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1884,7 +1884,7 @@
     "url": "https://projecteuler.net/problem=189",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1894,7 +1894,7 @@
     "url": "https://projecteuler.net/problem=190",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1904,7 +1904,7 @@
     "url": "https://projecteuler.net/problem=191",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1914,7 +1914,7 @@
     "url": "https://projecteuler.net/problem=192",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1924,7 +1924,7 @@
     "url": "https://projecteuler.net/problem=193",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1934,7 +1934,7 @@
     "url": "https://projecteuler.net/problem=194",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1944,7 +1944,7 @@
     "url": "https://projecteuler.net/problem=195",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1954,7 +1954,7 @@
     "url": "https://projecteuler.net/problem=196",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1964,7 +1964,7 @@
     "url": "https://projecteuler.net/problem=197",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1974,7 +1974,7 @@
     "url": "https://projecteuler.net/problem=198",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1984,7 +1984,7 @@
     "url": "https://projecteuler.net/problem=199",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -1994,7 +1994,7 @@
     "url": "https://projecteuler.net/problem=200",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2004,7 +2004,7 @@
     "url": "https://projecteuler.net/problem=201",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2014,7 +2014,7 @@
     "url": "https://projecteuler.net/problem=202",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2024,7 +2024,7 @@
     "url": "https://projecteuler.net/problem=203",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2034,7 +2034,7 @@
     "url": "https://projecteuler.net/problem=204",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2044,7 +2044,7 @@
     "url": "https://projecteuler.net/problem=205",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2054,7 +2054,7 @@
     "url": "https://projecteuler.net/problem=206",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2064,7 +2064,7 @@
     "url": "https://projecteuler.net/problem=207",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2074,7 +2074,7 @@
     "url": "https://projecteuler.net/problem=208",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2084,7 +2084,7 @@
     "url": "https://projecteuler.net/problem=209",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2094,7 +2094,7 @@
     "url": "https://projecteuler.net/problem=210",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2104,7 +2104,7 @@
     "url": "https://projecteuler.net/problem=211",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2114,7 +2114,7 @@
     "url": "https://projecteuler.net/problem=212",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2124,7 +2124,7 @@
     "url": "https://projecteuler.net/problem=213",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2134,7 +2134,7 @@
     "url": "https://projecteuler.net/problem=214",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2144,7 +2144,7 @@
     "url": "https://projecteuler.net/problem=215",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2154,7 +2154,7 @@
     "url": "https://projecteuler.net/problem=216",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2164,7 +2164,7 @@
     "url": "https://projecteuler.net/problem=217",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2174,7 +2174,7 @@
     "url": "https://projecteuler.net/problem=218",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2184,7 +2184,7 @@
     "url": "https://projecteuler.net/problem=219",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2194,7 +2194,7 @@
     "url": "https://projecteuler.net/problem=220",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2204,7 +2204,7 @@
     "url": "https://projecteuler.net/problem=221",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2214,7 +2214,7 @@
     "url": "https://projecteuler.net/problem=222",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2224,7 +2224,7 @@
     "url": "https://projecteuler.net/problem=223",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2234,7 +2234,7 @@
     "url": "https://projecteuler.net/problem=224",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2244,7 +2244,7 @@
     "url": "https://projecteuler.net/problem=225",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2254,7 +2254,7 @@
     "url": "https://projecteuler.net/problem=226",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2264,7 +2264,7 @@
     "url": "https://projecteuler.net/problem=227",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2274,7 +2274,7 @@
     "url": "https://projecteuler.net/problem=228",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2284,7 +2284,7 @@
     "url": "https://projecteuler.net/problem=229",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2294,7 +2294,7 @@
     "url": "https://projecteuler.net/problem=230",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2304,7 +2304,7 @@
     "url": "https://projecteuler.net/problem=231",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2314,7 +2314,7 @@
     "url": "https://projecteuler.net/problem=232",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2324,7 +2324,7 @@
     "url": "https://projecteuler.net/problem=233",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2334,7 +2334,7 @@
     "url": "https://projecteuler.net/problem=234",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2344,7 +2344,7 @@
     "url": "https://projecteuler.net/problem=235",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2354,7 +2354,7 @@
     "url": "https://projecteuler.net/problem=236",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2364,7 +2364,7 @@
     "url": "https://projecteuler.net/problem=237",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2374,7 +2374,7 @@
     "url": "https://projecteuler.net/problem=238",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2384,7 +2384,7 @@
     "url": "https://projecteuler.net/problem=239",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2394,7 +2394,7 @@
     "url": "https://projecteuler.net/problem=240",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2404,7 +2404,7 @@
     "url": "https://projecteuler.net/problem=241",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2414,7 +2414,7 @@
     "url": "https://projecteuler.net/problem=242",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2424,7 +2424,7 @@
     "url": "https://projecteuler.net/problem=243",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2434,7 +2434,7 @@
     "url": "https://projecteuler.net/problem=244",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2444,7 +2444,7 @@
     "url": "https://projecteuler.net/problem=245",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2454,7 +2454,7 @@
     "url": "https://projecteuler.net/problem=246",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2464,7 +2464,7 @@
     "url": "https://projecteuler.net/problem=247",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2474,7 +2474,7 @@
     "url": "https://projecteuler.net/problem=248",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2484,7 +2484,7 @@
     "url": "https://projecteuler.net/problem=249",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2494,7 +2494,7 @@
     "url": "https://projecteuler.net/problem=250",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2504,7 +2504,7 @@
     "url": "https://projecteuler.net/problem=251",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2514,7 +2514,7 @@
     "url": "https://projecteuler.net/problem=252",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2524,7 +2524,7 @@
     "url": "https://projecteuler.net/problem=253",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2534,7 +2534,7 @@
     "url": "https://projecteuler.net/problem=254",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2544,7 +2544,7 @@
     "url": "https://projecteuler.net/problem=255",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2554,7 +2554,7 @@
     "url": "https://projecteuler.net/problem=256",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2564,7 +2564,7 @@
     "url": "https://projecteuler.net/problem=257",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2574,7 +2574,7 @@
     "url": "https://projecteuler.net/problem=258",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2584,7 +2584,7 @@
     "url": "https://projecteuler.net/problem=259",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2594,7 +2594,7 @@
     "url": "https://projecteuler.net/problem=260",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2604,7 +2604,7 @@
     "url": "https://projecteuler.net/problem=261",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2614,7 +2614,7 @@
     "url": "https://projecteuler.net/problem=262",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2624,7 +2624,7 @@
     "url": "https://projecteuler.net/problem=263",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2634,7 +2634,7 @@
     "url": "https://projecteuler.net/problem=264",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2644,7 +2644,7 @@
     "url": "https://projecteuler.net/problem=265",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2654,7 +2654,7 @@
     "url": "https://projecteuler.net/problem=266",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2664,7 +2664,7 @@
     "url": "https://projecteuler.net/problem=267",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2674,7 +2674,7 @@
     "url": "https://projecteuler.net/problem=268",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2684,7 +2684,7 @@
     "url": "https://projecteuler.net/problem=269",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2694,7 +2694,7 @@
     "url": "https://projecteuler.net/problem=270",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2704,7 +2704,7 @@
     "url": "https://projecteuler.net/problem=271",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2714,7 +2714,7 @@
     "url": "https://projecteuler.net/problem=272",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2724,7 +2724,7 @@
     "url": "https://projecteuler.net/problem=273",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2734,7 +2734,7 @@
     "url": "https://projecteuler.net/problem=274",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2744,7 +2744,7 @@
     "url": "https://projecteuler.net/problem=275",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2754,7 +2754,7 @@
     "url": "https://projecteuler.net/problem=276",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2764,7 +2764,7 @@
     "url": "https://projecteuler.net/problem=277",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2774,7 +2774,7 @@
     "url": "https://projecteuler.net/problem=278",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2784,7 +2784,7 @@
     "url": "https://projecteuler.net/problem=279",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2794,7 +2794,7 @@
     "url": "https://projecteuler.net/problem=280",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2804,7 +2804,7 @@
     "url": "https://projecteuler.net/problem=281",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2814,7 +2814,7 @@
     "url": "https://projecteuler.net/problem=282",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2824,7 +2824,7 @@
     "url": "https://projecteuler.net/problem=283",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2834,7 +2834,7 @@
     "url": "https://projecteuler.net/problem=284",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2844,7 +2844,7 @@
     "url": "https://projecteuler.net/problem=285",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2854,7 +2854,7 @@
     "url": "https://projecteuler.net/problem=286",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2864,7 +2864,7 @@
     "url": "https://projecteuler.net/problem=287",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2874,7 +2874,7 @@
     "url": "https://projecteuler.net/problem=288",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2884,7 +2884,7 @@
     "url": "https://projecteuler.net/problem=289",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2894,7 +2894,7 @@
     "url": "https://projecteuler.net/problem=290",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2904,7 +2904,7 @@
     "url": "https://projecteuler.net/problem=291",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2914,7 +2914,7 @@
     "url": "https://projecteuler.net/problem=292",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2924,7 +2924,7 @@
     "url": "https://projecteuler.net/problem=293",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2934,7 +2934,7 @@
     "url": "https://projecteuler.net/problem=294",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2944,7 +2944,7 @@
     "url": "https://projecteuler.net/problem=295",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2954,7 +2954,7 @@
     "url": "https://projecteuler.net/problem=296",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2964,7 +2964,7 @@
     "url": "https://projecteuler.net/problem=297",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2974,7 +2974,7 @@
     "url": "https://projecteuler.net/problem=298",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2984,7 +2984,7 @@
     "url": "https://projecteuler.net/problem=299",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -2994,7 +2994,7 @@
     "url": "https://projecteuler.net/problem=300",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3004,7 +3004,7 @@
     "url": "https://projecteuler.net/problem=301",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3014,7 +3014,7 @@
     "url": "https://projecteuler.net/problem=302",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3024,7 +3024,7 @@
     "url": "https://projecteuler.net/problem=303",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3034,7 +3034,7 @@
     "url": "https://projecteuler.net/problem=304",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3044,7 +3044,7 @@
     "url": "https://projecteuler.net/problem=305",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3054,7 +3054,7 @@
     "url": "https://projecteuler.net/problem=306",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3064,7 +3064,7 @@
     "url": "https://projecteuler.net/problem=307",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3074,7 +3074,7 @@
     "url": "https://projecteuler.net/problem=308",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3084,7 +3084,7 @@
     "url": "https://projecteuler.net/problem=309",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3094,7 +3094,7 @@
     "url": "https://projecteuler.net/problem=310",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3104,7 +3104,7 @@
     "url": "https://projecteuler.net/problem=311",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3114,7 +3114,7 @@
     "url": "https://projecteuler.net/problem=312",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3124,7 +3124,7 @@
     "url": "https://projecteuler.net/problem=313",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3134,7 +3134,7 @@
     "url": "https://projecteuler.net/problem=314",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3144,7 +3144,7 @@
     "url": "https://projecteuler.net/problem=315",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3154,7 +3154,7 @@
     "url": "https://projecteuler.net/problem=316",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3164,7 +3164,7 @@
     "url": "https://projecteuler.net/problem=317",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3174,7 +3174,7 @@
     "url": "https://projecteuler.net/problem=318",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3184,7 +3184,7 @@
     "url": "https://projecteuler.net/problem=319",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3194,7 +3194,7 @@
     "url": "https://projecteuler.net/problem=320",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3204,7 +3204,7 @@
     "url": "https://projecteuler.net/problem=321",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3214,7 +3214,7 @@
     "url": "https://projecteuler.net/problem=322",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3224,7 +3224,7 @@
     "url": "https://projecteuler.net/problem=323",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3234,7 +3234,7 @@
     "url": "https://projecteuler.net/problem=324",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3244,7 +3244,7 @@
     "url": "https://projecteuler.net/problem=325",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3254,7 +3254,7 @@
     "url": "https://projecteuler.net/problem=326",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3264,7 +3264,7 @@
     "url": "https://projecteuler.net/problem=327",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3274,7 +3274,7 @@
     "url": "https://projecteuler.net/problem=328",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3284,7 +3284,7 @@
     "url": "https://projecteuler.net/problem=329",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3294,7 +3294,7 @@
     "url": "https://projecteuler.net/problem=330",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3304,7 +3304,7 @@
     "url": "https://projecteuler.net/problem=331",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3314,7 +3314,7 @@
     "url": "https://projecteuler.net/problem=332",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3324,7 +3324,7 @@
     "url": "https://projecteuler.net/problem=333",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3334,7 +3334,7 @@
     "url": "https://projecteuler.net/problem=334",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3344,7 +3344,7 @@
     "url": "https://projecteuler.net/problem=335",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3354,7 +3354,7 @@
     "url": "https://projecteuler.net/problem=336",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3364,7 +3364,7 @@
     "url": "https://projecteuler.net/problem=337",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3374,7 +3374,7 @@
     "url": "https://projecteuler.net/problem=338",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3384,7 +3384,7 @@
     "url": "https://projecteuler.net/problem=339",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3394,7 +3394,7 @@
     "url": "https://projecteuler.net/problem=340",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3404,7 +3404,7 @@
     "url": "https://projecteuler.net/problem=341",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3414,7 +3414,7 @@
     "url": "https://projecteuler.net/problem=342",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3424,7 +3424,7 @@
     "url": "https://projecteuler.net/problem=343",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3434,7 +3434,7 @@
     "url": "https://projecteuler.net/problem=344",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3444,7 +3444,7 @@
     "url": "https://projecteuler.net/problem=345",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3454,7 +3454,7 @@
     "url": "https://projecteuler.net/problem=346",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3464,7 +3464,7 @@
     "url": "https://projecteuler.net/problem=347",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3474,7 +3474,7 @@
     "url": "https://projecteuler.net/problem=348",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3484,7 +3484,7 @@
     "url": "https://projecteuler.net/problem=349",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3494,7 +3494,7 @@
     "url": "https://projecteuler.net/problem=350",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3504,7 +3504,7 @@
     "url": "https://projecteuler.net/problem=351",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3514,7 +3514,7 @@
     "url": "https://projecteuler.net/problem=352",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3524,7 +3524,7 @@
     "url": "https://projecteuler.net/problem=353",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3534,7 +3534,7 @@
     "url": "https://projecteuler.net/problem=354",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3544,7 +3544,7 @@
     "url": "https://projecteuler.net/problem=355",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3554,7 +3554,7 @@
     "url": "https://projecteuler.net/problem=356",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3564,7 +3564,7 @@
     "url": "https://projecteuler.net/problem=357",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3574,7 +3574,7 @@
     "url": "https://projecteuler.net/problem=358",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3584,7 +3584,7 @@
     "url": "https://projecteuler.net/problem=359",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3594,7 +3594,7 @@
     "url": "https://projecteuler.net/problem=360",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3604,7 +3604,7 @@
     "url": "https://projecteuler.net/problem=361",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3614,7 +3614,7 @@
     "url": "https://projecteuler.net/problem=362",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3624,7 +3624,7 @@
     "url": "https://projecteuler.net/problem=363",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3634,7 +3634,7 @@
     "url": "https://projecteuler.net/problem=364",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3644,7 +3644,7 @@
     "url": "https://projecteuler.net/problem=365",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3654,7 +3654,7 @@
     "url": "https://projecteuler.net/problem=366",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3664,7 +3664,7 @@
     "url": "https://projecteuler.net/problem=367",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3674,7 +3674,7 @@
     "url": "https://projecteuler.net/problem=368",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3684,7 +3684,7 @@
     "url": "https://projecteuler.net/problem=369",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3694,7 +3694,7 @@
     "url": "https://projecteuler.net/problem=370",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3704,7 +3704,7 @@
     "url": "https://projecteuler.net/problem=371",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3714,7 +3714,7 @@
     "url": "https://projecteuler.net/problem=372",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3724,7 +3724,7 @@
     "url": "https://projecteuler.net/problem=373",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3734,7 +3734,7 @@
     "url": "https://projecteuler.net/problem=374",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3744,7 +3744,7 @@
     "url": "https://projecteuler.net/problem=375",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3754,7 +3754,7 @@
     "url": "https://projecteuler.net/problem=376",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3764,7 +3764,7 @@
     "url": "https://projecteuler.net/problem=377",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3774,7 +3774,7 @@
     "url": "https://projecteuler.net/problem=378",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3784,7 +3784,7 @@
     "url": "https://projecteuler.net/problem=379",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3794,7 +3794,7 @@
     "url": "https://projecteuler.net/problem=380",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3804,7 +3804,7 @@
     "url": "https://projecteuler.net/problem=381",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3814,7 +3814,7 @@
     "url": "https://projecteuler.net/problem=382",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3824,7 +3824,7 @@
     "url": "https://projecteuler.net/problem=383",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3834,7 +3834,7 @@
     "url": "https://projecteuler.net/problem=384",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3844,7 +3844,7 @@
     "url": "https://projecteuler.net/problem=385",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3854,7 +3854,7 @@
     "url": "https://projecteuler.net/problem=386",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3864,7 +3864,7 @@
     "url": "https://projecteuler.net/problem=387",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3874,7 +3874,7 @@
     "url": "https://projecteuler.net/problem=388",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3884,7 +3884,7 @@
     "url": "https://projecteuler.net/problem=389",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3894,7 +3894,7 @@
     "url": "https://projecteuler.net/problem=390",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3904,7 +3904,7 @@
     "url": "https://projecteuler.net/problem=391",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3914,7 +3914,7 @@
     "url": "https://projecteuler.net/problem=392",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3924,7 +3924,7 @@
     "url": "https://projecteuler.net/problem=393",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3934,7 +3934,7 @@
     "url": "https://projecteuler.net/problem=394",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3944,7 +3944,7 @@
     "url": "https://projecteuler.net/problem=395",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3954,7 +3954,7 @@
     "url": "https://projecteuler.net/problem=396",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3964,7 +3964,7 @@
     "url": "https://projecteuler.net/problem=397",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3974,7 +3974,7 @@
     "url": "https://projecteuler.net/problem=398",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3984,7 +3984,7 @@
     "url": "https://projecteuler.net/problem=399",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -3994,7 +3994,7 @@
     "url": "https://projecteuler.net/problem=400",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4004,7 +4004,7 @@
     "url": "https://projecteuler.net/problem=401",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4014,7 +4014,7 @@
     "url": "https://projecteuler.net/problem=402",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4024,7 +4024,7 @@
     "url": "https://projecteuler.net/problem=403",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4034,7 +4034,7 @@
     "url": "https://projecteuler.net/problem=404",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4044,7 +4044,7 @@
     "url": "https://projecteuler.net/problem=405",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4054,7 +4054,7 @@
     "url": "https://projecteuler.net/problem=406",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4064,7 +4064,7 @@
     "url": "https://projecteuler.net/problem=407",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4074,7 +4074,7 @@
     "url": "https://projecteuler.net/problem=408",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4084,7 +4084,7 @@
     "url": "https://projecteuler.net/problem=409",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4094,7 +4094,7 @@
     "url": "https://projecteuler.net/problem=410",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4104,7 +4104,7 @@
     "url": "https://projecteuler.net/problem=411",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4114,7 +4114,7 @@
     "url": "https://projecteuler.net/problem=412",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4124,7 +4124,7 @@
     "url": "https://projecteuler.net/problem=413",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4134,7 +4134,7 @@
     "url": "https://projecteuler.net/problem=414",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4144,7 +4144,7 @@
     "url": "https://projecteuler.net/problem=415",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4154,7 +4154,7 @@
     "url": "https://projecteuler.net/problem=416",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4164,7 +4164,7 @@
     "url": "https://projecteuler.net/problem=417",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4174,7 +4174,7 @@
     "url": "https://projecteuler.net/problem=418",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4184,7 +4184,7 @@
     "url": "https://projecteuler.net/problem=419",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4194,7 +4194,7 @@
     "url": "https://projecteuler.net/problem=420",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4204,7 +4204,7 @@
     "url": "https://projecteuler.net/problem=421",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4214,7 +4214,7 @@
     "url": "https://projecteuler.net/problem=422",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4224,7 +4224,7 @@
     "url": "https://projecteuler.net/problem=423",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4234,7 +4234,7 @@
     "url": "https://projecteuler.net/problem=424",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4244,7 +4244,7 @@
     "url": "https://projecteuler.net/problem=425",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4254,7 +4254,7 @@
     "url": "https://projecteuler.net/problem=426",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4264,7 +4264,7 @@
     "url": "https://projecteuler.net/problem=427",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4274,7 +4274,7 @@
     "url": "https://projecteuler.net/problem=428",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4284,7 +4284,7 @@
     "url": "https://projecteuler.net/problem=429",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4294,7 +4294,7 @@
     "url": "https://projecteuler.net/problem=430",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4304,7 +4304,7 @@
     "url": "https://projecteuler.net/problem=431",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4314,7 +4314,7 @@
     "url": "https://projecteuler.net/problem=432",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4324,7 +4324,7 @@
     "url": "https://projecteuler.net/problem=433",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4334,7 +4334,7 @@
     "url": "https://projecteuler.net/problem=434",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4344,7 +4344,7 @@
     "url": "https://projecteuler.net/problem=435",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4354,7 +4354,7 @@
     "url": "https://projecteuler.net/problem=436",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4364,7 +4364,7 @@
     "url": "https://projecteuler.net/problem=437",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4374,7 +4374,7 @@
     "url": "https://projecteuler.net/problem=438",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4384,7 +4384,7 @@
     "url": "https://projecteuler.net/problem=439",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4394,7 +4394,7 @@
     "url": "https://projecteuler.net/problem=440",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4404,7 +4404,7 @@
     "url": "https://projecteuler.net/problem=441",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4414,7 +4414,7 @@
     "url": "https://projecteuler.net/problem=442",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4424,7 +4424,7 @@
     "url": "https://projecteuler.net/problem=443",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4434,7 +4434,7 @@
     "url": "https://projecteuler.net/problem=444",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4444,7 +4444,7 @@
     "url": "https://projecteuler.net/problem=445",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4454,7 +4454,7 @@
     "url": "https://projecteuler.net/problem=446",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4464,7 +4464,7 @@
     "url": "https://projecteuler.net/problem=447",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4474,7 +4474,7 @@
     "url": "https://projecteuler.net/problem=448",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4484,7 +4484,7 @@
     "url": "https://projecteuler.net/problem=449",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4494,7 +4494,7 @@
     "url": "https://projecteuler.net/problem=450",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4504,7 +4504,7 @@
     "url": "https://projecteuler.net/problem=451",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4514,7 +4514,7 @@
     "url": "https://projecteuler.net/problem=452",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4524,7 +4524,7 @@
     "url": "https://projecteuler.net/problem=453",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4534,7 +4534,7 @@
     "url": "https://projecteuler.net/problem=454",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4544,7 +4544,7 @@
     "url": "https://projecteuler.net/problem=455",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4554,7 +4554,7 @@
     "url": "https://projecteuler.net/problem=456",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4564,7 +4564,7 @@
     "url": "https://projecteuler.net/problem=457",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4574,7 +4574,7 @@
     "url": "https://projecteuler.net/problem=458",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4584,7 +4584,7 @@
     "url": "https://projecteuler.net/problem=459",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4594,7 +4594,7 @@
     "url": "https://projecteuler.net/problem=460",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4604,7 +4604,7 @@
     "url": "https://projecteuler.net/problem=461",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4614,7 +4614,7 @@
     "url": "https://projecteuler.net/problem=462",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4624,7 +4624,7 @@
     "url": "https://projecteuler.net/problem=463",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4634,7 +4634,7 @@
     "url": "https://projecteuler.net/problem=464",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4644,7 +4644,7 @@
     "url": "https://projecteuler.net/problem=465",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4654,7 +4654,7 @@
     "url": "https://projecteuler.net/problem=466",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4664,7 +4664,7 @@
     "url": "https://projecteuler.net/problem=467",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4674,7 +4674,7 @@
     "url": "https://projecteuler.net/problem=468",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4684,7 +4684,7 @@
     "url": "https://projecteuler.net/problem=469",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4694,7 +4694,7 @@
     "url": "https://projecteuler.net/problem=470",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4704,7 +4704,7 @@
     "url": "https://projecteuler.net/problem=471",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4714,7 +4714,7 @@
     "url": "https://projecteuler.net/problem=472",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4724,7 +4724,7 @@
     "url": "https://projecteuler.net/problem=473",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4734,7 +4734,7 @@
     "url": "https://projecteuler.net/problem=474",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4744,7 +4744,7 @@
     "url": "https://projecteuler.net/problem=475",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4754,7 +4754,7 @@
     "url": "https://projecteuler.net/problem=476",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4764,7 +4764,7 @@
     "url": "https://projecteuler.net/problem=477",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4774,7 +4774,7 @@
     "url": "https://projecteuler.net/problem=478",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4784,7 +4784,7 @@
     "url": "https://projecteuler.net/problem=479",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4794,7 +4794,7 @@
     "url": "https://projecteuler.net/problem=480",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4804,7 +4804,7 @@
     "url": "https://projecteuler.net/problem=481",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4814,7 +4814,7 @@
     "url": "https://projecteuler.net/problem=482",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4824,7 +4824,7 @@
     "url": "https://projecteuler.net/problem=483",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4834,7 +4834,7 @@
     "url": "https://projecteuler.net/problem=484",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4844,7 +4844,7 @@
     "url": "https://projecteuler.net/problem=485",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4854,7 +4854,7 @@
     "url": "https://projecteuler.net/problem=486",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4864,7 +4864,7 @@
     "url": "https://projecteuler.net/problem=487",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4874,7 +4874,7 @@
     "url": "https://projecteuler.net/problem=488",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4884,7 +4884,7 @@
     "url": "https://projecteuler.net/problem=489",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4894,7 +4894,7 @@
     "url": "https://projecteuler.net/problem=490",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4904,7 +4904,7 @@
     "url": "https://projecteuler.net/problem=491",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4914,7 +4914,7 @@
     "url": "https://projecteuler.net/problem=492",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4924,7 +4924,7 @@
     "url": "https://projecteuler.net/problem=493",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4934,7 +4934,7 @@
     "url": "https://projecteuler.net/problem=494",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4944,7 +4944,7 @@
     "url": "https://projecteuler.net/problem=495",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4954,7 +4954,7 @@
     "url": "https://projecteuler.net/problem=496",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4964,7 +4964,7 @@
     "url": "https://projecteuler.net/problem=497",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4974,7 +4974,7 @@
     "url": "https://projecteuler.net/problem=498",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4984,7 +4984,7 @@
     "url": "https://projecteuler.net/problem=499",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"
@@ -4994,7 +4994,7 @@
     "url": "https://projecteuler.net/problem=500",
     "solved": {
       "python": true,
-      "java": false,
+      "java": true,
       "cpp": true
     },
     "date_fetched": "2026-07-05"

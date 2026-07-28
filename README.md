@@ -7,15 +7,17 @@ Current coverage:
 
 - **Python: 997/997 problems**
 - **C++: 997/997 problems** (Problems 1–997)
+- **Java: 500/997 problems** (Problems 1–500)
 
 Each solution is a zero-padded file such as
-[`python/0001.py`](python/0001.py) or [`cpp/0001.cpp`](cpp/0001.cpp). It
+[`python/0001.py`](python/0001.py), [`java/Problem0001.java`](java/Problem0001.java), or [`cpp/0001.cpp`](cpp/0001.cpp). It
 includes the problem title, URL, expected answer, and implementation.
 
 ## Repository layout
 
 - `python/000N.py` — one Python solution per problem.
 - `cpp/000N.cpp` — standalone C++20 solutions.
+- `java/Problem000N.java` — standalone Java 21 solutions.
 - `data/` — Project Euler resources needed by early file-backed problems.
 - `manifest.json` — titles, URLs, fetch dates, and per-language coverage.
 - `scripts/validate_solutions.py` — coverage, metadata, syntax, answer, and
@@ -26,12 +28,12 @@ includes the problem title, URL, expected answer, and implementation.
 - `scripts/fetch_archive.py` — checks the Project Euler archive for new
   problems.
 - `website/api/server.py` — local development server and archive-fetch API.
-- `java/` — reserved for future language coverage.
 
 ## Setup
 
 Python 3.12 or newer is recommended.
 A C++20 compiler is required for C++ validation.
+JDK 21 is required for Java validation.
 
 ```bash
 python3 -m venv .venv
@@ -53,6 +55,13 @@ Compile and run a C++ solution:
 ```bash
 c++ -std=c++20 -O2 cpp/0001.cpp -o /tmp/euler-0001
 /tmp/euler-0001
+```
+
+Compile and run a Java solution:
+
+```bash
+javac --release 21 -d /tmp/euler-java java/Problem0001.java
+java -cp /tmp/euler-java Problem0001
 ```
 
 ## Validation and CI
@@ -91,10 +100,20 @@ answer:
 .venv/bin/python scripts/validate_cpp.py --jobs 2
 ```
 
+Compile every implemented Java solution with Java 21, strict warnings, and
+answer verification:
+
+```bash
+.venv/bin/python scripts/validate_java.py --jobs 4
+```
+
+Use `--problems 1,254,399-415` to validate a selection, or `--check-only` to
+audit Java coverage, filenames, classes, and headers without compiling.
+
 GitHub Actions installs the declared dependencies, audits all 997 source files,
 executes a catalog-spanning Python answer suite, compiles and runs every C++
-solution, and rebuilds and validates all 997 website pages on every push and
-pull request.
+solution and all 500 Java solutions, and rebuilds and validates all 997 website
+pages on every push and pull request.
 
 ## Benchmarking
 
@@ -158,3 +177,6 @@ the validator.
 
 For C++, add `cpp/NNNN.cpp`, preserve the same header fields, switch the C++
 manifest flag to `true`, and run `scripts/validate_cpp.py`.
+
+For Java, add `java/ProblemNNNN.java` with a matching public class, switch the
+Java manifest flag to `true`, and run `scripts/validate_java.py`.
