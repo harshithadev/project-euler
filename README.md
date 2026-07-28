@@ -7,7 +7,7 @@ Current coverage:
 
 - **Python: 997/997 problems**
 - **C++: 997/997 problems** (Problems 1–997)
-- **Java: 500/997 problems** (Problems 1–500)
+- **Java: 997/997 problems** (Problems 1–997)
 
 Each solution is a zero-padded file such as
 [`python/0001.py`](python/0001.py), [`java/Problem0001.java`](java/Problem0001.java), or [`cpp/0001.cpp`](cpp/0001.cpp). It
@@ -112,7 +112,7 @@ audit Java coverage, filenames, classes, and headers without compiling.
 
 GitHub Actions installs the declared dependencies, audits all 997 source files,
 executes a catalog-spanning Python answer suite, compiles and runs every C++
-solution and all 500 Java solutions, and rebuilds and validates all 997 website
+solution and all 997 Java solutions, and rebuilds and validates all 997 website
 pages on every push and pull request.
 
 ## Benchmarking
