@@ -77,6 +77,7 @@ inline std::string reference_input(int problem) {
         case 116: return "1 50\n";
         case 117: return "1 50\n";
         case 119: return "10\n";
+        case 129: return "1 1000000\n";
         case 131: return "1 1000000\n";
         case 137: return "1 15\n";
         case 147: return "1 47 43\n";

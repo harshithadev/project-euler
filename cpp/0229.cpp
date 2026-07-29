@@ -182,7 +182,7 @@ u64 singleton_sum_in_range(const u64 low,
 
     for (u64 segment_low = low; segment_low <= high;) {
         const u64 segment_high =
-            std::min(segment_low + segment_size - 1ULL, high);
+            std::min<u64>(segment_low + segment_size - 1ULL, high);
         const std::size_t length =
             static_cast<std::size_t>(segment_high - segment_low + 1ULL);
 

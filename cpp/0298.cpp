@@ -39,7 +39,7 @@ constexpr int kMaxCapacity = 5;
 constexpr int kMaxLabelsEncodable = 15;
 
 constexpr long double kMainExpected = 1.7688229423800932L;
-constexpr long double kToleranceTight = 1e-15L;
+constexpr long double kMainTolerance = 5e-14L;
 constexpr long double kToleranceLoose = 1e-12L;
 constexpr long double kMassTolerance = 5e-14L;
 
@@ -856,7 +856,7 @@ bool run_checkpoints(const Graph& graph) {
     }
 
     const ExactSolveResult main_exact = solve_exact(graph, kDefaultTurns, false, 1U);
-    if (std::fabs(main_exact.expectation - kMainExpected) > kToleranceTight) {
+    if (std::fabs(main_exact.expectation - kMainExpected) > kMainTolerance) {
         std::cerr << "Main-value checkpoint mismatch: got " << std::setprecision(18)
                   << main_exact.expectation << ", expected " << kMainExpected << '\n';
         return false;

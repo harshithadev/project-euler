@@ -15,6 +15,7 @@ https://eulersolve.org/problem/640/
 #include <array>
 #include <cassert>
 #include <cmath>
+#include <cstdint>
 #include <iomanip>
 #include <iostream>
 #include <vector>
@@ -29,7 +30,7 @@ static long double solve_optimal_expected(int cards, const std::vector<Outcome> 
     const int goal = S - 1;
 
     struct Act {
-        uint16_t idx;
+        std::uint16_t idx;
     };
     std::vector<std::array<Act, 3>> pol((size_t)S * outs.size());
     auto pol_at = [&](int s, int oi) -> std::array<Act, 3> & { return pol[(size_t)s * outs.size() + oi]; };
@@ -43,7 +44,11 @@ static long double solve_optimal_expected(int cards, const std::vector<Outcome> 
             const int a1 = x - 1;
             const int a2 = y - 1;
             const int a3 = x + y - 1;
-            pol_at(s, oi) = {Act{(uint16_t)a1}, Act{(uint16_t)a2}, Act{(uint16_t)a3}};
+            pol_at(s, oi) = {
+                Act{static_cast<std::uint16_t>(a1)},
+                Act{static_cast<std::uint16_t>(a2)},
+                Act{static_cast<std::uint16_t>(a3)},
+            };
         }
     }
 
@@ -59,7 +64,7 @@ static long double solve_optimal_expected(int cards, const std::vector<Outcome> 
                     ex += outs[oi].p * V[nxt];
                 }
                 const long double nv = 1 + ex;
-                delta = std::max(delta, fabsl(nv - V[s]));
+                delta = std::max(delta, std::fabs(nv - V[s]));
                 V[s] = nv;
             }
             if (delta < eps) break;
@@ -108,7 +113,7 @@ int main() {
             for (int y : {1, 2}) coin.push_back({x, y, 0.25L});
         }
         const long double e = solve_optimal_expected(4, coin);
-        assert(fabsl(e - 5.673651L) < 1e-6L);
+        assert(std::fabs(e - 5.673651L) < 1e-6L);
     }
 
     std::vector<Outcome> dice;
