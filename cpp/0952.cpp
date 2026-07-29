@@ -24,7 +24,7 @@ namespace {
 
 using i64 = std::int64_t;
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 using boost::multiprecision::cpp_int;
 
 cpp_int pow_mod_big(cpp_int base, u64 exp, const cpp_int& mod) {

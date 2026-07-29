@@ -23,7 +23,7 @@ https://eulersolve.org/problem/957/
 namespace {
 
 using i32 = std::int32_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 u128 pow2_u128(int e) {
     return (u128(1) << e);

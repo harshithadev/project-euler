@@ -88,7 +88,9 @@ long long solve_f(int n) {
     long long total_sequences = power(n, n + 1);
     long long sum_Nk = 0;
 
+#ifdef _OPENMP
     #pragma omp parallel for reduction(+:sum_Nk)
+#endif
     for (int k = 1; k < n; ++k) {
         long long c_n_1 = get_C(n - 1, k, n);
         long long c_n_1_k = get_C(n - 1 - k, k, n);

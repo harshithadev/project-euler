@@ -17,6 +17,7 @@ https://eulersolve.org/problem/827/
 #include <cassert>
 #include <cmath>
 #include <cstdint>
+#include <functional>
 #include <iostream>
 #include <map>
 #include <numeric>

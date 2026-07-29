@@ -21,7 +21,7 @@ https://eulersolve.org/problem/934/
 namespace {
 
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 std::string to_string_u128(u128 x) {
     if (x == 0) {

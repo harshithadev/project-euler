@@ -149,9 +149,7 @@ u64 lift_root(const u32 p, const u32 r) {
 
 u128 solve(const u32 limit) {
     std::vector<bool> is_prime(static_cast<std::size_t>(limit) + 1U, true);
-    if (limit >= 0U) {
-        is_prime[0] = false;
-    }
+    is_prime[0] = false;
     if (limit >= 1U) {
         is_prime[1] = false;
     }

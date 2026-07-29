@@ -87,6 +87,11 @@ int run_eulersolve(EntryPoint entryPoint, int argc, char** argv,
 
 int main(int argc, char** argv)
 {
+  // libstdc++ may replace the standard stream buffers the first time a
+  // wrapped solution calls sync_with_stdio(false). Configure it before
+  // redirecting std::cout so the captured answer is portable across standard
+  // library implementations.
+  std::ios::sync_with_stdio(false);
   return project_euler::run_eulersolve(
       eulersolve_main, argc, argv, EULER_EXPECTED);
 }

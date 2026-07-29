@@ -86,9 +86,7 @@ static bool is_prime(u64 n) {
 
 static std::vector<u32> sieve_primes(const u32 limit) {
     std::vector<bool> is_prime_vec(static_cast<std::size_t>(limit + 1), true);
-    if (limit >= 0) {
-        is_prime_vec[0] = false;
-    }
+    is_prime_vec[0] = false;
     if (limit >= 1) {
         is_prime_vec[1] = false;
     }

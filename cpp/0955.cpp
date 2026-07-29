@@ -24,7 +24,7 @@ https://eulersolve.org/problem/955/
 namespace {
 
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 u64 mul_mod_u64(u64 a, u64 b, u64 mod) {
     return static_cast<u64>((static_cast<u128>(a) * b) % mod);

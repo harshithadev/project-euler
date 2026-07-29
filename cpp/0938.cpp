@@ -43,9 +43,9 @@ long double solve(int R, int B) {
 }
 
 void run_validations() {
-    assert(std::fabsl(solve(2, 2) - 0.4666666667L) < 1e-9L);
-    assert(std::fabsl(solve(10, 9) - 0.4118903397L) < 1e-9L);
-    assert(std::fabsl(solve(34, 25) - 0.3665688069L) < 1e-9L);
+    assert(std::fabs(solve(2, 2) - 0.4666666667L) < 1e-9L);
+    assert(std::fabs(solve(10, 9) - 0.4118903397L) < 1e-9L);
+    assert(std::fabs(solve(34, 25) - 0.3665688069L) < 1e-9L);
 }
 
 }  // namespace

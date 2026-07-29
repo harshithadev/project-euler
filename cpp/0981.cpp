@@ -85,14 +85,14 @@ static uint64_t compute_N_mod(int X, int Y, int Z,
     return (sum * inv2) % MOD;
 }
 
-static __int128 factorial128(int n) {
-    __int128 res = 1;
+static __int128_t factorial128(int n) {
+    __int128_t res = 1;
     for (int i = 2; i <= n; ++i) res *= i;
     return res;
 }
 
 static unsigned long long multinomial128(int n, int a, int b, int c) {
-    __int128 res = factorial128(n);
+    __int128_t res = factorial128(n);
     res /= factorial128(a);
     res /= factorial128(b);
     res /= factorial128(c);

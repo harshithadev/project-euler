@@ -47,7 +47,7 @@ https://euler.stephan-brumme.com/97/
 #include <iomanip>
 
 // GCC only !!!
-typedef unsigned __int128 BigNum;
+typedef __uint128_t BigNum;
 
 //#define ORIGINAL
 #ifdef ORIGINAL

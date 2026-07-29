@@ -19,7 +19,7 @@ https://eulersolve.org/problem/948/
 namespace {
 
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 u128 binom_u128(u64 n, u64 k) {
     if (k > n) {

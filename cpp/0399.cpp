@@ -12,6 +12,7 @@ https://eulersolve.org/problem/399/
 #define main eulersolve_main
 
 #include <algorithm>
+#include <cmath>
 #include <cstdint>
 #include <iomanip>
 #include <iostream>

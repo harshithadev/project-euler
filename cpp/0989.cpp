@@ -30,7 +30,7 @@ namespace {
 using i128 = __int128_t;
 using u32 = std::uint32_t;
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 constexpr u64 MOD = 1'000'000'009ULL;
 constexpr u64 TARGET_LIMIT = 100'000'000'000'000ULL;

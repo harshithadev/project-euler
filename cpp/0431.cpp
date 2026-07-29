@@ -121,8 +121,8 @@ std::vector<long double> solve_x_values(long double radius, long double alpha_de
     const long double v0 = wasted_volume(0.0L, radius, alpha_deg, simpson_n);
     const long double vr = wasted_volume(radius, radius, alpha_deg, simpson_n);
 
-    const int k_lo = static_cast<int>(std::ceill(std::sqrt(v0) - 1e-14L));
-    const int k_hi = static_cast<int>(std::floorl(std::sqrt(vr) + 1e-14L));
+    const int k_lo = static_cast<int>(std::ceil(std::sqrt(v0) - 1e-14L));
+    const int k_hi = static_cast<int>(std::floor(std::sqrt(vr) + 1e-14L));
 
     std::vector<long double> xs;
     for (int k = k_lo; k <= k_hi; ++k) {

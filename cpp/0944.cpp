@@ -18,7 +18,7 @@ https://eulersolve.org/problem/944/
 namespace {
 
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 constexpr u64 kMod = 1'234'567'891ULL;
 constexpr u64 kSplit = 3'000'000ULL;

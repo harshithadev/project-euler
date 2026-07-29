@@ -211,13 +211,13 @@ u64 count_angle_a_for_pair(const i64 u, const i64 v, const i64 x_bound) {
 }
 
 u64 count_angle_b_for_pair(const i64 u, const i64 v, const i64 x_bound) {
-    const i64 lo = std::max({-x_bound, v - x_bound, floor_div(u, 2LL) + 1LL});
+    const i64 lo = std::max<i64>({-x_bound, v - x_bound, floor_div(u, 2LL) + 1LL});
     const i64 hi = std::min({x_bound, u + x_bound, floor_div(v - 1LL, 2LL)});
     return count_interval(lo, hi);
 }
 
 u64 count_angle_c_for_pair(const i64 u, const i64 v, const i64 x_bound) {
-    const i64 lo = std::max({-x_bound, v - x_bound, floor_div(v, 2LL) + 1LL});
+    const i64 lo = std::max<i64>({-x_bound, v - x_bound, floor_div(v, 2LL) + 1LL});
     const i64 hi = std::min(x_bound, u + x_bound);
     return count_interval(lo, hi);
 }

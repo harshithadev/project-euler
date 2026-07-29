@@ -143,7 +143,7 @@ long double scaled_sum_range(u64 n,
                 if (begin > right) {
                     break;
                 }
-                const u64 end = std::min(right, begin + kChunk - 1ULL);
+                const u64 end = std::min<u64>(right, begin + kChunk - 1ULL);
                 for (u64 d = begin; d <= end; ++d) {
                     local += std::exp(log_term(n, d) - peak_log_term);
                 }

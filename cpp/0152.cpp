@@ -119,7 +119,7 @@ https://euler.stephan-brumme.com/152/
 struct Fraction
 {
   // change to long long if you need to support larger values
-  typedef unsigned __int128 T;
+  typedef __uint128_t T;
 
   // numerator
   T num;

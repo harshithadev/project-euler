@@ -298,10 +298,10 @@ std::uint64_t solve(int N, bool exact_small = false) {
     });
 
     if (exact_small) {
-        unsigned __int128 exact = 0;
+        __uint128_t exact = 0;
         for (int i = 0; i < N; ++i) {
-            exact += static_cast<unsigned __int128>(i + 1) *
-                     static_cast<unsigned __int128>(items[static_cast<std::size_t>(i)].value);
+            exact += static_cast<__uint128_t>(i + 1) *
+                     static_cast<__uint128_t>(items[static_cast<std::size_t>(i)].value);
         }
         return static_cast<std::uint64_t>(exact);
     }

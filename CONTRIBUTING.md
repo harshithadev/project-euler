@@ -62,6 +62,7 @@ Run the checks relevant to your change:
 ```bash
 .venv/bin/python scripts/validate_solutions.py
 .venv/bin/python scripts/validate_provenance.py
+.venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python scripts/validate_cpp.py --check-only
 .venv/bin/python scripts/validate_java.py --check-only
 ```

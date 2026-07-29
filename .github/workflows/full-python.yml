@@ -1,0 +1,52 @@
+name: Full Python verification
+
+on:
+  schedule:
+    - cron: "23 5 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: full-python-verification
+  cancel-in-progress: false
+
+jobs:
+  answers:
+    name: Problems ${{ matrix.problems }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        problems:
+          - "1-100"
+          - "101-200"
+          - "201-300"
+          - "301-400"
+          - "401-500"
+          - "501-600"
+          - "601-700"
+          - "701-800"
+          - "801-900"
+          - "901-997"
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Verify exact answers
+        run: >-
+          python scripts/validate_solutions.py
+          --run "${{ matrix.problems }}"
+          --jobs 2
+          --timeout 600

@@ -222,7 +222,7 @@ std::vector<std::pair<i64, i64>> generate_pell_pairs(const int pell_n,
     }
 
     std::vector<std::pair<i64, i64>> all;
-    for (const auto [k0, d0] : seeds) {
+    for (const auto& [k0, d0] : seeds) {
         i64 k = k0;
         i64 d = d0;
 
@@ -406,7 +406,7 @@ u128 solve_fast(const i64 n,
                 const Direction& dir = directions[i];
                 const auto& pairs = (dir.pell_n == -39) ? pairs_n39 : pairs_n3;
 
-                for (const auto [d, k_abs] : pairs) {
+                for (const auto& [d, k_abs] : pairs) {
                     if (d > dir.d_max || k_abs > dir.k_max) {
                         continue;
                     }

@@ -25,7 +25,7 @@ https://eulersolve.org/problem/990/
 namespace {
 
 using u32 = std::uint32_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 constexpr int MOD = 1'000'000'007;
 constexpr int TARGET_N = 50;

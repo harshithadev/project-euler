@@ -4,8 +4,8 @@ it against manifest.json, adding stub entries for any newly discovered
 problems. Run directly (`python scripts/fetch_archive.py`) or import
 `fetch_new_problems()` from the website API server.
 """
+import argparse
 import json
-import re
 from datetime import date
 from pathlib import Path
 
@@ -83,9 +83,33 @@ def fetch_new_problems() -> list[int]:
     return new_ids
 
 
-if __name__ == "__main__":
-    new_ids = fetch_new_problems()
+def check_for_new_problems() -> list[int]:
+    """Return newly published problem IDs without changing the manifest."""
+    manifest = load_manifest()
+    scraped = scrape_all_problems()
+    return sorted(pid for pid in scraped if str(pid) not in manifest)
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="report new problems without updating manifest.json",
+    )
+    return parser.parse_args()
+
+
+def main() -> int:
+    args = parse_args()
+    new_ids = check_for_new_problems() if args.check else fetch_new_problems()
     if new_ids:
         print(f"Found {len(new_ids)} new problem(s): {new_ids}")
+        return 1 if args.check else 0
     else:
         print("No new problems found; manifest is up to date.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

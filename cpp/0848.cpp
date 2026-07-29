@@ -13,6 +13,7 @@ https://eulersolve.org/problem/848/
 
 #include "portable_int128.hpp"
 
+#include <algorithm>
 #include <cassert>
 #include <cmath>
 #include <cstdint>

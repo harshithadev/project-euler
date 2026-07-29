@@ -23,7 +23,7 @@ https://eulersolve.org/problem/956/
 namespace {
 
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 using boost::multiprecision::cpp_int;
 
 constexpr u64 kMod = 999'999'001ULL;

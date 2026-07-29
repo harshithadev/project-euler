@@ -15,6 +15,7 @@ https://eulersolve.org/problem/789/
 #include "cpp_int_compat.hpp"
 #include <cassert>
 #include <cstdint>
+#include <functional>
 #include <iostream>
 #include <limits>
 #include <numeric>

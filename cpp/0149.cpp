@@ -122,7 +122,10 @@ void fillLaggedFibonacciSequence()
   }
   // ... to infinity and beyond !
   while (current < data + size*size)
-    *current++ = ((current[-24] + current[-55] + 1000000) % 1000000) - 500000;
+  {
+    *current = ((current[-24] + current[-55] + 1000000) % 1000000) - 500000;
+    current++;
+  }
 }
 
 // convert 2D coordinate to a linear 1D coordinate

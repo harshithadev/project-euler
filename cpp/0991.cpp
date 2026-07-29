@@ -23,7 +23,7 @@ namespace {
 
 using i64 = std::int64_t;
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 struct Options {
     u64 limit = 10'000'000ULL;

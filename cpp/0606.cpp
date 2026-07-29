@@ -49,7 +49,7 @@ static u64 sum_cubes_mod(u64 n) {
 
 static std::vector<u64> sieve_primes(u64 n) {
     std::vector<bool> is_prime(n + 1, true);
-    if (n >= 0) is_prime[0] = false;
+    is_prime[0] = false;
     if (n >= 1) is_prime[1] = false;
     for (u64 p = 2; p * p <= n; ++p) {
         if (!is_prime[p]) continue;

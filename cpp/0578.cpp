@@ -266,7 +266,7 @@ private:
         std::vector<unsigned char> current;
         current.reserve(64);
         u64 total = 0;
-        for (const auto [e, pw] : roots) {
+        for (const auto& [e, pw] : roots) {
             current.clear();
             current.push_back(e);
             total += signature_count(current, 0, n_, 0);

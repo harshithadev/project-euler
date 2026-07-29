@@ -60,7 +60,7 @@ unsigned long long mulmod(unsigned long long a, unsigned long long b, unsigned l
 {
 #ifdef __GNUC__
   // use GCC's optimized 128 bit code
-  return ((unsigned __int128)a * b) % modulo;
+  return ((__uint128_t)a * b) % modulo;
 #endif
 
   // (a * b) % modulo = (a % modulo) * (b % modulo) % modulo

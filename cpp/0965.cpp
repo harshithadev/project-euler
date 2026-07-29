@@ -50,7 +50,7 @@ long double compute_F(int N) {
 }
 
 bool nearly_equal(long double x, long double y, long double eps) {
-    return std::fabsl(x - y) <= eps;
+    return std::fabs(x - y) <= eps;
 }
 
 bool run_checkpoints() {

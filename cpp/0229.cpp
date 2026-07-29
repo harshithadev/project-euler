@@ -264,7 +264,7 @@ u64 sum_singleton_kernels(const u64 limit, const int threads) {
         if (low > last) {
             break;
         }
-        const u64 high = std::min(last, low + block - 1ULL);
+        const u64 high = std::min<u64>(last, low + block - 1ULL);
 
         workers.emplace_back([&, tid, low, high]() {
             partial[static_cast<std::size_t>(tid)] =

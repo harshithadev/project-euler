@@ -69,7 +69,7 @@ https://euler.stephan-brumme.com/169/
 #include <string>
 
 // GCC-specific 128 bit integer
-typedef unsigned __int128 BigNum;
+typedef __uint128_t BigNum;
 
 // brute-force solver, not used anymore
 unsigned int solve(unsigned int x, unsigned int minAdd = 1)

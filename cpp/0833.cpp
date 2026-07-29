@@ -302,7 +302,7 @@ vector<PairInfo> build_pairs(u128 n) {
         for (int j = i + 1; j <= max_idx; ++j) {
             u128 prod = 0;
             if (!mul_leq(U3[i], U3[j], n, prod)) continue;
-            PairInfo info;
+            PairInfo info{};
             info.i_idx = i;
             info.j_idx = j;
             pairs.push_back(info);

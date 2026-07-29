@@ -24,7 +24,7 @@ namespace {
 
 using u32 = std::uint32_t;
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 
 u64 ceil_div_sqrt(u64 d, u64 D) {
     long double approx = static_cast<long double>(d) / std::sqrt(static_cast<long double>(D));

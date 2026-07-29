@@ -96,7 +96,7 @@ std::vector<std::vector<Real>> solve_moments(const Automaton& automaton, const i
     }
 
     for (int m = 0; m <= max_m; ++m) {
-        const Real c = pow(Real(10), -(m + 1));
+        const Real c = std::pow(Real(10), -(m + 1));
 
         std::vector<std::vector<Real>> a(static_cast<std::size_t>(kStateCount),
                                          std::vector<Real>(static_cast<std::size_t>(kStateCount + 1), Real(0)));
@@ -124,8 +124,8 @@ std::vector<std::vector<Real>> solve_moments(const Automaton& automaton, const i
         for (int col = 0; col < kStateCount; ++col) {
             int pivot = col;
             for (int r = col + 1; r < kStateCount; ++r) {
-                if (abs(a[static_cast<std::size_t>(r)][static_cast<std::size_t>(col)]) >
-                    abs(a[static_cast<std::size_t>(pivot)][static_cast<std::size_t>(col)])) {
+                if (std::abs(a[static_cast<std::size_t>(r)][static_cast<std::size_t>(col)]) >
+                    std::abs(a[static_cast<std::size_t>(pivot)][static_cast<std::size_t>(col)])) {
                     pivot = r;
                 }
             }
@@ -141,7 +141,7 @@ std::vector<std::vector<Real>> solve_moments(const Automaton& automaton, const i
                     continue;
                 }
                 const Real f = a[static_cast<std::size_t>(r)][static_cast<std::size_t>(col)];
-                if (abs(f) < 1e-30L) {
+                if (std::abs(f) < 1e-30L) {
                     continue;
                 }
                 for (int j = col; j <= kStateCount; ++j) {
@@ -220,8 +220,11 @@ bool run_checkpoints() {
 
     const Real s2 = estimate_series_value(h, max_m, 2);
     const Real s3 = estimate_series_value(h, max_m, 3);
-    if (abs(s2 - s3) > 1e-12L) {
-        std::cerr << "Checkpoint failed: prefix split mismatch\n";
+    if (std::abs(s2 - s3) > 1e-12L) {
+        std::cerr << std::setprecision(18)
+                  << "Checkpoint failed: prefix split mismatch (delta="
+                  << std::abs(s2 - s3) << ", s2=" << s2 << ", s3=" << s3
+                  << ")\n";
         return false;
     }
 

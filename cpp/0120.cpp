@@ -171,7 +171,7 @@ int main()
     {
       // closed formula
       {
-        unsigned __int128 half = maxA / 2;
+        __uint128_t half = maxA / 2;
         sum  = half * (8*half*half - 3*half - 5) / 3;
 
         if (maxA % 2 == 1)
@@ -209,7 +209,7 @@ int main()
       sum = sums3.back();
       for (auto a = sums3.size(); a <= maxA; a++)
       {
-        unsigned __int128 A = a; // make sure that a*a*a is computed in 128 bit to avoid overflows
+        __uint128_t A = a; // make sure that a*a*a is computed in 128 bit to avoid overflows
         unsigned int even = (A*A*A - 2*A) % Modulo;
         unsigned int odd  = (A*A*A -   A) % Modulo;
 

@@ -6,6 +6,7 @@ or import `build()` from the website API server after a fetch.
 import html
 import json
 from pathlib import Path
+import shutil
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = REPO_ROOT / "manifest.json"
@@ -46,6 +47,7 @@ PAGE_HEAD = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Project Euler solutions in Python, Java, and C++">
 <title>{title}</title>
 <link rel="stylesheet" href="{root}styles.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1/themes/prism-tomorrow.min.css">
@@ -83,7 +85,8 @@ def render_index(manifest: dict) -> str:
 <header class="site-header">
   <h1>Project Euler Solutions</h1>
   <div class="header-actions">
-    <input id="search" type="search" placeholder="Search by number or title...">
+    <input id="search" type="search" placeholder="Search by number or title..."
+           aria-label="Search problems" autocomplete="off">
     <button id="fetch-btn">Fetch new problems</button>
     <span id="fetch-status"></span>
   </div>
@@ -193,7 +196,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const fetchBtn = document.getElementById("fetch-btn");
   const status = document.getElementById("fetch-status");
-  if (fetchBtn) {
+  const localHosts = new Set(["127.0.0.1", "localhost", "::1"]);
+  const localFetchAvailable = localHosts.has(window.location.hostname);
+  if (fetchBtn && !localFetchAvailable) {
+    fetchBtn.hidden = true;
+    if (status) status.hidden = true;
+  }
+  if (fetchBtn && localFetchAvailable) {
     fetchBtn.addEventListener("click", async () => {
       fetchBtn.disabled = true;
       status.textContent = "Checking projecteuler.net...";
@@ -219,9 +228,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
 def build() -> None:
     manifest = json.loads(MANIFEST_PATH.read_text())
+    if DIST_DIR.is_dir():
+        shutil.rmtree(DIST_DIR)
     problems_dir = DIST_DIR / "problems"
     problems_dir.mkdir(parents=True, exist_ok=True)
 
+    (DIST_DIR / ".nojekyll").touch()
     (DIST_DIR / "styles.css").write_text(CSS)
     (DIST_DIR / "app.js").write_text(APP_JS)
     (DIST_DIR / "index.html").write_text(render_index(manifest))

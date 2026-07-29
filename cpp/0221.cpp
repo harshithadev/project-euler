@@ -98,7 +98,7 @@ int main()
   for (std::uint64_t parameter = 1; parameter <= ParameterLimit; parameter++)
   {
     std::vector<std::uint64_t> divisors = {1};
-    for (const auto [prime, exponent] : factors[parameter])
+    for (const auto& [prime, exponent] : factors[parameter])
     {
       const auto oldSize = divisors.size();
       std::uint64_t power = 1;

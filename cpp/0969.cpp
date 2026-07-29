@@ -21,7 +21,7 @@ namespace {
 
 using i64 = long long;
 using u64 = std::uint64_t;
-using u128 = unsigned __int128;
+using u128 = __uint128_t;
 using boost::multiprecision::cpp_int;
 
 constexpr i64 MOD = 1'000'000'007LL;
@@ -31,9 +31,9 @@ i64 mod_pow(i64 base, i64 exp) {
     base %= MOD;
     while (exp > 0) {
         if (exp & 1LL) {
-            result = static_cast<i64>((__int128)result * base % MOD);
+            result = static_cast<i64>((__int128_t)result * base % MOD);
         }
-        base = static_cast<i64>((__int128)base * base % MOD);
+        base = static_cast<i64>((__int128_t)base * base % MOD);
         exp >>= 1LL;
     }
     return result;
@@ -72,13 +72,13 @@ i64 sum_powers_mod(u64 n, int k) {
     std::vector<i64> inv_fact(static_cast<std::size_t>(d), 1);
     for (int i = 1; i < d; ++i) {
         fact[static_cast<std::size_t>(i)] =
-            static_cast<i64>((__int128)fact[static_cast<std::size_t>(i - 1)] * i % MOD);
+            static_cast<i64>((__int128_t)fact[static_cast<std::size_t>(i - 1)] * i % MOD);
     }
     inv_fact[static_cast<std::size_t>(d - 1)] =
         mod_pow(fact[static_cast<std::size_t>(d - 1)], MOD - 2);
     for (int i = d - 1; i > 0; --i) {
         inv_fact[static_cast<std::size_t>(i - 1)] =
-            static_cast<i64>((__int128)inv_fact[static_cast<std::size_t>(i)] * i % MOD);
+            static_cast<i64>((__int128_t)inv_fact[static_cast<std::size_t>(i)] * i % MOD);
     }
 
     std::vector<i64> prefix(static_cast<std::size_t>(d + 1), 1);
@@ -87,29 +87,29 @@ i64 sum_powers_mod(u64 n, int k) {
     for (int i = 0; i < d; ++i) {
         const i64 term = (x - i + MOD) % MOD;
         prefix[static_cast<std::size_t>(i + 1)] =
-            static_cast<i64>((__int128)prefix[static_cast<std::size_t>(i)] * term % MOD);
+            static_cast<i64>((__int128_t)prefix[static_cast<std::size_t>(i)] * term % MOD);
     }
     for (int i = d - 1; i >= 0; --i) {
         const i64 term = (x - i + MOD) % MOD;
         suffix[static_cast<std::size_t>(i)] =
-            static_cast<i64>((__int128)suffix[static_cast<std::size_t>(i + 1)] * term % MOD);
+            static_cast<i64>((__int128_t)suffix[static_cast<std::size_t>(i + 1)] * term % MOD);
     }
 
     i64 answer = 0;
     for (int i = 0; i < d; ++i) {
         const i64 numerator =
-            static_cast<i64>((__int128)prefix[static_cast<std::size_t>(i)] *
+            static_cast<i64>((__int128_t)prefix[static_cast<std::size_t>(i)] *
                                  suffix[static_cast<std::size_t>(i + 1)] %
                              MOD);
 
-        i64 denominator = static_cast<i64>((__int128)inv_fact[static_cast<std::size_t>(i)] *
+        i64 denominator = static_cast<i64>((__int128_t)inv_fact[static_cast<std::size_t>(i)] *
                                            inv_fact[static_cast<std::size_t>(d - 1 - i)] %
                                            MOD);
         if ((d - 1 - i) & 1) {
             denominator = (MOD - denominator) % MOD;
         }
 
-        const i64 add = static_cast<i64>((__int128)y[static_cast<std::size_t>(i)] * numerator % MOD *
+        const i64 add = static_cast<i64>((__int128_t)y[static_cast<std::size_t>(i)] * numerator % MOD *
                                          denominator % MOD);
         answer += add;
         if (answer >= MOD) {
@@ -133,11 +133,11 @@ i64 solve_prefix(u64 n) {
     for (int m = 0;; ++m) {
         if (m >= 2 && is_prime_small(m)) {
             primorial *= static_cast<u128>(m);
-            primorial_mod = static_cast<i64>((__int128)primorial_mod * m % MOD);
+            primorial_mod = static_cast<i64>((__int128_t)primorial_mod * m % MOD);
         }
 
         if (m > 0) {
-            factorial_mod = static_cast<i64>((__int128)factorial_mod * m % MOD);
+            factorial_mod = static_cast<i64>((__int128_t)factorial_mod * m % MOD);
         }
 
         const u64 mu = static_cast<u64>(m);
@@ -152,7 +152,7 @@ i64 solve_prefix(u64 n) {
         const u64 count = static_cast<u64>(static_cast<u128>(remaining) / primorial);
 
         i64 coefficient =
-            static_cast<i64>((__int128)mod_pow(primorial_mod, m) *
+            static_cast<i64>((__int128_t)mod_pow(primorial_mod, m) *
                              mod_pow(factorial_mod, MOD - 2) %
                              MOD);
         if (m & 1) {
@@ -160,7 +160,7 @@ i64 solve_prefix(u64 n) {
         }
 
         const i64 power_sum = sum_powers_mod(count, m);
-        const i64 add = static_cast<i64>((__int128)coefficient * power_sum % MOD);
+        const i64 add = static_cast<i64>((__int128_t)coefficient * power_sum % MOD);
 
         answer += add;
         if (answer >= MOD) {

@@ -82,7 +82,7 @@ ld G(int N, int M) {
 
 void run_validations() {
     auto check = [](ld got, ld expected, ld tol) {
-        assert(std::fabsl(got - expected) <= tol);
+        assert(std::fabs(got - expected) <= tol);
     };
 
     check(F(2, 2), 0.5L, 1e-15L);

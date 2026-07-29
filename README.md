@@ -38,6 +38,7 @@ The project is more than a collection of answer files. It also includes:
 
 - a central problem catalog and per-language coverage manifest;
 - strict compilers and answer-checking validators;
+- unit tests for the manifest, archive fetcher, site builder, and provenance;
 - a repeatable Python benchmark runner;
 - data files for problems that depend on supplied resources;
 - a generated static website for searching and reading solutions;
@@ -59,6 +60,7 @@ project discovers anything published later.
 - [Benchmarking](#benchmarking)
 - [Repository map](#repository-map)
 - [Adding future problems](#adding-future-problems)
+- [Automation](#automation)
 - [Licensing, credits, and responsible use](#licensing-credits-and-responsible-use)
 
 ## How the repository works
@@ -179,6 +181,7 @@ syntax, and warning-free Python compilation:
 ```bash
 .venv/bin/python scripts/validate_solutions.py
 .venv/bin/python scripts/validate_provenance.py
+.venv/bin/python -m unittest discover -s tests -v
 ```
 
 ### Python answer checks
@@ -252,6 +255,7 @@ and manual dispatches. It:
 
 - checks all 997 manifest entries and Python source files;
 - validates adapted-solution attribution metadata;
+- runs the repository tooling unit tests;
 - runs a deterministic, catalog-spanning Python answer suite;
 - strictly compiles and answer-checks all 997 C++ solutions;
 - strictly compiles and answer-checks all 997 Java solutions;
@@ -259,7 +263,9 @@ and manual dispatches. It:
 
 The status badge at the top of this README reflects the latest workflow run.
 The Python `--run all` command is the explicit exhaustive Python answer check;
-CI uses the representative set to keep fresh-runner time practical.
+CI uses the representative set to keep fresh-runner time practical. The
+[`Full Python verification`](.github/workflows/full-python.yml) workflow runs
+all 997 Python answers in ten shards on a monthly schedule and on demand.
 
 ## Solution browser
 
@@ -293,7 +299,13 @@ Then open [http://127.0.0.1:5050/](http://127.0.0.1:5050/).
 The generated `website/dist/` directory is intentionally ignored by Git. It
 can always be recreated from [`manifest.json`](manifest.json) and the three
 solution directories. The fetch button requires the local Flask server because
-it calls the local `POST /fetch` endpoint.
+it calls the local `POST /fetch` endpoint; it is automatically hidden on static
+deployments.
+
+The [`Pages`](.github/workflows/pages.yml) workflow builds, validates, and
+deploys the browser from `main`. Before its first run, enable GitHub Pages with
+**GitHub Actions** as the publishing source in the repository settings, then
+dispatch the workflow.
 
 ## Benchmarking
 
@@ -338,10 +350,14 @@ project-euler/
 │   ├── benchmark_solutions.py
 │   ├── build_site.py
 │   └── fetch_archive.py
+├── tests/
+│   └── test_tooling.py       # Standard-library tests for repository tooling
 ├── website/
 │   ├── api/server.py        # Local static server + archive-fetch endpoint
 │   └── dist/                # Generated locally; ignored by Git
-├── .github/workflows/ci.yml
+├── .github/
+│   ├── dependabot.yml
+│   └── workflows/           # CI, Pages, archive, and exhaustive Python jobs
 ├── CONTRIBUTING.md          # Contribution and attribution requirements
 ├── THIRD_PARTY_NOTICES.md   # Audited provenance and upstream terms
 ├── manifest.json
@@ -362,6 +378,12 @@ Check the live Project Euler archive:
 
 The fetcher scrapes the archive, compares it with the manifest, and appends new
 entries in numeric order with all language flags initially set to `false`.
+
+For a read-only check that returns a nonzero status when new problems exist:
+
+```bash
+.venv/bin/python scripts/fetch_archive.py --check
+```
 
 For each new problem:
 
@@ -384,6 +406,18 @@ Example:
 .venv/bin/python scripts/build_site.py
 .venv/bin/python scripts/validate_solutions.py --check-site
 ```
+
+## Automation
+
+- [`CI`](.github/workflows/ci.yml) validates every push and pull request.
+- [`Pages`](.github/workflows/pages.yml) publishes the generated solution
+  browser on demand after GitHub Pages is enabled.
+- [`Full Python verification`](.github/workflows/full-python.yml) executes all
+  997 Python solutions monthly and on demand.
+- [`Archive monitor`](.github/workflows/archive-monitor.yml) checks Project
+  Euler weekly and fails visibly when the manifest needs updating.
+- [Dependabot](.github/dependabot.yml) checks Python and GitHub Actions
+  dependencies monthly.
 
 ## Licensing, credits, and responsible use
 
